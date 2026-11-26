@@ -4,6 +4,12 @@ Shipped archive milestones only. PIHTI does not yet have a formal release/versio
 contract, so entries are dated rather than assigned software versions. Git history
 remains authoritative for exact file changes.
 
+## 2026-11-27
+
+- Added a replacement Rev A display face and three keys inside the TC logger’s
+  original sleeve. The fit assembly includes the existing sandwich and rear
+  panel, with print meshes and a front and three-quarter preview.
+
 ## 2026-11-26
 
 - Added the upright ESP32 current logger, with a removable three-button OLED face,

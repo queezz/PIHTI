@@ -1,8 +1,8 @@
 ---
-hero: true
-featured: true
+hero: false
+featured: false
 status: draft
 tags: [ESP32, current-sensor, enclosure]
 ---
 
-Upright current logger with an internal aluminium Hall-sensor compartment, a grounded metal stud and a removable OLED and three-button face.
+Superseded extended-bay study from 26 November. The current front-panel assembly is [TC-logger-display-panel-fit.iam](TC-logger-display-panel-fit.iam).

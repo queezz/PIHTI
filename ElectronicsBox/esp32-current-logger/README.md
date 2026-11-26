@@ -1,5 +1,19 @@
 # ESP32 current logger
 
+The Rev A display and three-button board fits on a replacement front face inside the original TC logger sleeve.
+
+## Rev A display panel for the original sandwich
+
+Open [TC-logger-display-panel-fit.iam](TC-logger-display-panel-fit.iam) under `PIHTI.ipj` to see the new front PCB, OLED and three keys installed in the TC logger. The face uses the original four panel fixings. The one-piece sleeve and its red retaining lip surround the controls.
+
+![Inset display panel installed in the original sleeve, shown from two angles](TC-logger-display-panel.png)
+
+The [print kit and assembly notes](../../3D-printing/TC-logger-display-panel/) cover this front-panel revision. The current-head layer is a separate design step. It calls for flat aluminium shield plates in the sandwich and a single Amass XT60E-F panel socket with the measured path between its two pins.
+
+## Superseded enclosure study of 26 November
+
+The dimensions, machining and wiring notes below describe the earlier extended-bay study.
+
 One upright logger houses the Rev A Hall current head in an internal aluminium compartment and carries the Rev A OLED and three-button board on its removable front face.
 
 ![Assembled logger and open current-head compartment](current-logger-fit.png)

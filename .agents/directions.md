@@ -3,6 +3,11 @@
 Forward-looking work only. Move completed outcomes to `CHANGELOG.md` and keep
 session evidence in `log/`.
 
+## ESP32 logger current-head layer
+
+- The Rev A display panel is available in `ElectronicsBox/esp32-current-logger/TC-logger-display-panel-fit.iam`. Check one printed face and key against the boards and original sleeve.
+- The current head belongs inside the same rod, spacer and plate sandwich. Extend the continuous one-piece sleeve uniformly in length or width as needed. Use flat aluminium shield plates that can be cut by hand or cheaply ordered, with an accessible ground bond. Fit a single archived Amass XT60E-F panel socket with the measured path between its two contacts. The 26 November stepped bay and machined tray are superseded.
+
 ## Dedup viewer — next review slice
 
 - **Dedicated catalog functionality/performance review requested 2026-11-19.**
