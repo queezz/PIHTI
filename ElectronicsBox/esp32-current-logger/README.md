@@ -1,0 +1,37 @@
+# ESP32 current logger
+
+One upright logger houses the Rev A Hall current head in an internal aluminium compartment and carries the Rev A OLED and three-button board on its removable front face.
+
+![Assembled logger and open current-head compartment](current-logger-fit.png)
+
+Open `ESP32-current-logger.iam` under `PIHTI.ipj`. This variant reuses the removable-panel TC logger chassis, Rev 1 breakout, ESP32, RTC, SD reader and rear access panel. The sleeve is in its installed position. The new front section is 88 mm wide by 80 mm high. The assembled depth including the button caps is 180.8 mm. The removable face sits 72 mm forward of the old front-face datum. Component placements are grounded for inspection.
+
+## Parts and assembly
+
+- Print one current bay, one panel receiver ring, one OLED/button face and three finger caps. The [print files](../../3D-printing/esp32-current-logger/) are in millimetres.
+- Machine the shield tray from 6061 aluminium and cut the 1.5 mm aluminium lid. Tray dimensions are 76 × 58 × 34 mm. Tap the modeled Ø2.5 mm cores M3 × 0.5 for the PCB, rear fixings and lid. Keep the lid contacts and bonding point conductive.
+- Mount the 64 × 46 mm head on its four pedestals with four M3 × 6 button heads. Seat the two conductor grommets in the tray side walls. The reference envelopes assume a Ø10 mm seat, 2 mm groove, Ø14 mm flange and Ø6.6 mm clear bore. Match the selected grommets and the actual insulated wire before machining. The Ø16 mm openings in the printed shell clear the grommets.
+- The separate Ø9 mm lower shield opening takes an insulated bushing for the low-voltage harness. Route J1 to H-SPI and J2 as needed. Feed the wires before fitting connector housings that exceed the bushing bore. Dress the mated J3 calibration leads toward the PCB's top edge.
+- With the front receiver ring removed, slide the tray into the bay from the front. Four M3 × 8 button heads secure it from the rear through recessed seats. Attach the M3 bonding stud through the tray's top wall and tighten its inner nut on bare metal. The outer nut pair clamps a 1 mm ring terminal above the printed shell. Connect it to the instrument earth and verify continuity of the tray and lid on the assembled hardware. Secure the lid with four M3 × 6 button heads.
+- Attach the bay at the logger's existing four front-panel screws. Fit the receiver ring with four M3 × 20 button heads. Mount the 47 × 54 mm front PCB face-on with four rear-entry M2 × 4 screws, route its I²C cable above the shield, and close the face with four M3 × 8 side screws. The sleeve, PCB sandwich and rear USB/SD access retain the modular logger's interfaces.
+
+## Display and controls
+
+The 0.96-inch OLED uses the archive's corrected module outline with the pins on top and a 2.5 mm solder-header spacing. The original 30 mm square window centres it 5.89 mm above the panel centre. Three 6.8 mm square openings clear the tactile switches, two Ø2.8 mm windows expose the LEDs, and a 2.05 mm pocket clears the J2 pin tails in the supplied STEP. Clip J1 tails for the display stack as specified by the board designer.
+
+Each Ø12 mm cap has a split plunger socket, a lead-in and four pockets for the switch-cover rivets. Nominal cap-to-cap clearance is 4 mm and rest clearance over the face is 0.6 mm. Test one cap against the physical switch before printing the others. The press fit and full switch stroke depend on the printed socket and installed switch.
+
+## Fit evidence and limits
+
+| Check | Measured in CAD |
+| --- | ---: |
+| Lid to nominal HO 6-P body | 3.005 mm |
+| Lid to mated J3 plug envelope | 14.105 mm |
+| Front PCB to receiver ring | 0.405 mm |
+| Front PCB assembly to shield lid | 13.82 mm |
+| Each of two Ø3 mm insulated passes to the Hall aperture | 0.90 mm minimum |
+| Seated sleeve end to bay shoulder | 1.20 mm |
+
+The HO 6-P manufacturer drawing gives an 8 × 8 mm aperture with its lower edge 7.35 mm above the seating plane. Its centre is therefore 11.35 mm above that plane. The native head reference uses a conservative 20.9 mm high housing envelope and this aperture in place of KiCad's short solid HO8 proxy. The secondary connector check uses JST's 9.8 mm mated height. [LEM drawing, page 14](https://www.lem.com/sites/default/files/products_datasheets/ho-p-series-v4.pdf#page=14) · [JST XH assembly layout](https://www.jst-mfg.com/product/pdf/eng/eXH.pdf)
+
+An independent solid check found a clear front insertion path with the receiver ring, earth stud and primary conductor removed. It also checked the printed face against the front PCB, the seated sleeve against the bay, and both straight conductor passes through the shell, grommets and aperture. The external return loop, its bend radius, cable strain relief and voltage suitability depend on the selected cable. The actual OLED, J3 plug, grommets and earth continuity still need a physical fit check before energized use. This assembly uses the existing Rev 1 logger breakout. A Rev 1.5 substitution needs its own tall-component fit check.

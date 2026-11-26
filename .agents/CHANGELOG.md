@@ -4,6 +4,11 @@ Shipped archive milestones only. PIHTI does not yet have a formal release/versio
 contract, so entries are dated rather than assigned software versions. Git history
 remains authoritative for exact file changes.
 
+## 2026-11-26
+
+- Added the upright ESP32 current logger, with a removable three-button OLED face,
+  an internal aluminium Hall-sensor compartment and four print models.
+
 ## 2026-11-25
 
 - Balanced the small fabrication views and consolidated the bellows set into
