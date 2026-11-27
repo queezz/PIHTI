@@ -363,6 +363,23 @@ For a soldered display, measure the header pitch, insulator height and both pin 
 
 [TC logger fit, print and assembly evidence](log/2026-11-27-tc-logger-constraints-and-fdm.md)
 
+## Cross-sections for assembly fit reviews
+
+Use a dimensioned cross-section when the review turns on a hidden interface. Choose the plane by the question someone needs to answer, such as where a ring pushes, what sets a board's height, or how far a pin projects after soldering.
+
+1. **Choose the cut.** Start from the saved assembly in its installed position and model state. Cut perpendicular to a bearing surface to show its width, or along a screw or pin axis to show the material stack. Check that the plane passes through each feature you label. If two features lie in different planes, use a second section and name its location.
+2. **Draw the installed solids.** An orthographic cut keeps the two axes at the same scale. For the logger PNGs, we read the assembly STEP, composed the occurrence transforms down the tree, and intersected each component's tessellated triangles with one plane. Filling the closed contours per component preserved the through-holes and air gaps. Crop to the interface with enough of each surrounding part to explain how it seats.
+3. **Make the section readable.** Give adjacent parts distinct flat fills and thin outlines. Carry over identifying colors such as the red ring. Title the view with the cut location and use a small legend. Place dimension arrows at the actual boundaries or centerlines. Label pitch, axial spacing and projected clearance by name, especially when two dimensions have the same value.
+4. **Check what the section shows.** Take dimension values from the saved solids. For a bearing seat, measure the area shared by the two mating faces. For a clearance, check the minimum distance and any intersecting volume in 3D. To check a release route for collisions, sweep the local section along the proposed path. Removal force and printed fit need a physical sample. After an edit, regenerate the PNG from the revised assembly and check it at its intended display size.
+
+**Retainer seat.** Cutting through the nearest button shows the 1.60 mm flat band that carries the ring load and the 5.60 mm projected distance to the button. The separate face-area check confirmed contact around the full perimeter. [Retainer fit measurements](log/2026-11-27-tc-logger-retainer-seat.md)
+
+![Retainer bearing on the flat panel, sectioned through the left button](../ElectronicsBox/esp32-current-logger/TC-logger-retainer-section.png)
+
+**OLED mounting.** The upper mounting row provides a single cut through both screw stacks and all four DS1 pins. The horizontal dimension measures pin pitch. The vertical dimension measures board spacing. Both are 2.54 mm in this assembly. The lower mounting lands sit on copper and were measured separately. [OLED fit measurements](log/2026-11-27-tc-logger-oled-mount.md)
+
+![Upper OLED mounting row with flat spacers, through-screws and the DS1 header](../ElectronicsBox/esp32-current-logger/TC-logger-OLED-mount-section.png)
+
 ## Flexible assemblies, hierarchy and travel
 
 Native promote/demote preserved joint geometry references during regrouping;
