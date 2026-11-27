@@ -6,6 +6,8 @@ remains authoritative for exact file changes.
 
 ## 2026-11-27
 
+- Rebuilt the TC logger fit assembly around constrained service modules and a reusable bolted tie rod. Installed the native OLED and the KiCad board solids, revised the face for face-down FDM and saved the display-side Home view.
+
 - Added a replacement Rev A display face and three keys inside the TC logger’s
   original sleeve. The fit assembly includes the existing sandwich and rear
   panel, with print meshes and a front and three-quarter preview.

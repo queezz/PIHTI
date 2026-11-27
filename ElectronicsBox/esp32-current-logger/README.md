@@ -6,7 +6,11 @@ The Rev A display and three-button board fits on a replacement front face inside
 
 Open [TC-logger-display-panel-fit.iam](TC-logger-display-panel-fit.iam) under `PIHTI.ipj` to see the new front PCB, OLED and three keys installed in the TC logger. The face uses the original four panel fixings. The one-piece sleeve and its red retaining lip surround the controls.
 
-![Inset display panel installed in the original sleeve, shown from two angles](TC-logger-display-panel.png)
+The top assembly contains the sleeve, [display module](TC-logger-display-module.iam), [sandwich](TC-logger-sandwich.iam) and [rear panel module](TC-logger-rear-module.iam). The sandwich uses four instances of a [tie rod with its two nuts](TC-logger-M3-tie-rod.iam). Open the display module to edit the PCB mounting, screw seats and individual key travel limits.
+
+The [Rev A board](LK-front-panel-revA.ipt) contains 19 solids imported directly from the [original KiCad STEP](front-panel-revA.step). The OLED occurrence uses the existing [0.96-inch module](../esp32-ambient-logger/STEPs/OLED-128x64-0.96.ipt) in its `no-connector` model state. The assembly sets the header spacing and orientation.
+
+![Inventor Home view with the display upright, lettering on top and logo at right](TC-logger-display-panel.png)
 
 The [print kit and assembly notes](../../3D-printing/TC-logger-display-panel/) cover this front-panel revision. The current-head layer is a separate design step. It calls for flat aluminium shield plates in the sandwich and a single Amass XT60E-F panel socket with the measured path between its two pins.
 

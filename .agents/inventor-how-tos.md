@@ -347,6 +347,19 @@ one clocking edit. Transactionally copying with `.Copy()`, deleting the old
 joint and adding the modified copy worked. Preserve names/counts, validate
 and abort on failure; do not assume all joint types support every change.
 
+## Taking an enclosure fit study into an editable assembly
+
+Grounded occurrences are useful while trying a layout. For an approved edit, group the hardware by the unit a person can remove or assemble. Give each rigid subassembly one grounded datum component. Attach screws to their seats, drive modules from their mounting datums, and give moving controls their intended travel. Build a repeated rod with its nuts once, then place instances. Save a new empty IAM before adding shared components and use `Save2(False)` on the parent.
+
+- Capture the installed transform and full model-state name of each occurrence before regrouping. For a module whose anchor has transform `A`, place a child at `inverse(A) @ child_world`. Place the module at `A`. On reopen, compose the transforms down the tree and check the working positions against the originals. For a hexagonal nut at a different wrench-flat angle, compare the transformed solids as well as the axis and seat.
+- Use circular edge proxies with `AddInsertConstraint2` for concentric fasteners where suitable edges exist. Verify the seat offset and axis direction by checking the solved pose. On a threaded component with unstable edges, use its origin planes and center point. The logger rod used an axial seat, two center offsets and a clocking angle. One rod selected the opposite angular solution, which a post-solve transform check detected.
+- Set travel limits on the axis that moves the part in its working direction. Move the button to each design position and measure its displacement relative to the PCB. Restore the rest offset, enable the minimum and maximum limits and the resting position, then close and reopen. The logger keys used 0.4 mm of modeled travel.
+- Place an existing native part by its full document name, including the required model state. Apply installation orientation to the occurrence. For KiCad, keep the original STEP and import it directly with `ReferenceComponents.ImportedComponents.CreateDefinition`, `ReferenceModel = True` and `kImportedAsMultibodyPart`. Reopen and check the resolved STEP path, `SurfaceBodies` with `IsSolid`, and `WorkSurfaces.Count`. Compare positioned bounds and volume with the original STEP. A check that only one solid exists can pass while most of the model consists of surfaces.
+- For face-down FDM, inspect the sections in build order. A raised front pad can leave its entire shoulder unsupported a few millimetres above the bed. A drafted perimeter and straight-through key bores removed that shelf on the logger. Slice with supports off, then compare automatic support with the same profile before and after. Identify the remaining bridge at its physical feature.
+- Save the assembly’s Home using an isolated document view. Set the camera eye, target and up vector, apply it and call `View.SetCurrentAsHome(True)` for fit-to-view. Reopen, change the camera, call `View.GoHome()` and verify the direction and framing. The Primary representation did not accept `SaveCurrentCamera()` in this assembly.
+
+[TC logger fit, print and assembly evidence](log/2026-11-27-tc-logger-constraints-and-fdm.md)
+
 ## Flexible assemblies, hierarchy and travel
 
 Native promote/demote preserved joint geometry references during regrouping;
