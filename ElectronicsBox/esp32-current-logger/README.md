@@ -8,7 +8,11 @@ Open [TC-logger-display-panel-fit.iam](TC-logger-display-panel-fit.iam) under `P
 
 The top assembly contains the sleeve, [display module](TC-logger-display-module.iam), [sandwich](TC-logger-sandwich.iam) and [rear panel module](TC-logger-rear-module.iam). The sandwich uses four instances of a [tie rod with its two nuts](TC-logger-M3-tie-rod.iam). Open the display module to edit the PCB mounting, screw seats and individual key travel limits.
 
-The [Rev A board](LK-front-panel-revA.ipt) contains 19 solids imported directly from the [original KiCad STEP](front-panel-revA.step). The OLED occurrence uses the existing [0.96-inch module](../esp32-ambient-logger/STEPs/OLED-128x64-0.96.ipt) in its `no-connector` model state. The assembly sets the header spacing and orientation.
+The [Rev A board](LK-front-panel-revA.ipt) contains 19 solids imported directly from the [original KiCad STEP](front-panel-revA.step). The OLED occurrence uses the existing [0.96-inch module](../esp32-ambient-logger/STEPs/OLED-128x64-0.96.ipt) in its `no-connector` model state. The [OLED mount](TC-logger-OLED-mount.iam) carries the straight four-pin DS1 header and four bolted standoffs on the 21 × 23 mm hole pattern. Each standoff is a flat-ended Ø4.60 mm cylinder with a straight Ø1.90 mm bore. The header sets the laminate separation at 2.54 mm. The two lower OLED pads project 0.02 mm, so the standoff part has model states for the two measured lengths.
+
+![Section through the upper OLED standoffs and the four DS1 pins](TC-logger-OLED-mount-section.png)
+
+The M1.6 × 8 socket screws have Ø3 mm heads to clear the OLED glass. The nuts fit behind the carrier. The DS1 model uses the KiCad 9 library's `PinHeader_1x04_P2.54mm_Vertical.step` with both ends trimmed to their installed lengths. Header geometry © 2017 KiCad StepUp, CC BY-SA 4.0 with the KiCad design exception. [Screw dimensions](https://www.accu.co.uk/metric-cap-head-screws/3784-SSCF-M1-6-8-A2) · [KiCad library license](https://github.com/KiCad/kicad-packages3D/blob/master/LICENSE.md)
 
 ![Inventor Home view with the display upright, lettering on top and logo at right](TC-logger-display-panel.png)
 

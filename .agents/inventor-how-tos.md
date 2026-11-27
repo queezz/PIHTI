@@ -359,6 +359,8 @@ Grounded occurrences are useful while trying a layout. For an approved edit, gro
 - Check removal separately from seating. Use the actual groove and ring section and include the nearby controls. A local rail sweep can establish a clear path, but removal force and corner flexibility need a physical sample. Slice the face in bed orientation and compare the support locations with the mounting ears.
 - Save the assembly’s Home using an isolated document view. Set the camera eye, target and up vector, apply it and call `View.SetCurrentAsHome(True)` for fit-to-view. Reopen, change the camera, call `View.GoHome()` and verify the direction and framing. The Primary representation did not accept `SaveCurrentCamera()` in this assembly.
 
+For a soldered display, measure the header pitch, insulator height and both pin tails separately. Check the mounting-hole pattern of the exact Inventor model state against the KiCad PCB. In the TC logger, the corrected OLED and its connector-equipped state have different hole positions. A separate DS1 header preserved the corrected pattern. Flat-ended tubular standoffs seat on the local copper or laminate. Section the installed solids at a screw and the pin row to verify those seats and both soldering clearances.
+
 [TC logger fit, print and assembly evidence](log/2026-11-27-tc-logger-constraints-and-fdm.md)
 
 ## Flexible assemblies, hierarchy and travel
