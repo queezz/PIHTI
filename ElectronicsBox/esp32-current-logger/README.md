@@ -1,6 +1,6 @@
 # ESP32 current logger
 
-The Rev A display and three-button board fits on a replacement front face inside the original TC logger sleeve.
+The Rev A display and three-button board fits on a replacement front face inside a 113.29 mm version of the TC logger sleeve.
 
 ## Rev A display panel for the original sandwich
 
@@ -11,6 +11,10 @@ The top assembly contains the sleeve, [display module](TC-logger-display-module.
 The [Rev A board](LK-front-panel-revA.ipt) contains 19 solids imported directly from the [original KiCad STEP](front-panel-revA.step). The OLED occurrence uses the existing [0.96-inch module](../esp32-ambient-logger/STEPs/OLED-128x64-0.96.ipt) in its `no-connector` model state. The assembly sets the header spacing and orientation.
 
 ![Inventor Home view with the display upright, lettering on top and logo at right](TC-logger-display-panel.png)
+
+The [sleeve](LK-TC-logger-display-sleeve.ipt) extends 3.29 mm at the front. The original red ring sits in the groove and bears on the flat front face around its entire perimeter. The nominal bearing band is 1.60 mm wide and covers 404.28 mm². The nearest button edge is 5.60 mm inboard of the ring in plan. The rear panel and sandwich retain their original mounting positions.
+
+![Section through the flat bearing band and nearest button](TC-logger-retainer-section.png)
 
 The [print kit and assembly notes](../../3D-printing/TC-logger-display-panel/) cover this front-panel revision. The current-head layer is a separate design step. It calls for flat aluminium shield plates in the sandwich and a single Amass XT60E-F panel socket with the measured path between its two pins.
 

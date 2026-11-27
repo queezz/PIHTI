@@ -6,6 +6,8 @@ remains authoritative for exact file changes.
 
 ## 2026-11-27
 
+- Extended the TC display sleeve by 3.29 mm and restored full contact between the original red retainer and the flat, face-down printed panel. Added the sleeve and ring to the display print kit.
+
 - Rebuilt the TC logger fit assembly around constrained service modules and a reusable bolted tie rod. Installed the native OLED and the KiCad board solids, revised the face for face-down FDM and saved the display-side Home view.
 
 - Added a replacement Rev A display face and three keys inside the TC logger’s
