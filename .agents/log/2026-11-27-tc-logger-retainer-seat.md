@@ -19,3 +19,9 @@ The new sleeve, edited panel, display module, fit assembly, Home image and dimen
 ## Next
 
 Test ring seating, removal, button return and the horizontal screw bores on a physical print. The current-head compartment and XT60E-F installation remain separate work.
+
+## Follow-up on the panel edge
+
+Removed the 0.30 mm shoulder on each side of the face behind the ring. Sections through the former transition measure 59.40 × 73.40 mm. Minimum sleeve clearance is 0.40 mm. The full 404.28 mm² bearing area is in contact, with zero ring-to-panel intersection volume. The existing rear edge break is 0.20 mm.
+
+Updated the face IPT, both referring IAMs, their STEP mirrors, the section image and the face-down STL. The face STL is a single watertight solid and sliced in 72 layers with supports disabled. Both assemblies reopened with healthy constraints and Doctor found no issues in the logger assemblies. A separate pre-existing working edit to the OLED was resaved during this session. Refreshed its STEP mirror from disk and excluded that native part from the panel commit. Physical fit remains untested.
