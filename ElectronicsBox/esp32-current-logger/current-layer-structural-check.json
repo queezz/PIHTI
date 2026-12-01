@@ -1,0 +1,12 @@
+{
+  "removed_occurrences": [
+    "four 2 mm shims",
+    "positive-side intermediate frame"
+  ],
+  "inner_post": "LK-current-layer-inner-panel-post.ipt",
+  "inner_post_length_mm": 29,
+  "preserved_panel_station_world_x_mm": 20,
+  "transferred_frame_constraints_to_coincident_assembly_origin": 49,
+  "existing_poses_unchanged_before_post_length_change": true,
+  "new_plate_is_structural_sandwich_layer": true
+}

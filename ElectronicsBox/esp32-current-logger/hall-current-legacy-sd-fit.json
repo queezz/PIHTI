@@ -1,0 +1,19 @@
+{
+  "description": "Unchanged original printed green post vs downloaded microSD PCB nominal edge",
+  "original_post_intersection_mm3": 0.13312348368530888,
+  "current_post_intersection_mm3": 0.13312348368530957,
+  "same_contact_as_original": true,
+  "bounds_world_mm": [
+    [
+      3.0000000000001625,
+      30.786115261790293,
+      22.999999999999957
+    ],
+    [
+      4.250000000000158,
+      40.2138847382096,
+      23.011469557999888
+    ]
+  ],
+  "decision": "Preserve the print-tested post and USB/SD positioning. The vendor PCB extends 0.01147 mm beyond the nominal post face; this contact predates the new layer."
+}

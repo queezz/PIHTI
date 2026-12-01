@@ -1,0 +1,25 @@
+{
+  "donor": "ElectronicsBox/TempController-v2/tc-back-panel-150W.ipt",
+  "features": [
+    "XT60",
+    "Hole7",
+    "Fillet6",
+    "Fillet7",
+    "remaining final source edge finishes"
+  ],
+  "donor_wall_slice_mm": [
+    3,
+    6
+  ],
+  "opening_mm": [
+    18.9,
+    11.6
+  ],
+  "corner_radii_mm": [
+    3.3,
+    0.6
+  ],
+  "screw_hole_mm": 3.3,
+  "screw_pitch_mm": 25,
+  "method": "Native BRep difference extracts the finished donor negative and transforms it into the new panel; no redrawn rectangular approximation."
+}

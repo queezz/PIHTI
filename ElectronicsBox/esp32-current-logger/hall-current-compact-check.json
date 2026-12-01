@@ -1,0 +1,12 @@
+{
+  "nominal_width_mm": 95,
+  "width_reduction_mm": 5,
+  "outer_frame_inner_x_mm": 59,
+  "sensor_top_x_mm": 58.495,
+  "sensor_to_frame_inner_plane_mm": 0.505,
+  "outer_post_length_mm": 27,
+  "rod_cut_length_mm": 95,
+  "display_center_world_x_mm": 17.5,
+  "xt60_center_world_x_mm": 47.2,
+  "kept_length_mm": 113.291421356237
+}

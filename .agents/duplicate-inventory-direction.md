@@ -8,11 +8,14 @@ Prefer evidence before moving CAD. Most PIHTI junk appears to be copied files, s
 
 ## Workflow
 
-1. Keep imported material under ignored `staging/` until reviewed.
+1. Keep trial imports in a task-specific temporary directory outside Dropbox
+   until reviewed. Promote the verified durable source assets into the proper
+   hardware folder; do not use the synced repository as a scratch workspace.
 2. Run a read-only inventory before moving anything:
 
-   ```bash
-   python scripts/find_duplicates.py staging/hayashi BoronProbe SampleHolder ContentCenter "Plasma Vessel" --markdown .agents/duplicate-report.md --json .agents/duplicate-report.json
+   ```powershell
+   $intakeRoot = Join-Path $env:TEMP 'pihti-intake'
+   & "$HOME\.venvs\pihti-dedup\Scripts\python.exe" scripts/find_duplicates.py $intakeRoot BoronProbe SampleHolder ContentCenter "Plasma Vessel" --json (Join-Path $intakeRoot 'duplicate-report.json')
    ```
 
 3. Treat SHA-256 duplicate groups as byte-for-byte copies. These catch pure file renames as well as copied paths.

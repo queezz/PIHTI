@@ -1,6 +1,6 @@
 {
-  "status": "Native assembly complete; feature/reference health and independent solid fit verified; physical build pending",
-  "added_stack_mm": 40,
+  "status": "Native outward assembly complete; final fit check in current-layer-check.json; physical build pending",
+  "added_stack_mm": 35,
   "plate_x_mm": [
     29,
     32
@@ -11,7 +11,7 @@
     57,
     39
   ],
-  "sleeve_width_mm": 100,
+  "sleeve_width_mm": 95,
   "sleeve_length_mm": 113.291,
   "no_wires_modelled": true,
   "active_constraints": [
@@ -40,109 +40,21 @@
       11778
     ]
   ],
-  "top_assembly": "TC-current-layer-fit.iam",
-  "head_layer_assembly": "TC-current-head-layer.iam",
+  "top_assembly": "Hall-current-logger.iam",
+  "head_layer_assembly": "Hall-current-head-layer.iam",
   "layer_is_inside_sandwich": true,
-  "head_to_outer_frame_clearance_mm": 5.505,
+  "head_to_outer_frame_clearance_mm": 0.505,
   "pcb_pin_tail_to_plate_clearance_mm": 2.095,
   "doctor_blockers": [],
   "affected_step_mirrors": "current",
-  "contact_classification": "Only modeled rod/nut threads, PCB mounting screw/plastic pilots and inherited display screw/plastic pilots; no housing/board/connector collision.",
-  "build_stage_occurrences_before_grouping": [
-    [
-      "enclosure:1",
-      "ElectronicsBox/esp32-current-logger/LK-current-layer-sleeve.ipt"
-    ],
-    [
-      "TC-current-layer-sandwich:1",
-      "ElectronicsBox/esp32-current-logger/TC-current-layer-sandwich.iam"
-    ],
-    [
-      "TC-current-layer-display-module:1",
-      "ElectronicsBox/esp32-current-logger/TC-current-layer-display-module.iam"
-    ],
-    [
-      "TC-current-layer-rear-module:1",
-      "ElectronicsBox/esp32-current-logger/TC-current-layer-rear-module.iam"
-    ],
-    [
-      "Current head mounting layer",
-      "ElectronicsBox/esp32-current-logger/LK-current-head-layer-plate.ipt"
-    ],
-    [
-      "Current head PCB - sensor outward",
-      "ElectronicsBox/esp32-current-logger/LK-current-head-revA-reference.ipt"
-    ],
-    [
-      "Reused outer sandwich frame",
-      "ElectronicsBox/esp32-ambient-logger/temp-logger-base-plate-v2.ipt"
-    ],
-    [
-      "Layer spacer 2 -38.5 -26.5",
-      "ElectronicsBox/esp32-current-logger/LK-current-layer-spacer-2.ipt"
-    ],
-    [
-      "Layer spacer 32 -38.5 -26.5",
-      "ElectronicsBox/esp32-current-logger/LK-current-layer-spacer-32.ipt"
-    ],
-    [
-      "Layer spacer 2 -38.5 26.5",
-      "ElectronicsBox/esp32-current-logger/LK-current-layer-spacer-2.ipt"
-    ],
-    [
-      "Layer spacer 32 -38.5 26.5",
-      "ElectronicsBox/esp32-current-logger/LK-current-layer-spacer-32.ipt"
-    ],
-    [
-      "Layer spacer 2 38.5 -26.5",
-      "ElectronicsBox/esp32-current-logger/LK-current-layer-spacer-2.ipt"
-    ],
-    [
-      "Layer spacer 32 38.5 -26.5",
-      "ElectronicsBox/esp32-current-logger/LK-current-layer-spacer-32.ipt"
-    ],
-    [
-      "Layer spacer 2 38.5 26.5",
-      "ElectronicsBox/esp32-current-logger/LK-current-layer-spacer-2.ipt"
-    ],
-    [
-      "Layer spacer 32 38.5 26.5",
-      "ElectronicsBox/esp32-current-logger/LK-current-layer-spacer-32.ipt"
-    ],
-    [
-      "XT60 current input",
-      "ContentCenter/Electrics/Amass_XT60E-F.iam"
-    ],
-    [
-      "Current head M3 screw -28.5 -19.5",
-      "ContentCenter/Fastners/M3x6-BHCS.ipt"
-    ],
-    [
-      "Current head M3 screw -28.5 19.5",
-      "ContentCenter/Fastners/M3x6-BHCS.ipt"
-    ],
-    [
-      "Current head M3 screw 28.5 -19.5",
-      "ContentCenter/Fastners/M3x6-BHCS.ipt"
-    ],
-    [
-      "Current head M3 screw 28.5 19.5",
-      "ContentCenter/Fastners/M3x6-BHCS.ipt"
-    ],
-    [
-      "XT60 flange screw -12.5",
-      "ContentCenter/Fastners/M3x8-BHCS.ipt"
-    ],
-    [
-      "XT60 flange screw 12.5",
-      "ContentCenter/Fastners/M3x8-BHCS.ipt"
-    ]
-  ],
+  "contact_classification": "Expected thread, plastic-pilot, soldered-header and key press-fit contacts; unchanged legacy SD edge contact. See complete occurrence-qualified current-layer-check.json.",
   "top_modules": [
     "LK-current-layer-sleeve.ipt",
     "TC-current-layer-sandwich.iam",
     "TC-current-layer-display-module.iam",
     "TC-current-layer-rear-module.iam"
   ],
-  "sandwich_added_module": "TC-current-head-layer.iam"
+  "sandwich_added_module": "TC-current-head-layer.iam",
+  "inward_alternative": "Hall-current-inward-trial.iam",
+  "inward_nominal_width_mm": 65
 }

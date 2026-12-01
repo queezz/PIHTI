@@ -6,6 +6,13 @@ remains authoritative for exact file changes.
 
 ## 2026-12-01
 
+- Reworked the full Hall current logger sandwich around the owner's tested
+  rounded rectangular posts, tapered PCB bosses and TempController XT60 seat.
+  Centered the controls, removed the weather opening and redundant shims,
+  made the feet follow the case edges, and retained the colored KiCad PCB.
+  Saved a compact 95 mm outward version and a separate 65 mm inward trial
+  with the RTC and its mounting pattern shifted together.
+
 - Added the current head as another plate-and-spacer layer in the TC logger
   sandwich, with an outward sensor and rear XT60 input. Widened the whole sleeve
   and panel wings, retained the working display, and converted the head reference

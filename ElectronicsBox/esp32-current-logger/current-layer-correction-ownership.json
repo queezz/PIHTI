@@ -1,0 +1,20 @@
+{
+  "preexisting_documents_preserved": true,
+  "task_acquired_readonly_export_documents_released": [
+    "LK-Hall-inward-sleeve.ipt"
+  ],
+  "remaining": [
+    {
+      "file": "ElectronicsBox/esp32-current-logger/LK-current-layer-sleeve.ipt",
+      "dirty": false,
+      "views": 0
+    },
+    {
+      "file": "ElectronicsBox/esp32-current-logger/LK-current-head-layer-plate.ipt",
+      "dirty": true,
+      "views": 0
+    }
+  ],
+  "remaining_preexisting_export_metadata": "Two pre-existing invisible documents remain loaded. Outward sleeve is clean after its label save; head plate has only the STEP export metadata dirty flag. Saved native files and affected mirrors are current.",
+  "task_owned_background_documents_remaining": []
+}

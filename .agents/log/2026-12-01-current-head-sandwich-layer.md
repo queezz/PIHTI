@@ -1,5 +1,9 @@
 # Current head on an added sandwich layer
 
+Superseded later the same day by
+[the Hall correction and inward-trial pass](2026-12-01-hall-current-corrections-and-inward-trial.md).
+The dimensions and gray import below record the rejected first iteration.
+
 ## Goal and decisions
 
 Owner rejected the former extended front bay: add a plate below the red shelf,

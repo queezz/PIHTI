@@ -1,0 +1,119 @@
+{
+  "results": [
+    {
+      "path": "ElectronicsBox/esp32-current-logger/Hall-current-M3-tie-rod.iam",
+      "outcome": "exported"
+    },
+    {
+      "path": "ElectronicsBox/esp32-current-logger/Hall-current-display-module.iam",
+      "outcome": "exported"
+    },
+    {
+      "path": "ElectronicsBox/esp32-current-logger/Hall-current-head-layer.iam",
+      "outcome": "exported"
+    },
+    {
+      "path": "ElectronicsBox/esp32-current-logger/Hall-current-inward-trial.iam",
+      "outcome": "exported"
+    },
+    {
+      "path": "ElectronicsBox/esp32-current-logger/Hall-current-logger.iam",
+      "outcome": "exported"
+    },
+    {
+      "path": "ElectronicsBox/esp32-current-logger/Hall-current-rear-module.iam",
+      "outcome": "exported"
+    },
+    {
+      "path": "ElectronicsBox/esp32-current-logger/Hall-current-sandwich.iam",
+      "outcome": "exported"
+    },
+    {
+      "path": "ElectronicsBox/esp32-current-logger/Hall-inward-M3-tie-rod.iam",
+      "outcome": "exported"
+    },
+    {
+      "path": "ElectronicsBox/esp32-current-logger/Hall-inward-display-module.iam",
+      "outcome": "exported"
+    },
+    {
+      "path": "ElectronicsBox/esp32-current-logger/Hall-inward-head-module.iam",
+      "outcome": "exported"
+    },
+    {
+      "path": "ElectronicsBox/esp32-current-logger/Hall-inward-rear-module.iam",
+      "outcome": "exported"
+    },
+    {
+      "path": "ElectronicsBox/esp32-current-logger/Hall-inward-sandwich.iam",
+      "outcome": "exported"
+    },
+    {
+      "path": "ElectronicsBox/esp32-current-logger/LK-Hall-inward-front-panel.ipt",
+      "outcome": "exported"
+    },
+    {
+      "path": "ElectronicsBox/esp32-current-logger/LK-Hall-inward-head-plate.ipt",
+      "outcome": "exported"
+    },
+    {
+      "path": "ElectronicsBox/esp32-current-logger/LK-Hall-inward-rear-panel.ipt",
+      "outcome": "exported"
+    },
+    {
+      "path": "ElectronicsBox/esp32-current-logger/LK-Hall-inward-rod.ipt",
+      "outcome": "exported"
+    },
+    {
+      "path": "ElectronicsBox/esp32-current-logger/LK-Hall-inward-shelf.ipt",
+      "outcome": "exported"
+    },
+    {
+      "path": "ElectronicsBox/esp32-current-logger/LK-Hall-inward-sleeve.ipt",
+      "outcome": "exported"
+    },
+    {
+      "path": "ElectronicsBox/esp32-current-logger/LK-Hall-outer-panel-post.ipt",
+      "outcome": "exported"
+    },
+    {
+      "path": "ElectronicsBox/esp32-current-logger/LK-Hall-tie-rod.ipt",
+      "outcome": "exported"
+    },
+    {
+      "path": "ElectronicsBox/esp32-current-logger/LK-current-head-layer-plate.ipt",
+      "outcome": "exported"
+    },
+    {
+      "path": "ElectronicsBox/esp32-current-logger/LK-current-head-revA-reference.ipt",
+      "outcome": "exported"
+    },
+    {
+      "path": "ElectronicsBox/esp32-current-logger/LK-current-layer-front-face.ipt",
+      "outcome": "exported"
+    },
+    {
+      "path": "ElectronicsBox/esp32-current-logger/LK-current-layer-inner-panel-post.ipt",
+      "outcome": "exported"
+    },
+    {
+      "path": "ElectronicsBox/esp32-current-logger/LK-current-layer-rear-panel.ipt",
+      "outcome": "exported"
+    },
+    {
+      "path": "ElectronicsBox/esp32-current-logger/LK-current-layer-sleeve.ipt",
+      "outcome": "exported"
+    },
+    {
+      "path": "ElectronicsBox/esp32-current-logger/LK-current-layer-spacer-2.ipt",
+      "outcome": "exported"
+    },
+    {
+      "path": "ElectronicsBox/esp32-current-logger/LK-current-layer-spacer-32.ipt",
+      "outcome": "exported"
+    }
+  ],
+  "doctor_blockers": [],
+  "pilot_floor_followup": "Four inward native mirrors refreshed after the targeted screw-floor check",
+  "final_label_followup": "Both native sleeves and complete-box mirrors refreshed after changing only Temp Logger to Hall Logger; nested sandwich geometry and placement unchanged."
+}

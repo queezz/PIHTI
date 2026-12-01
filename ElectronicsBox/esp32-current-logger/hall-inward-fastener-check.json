@@ -1,0 +1,10 @@
+{
+  "screws": "M3x6-BHCS.ipt",
+  "inward_standoff_to_copper_mm": 2.965,
+  "plate_thickness_mm": 3,
+  "blind_pilot_floor_mm": 1,
+  "screw_tip_native_z_mm": 1.545,
+  "tip_to_closed_floor_mm": 0.545,
+  "physical_material_removal_only": true,
+  "no_other_placements_changed": true
+}

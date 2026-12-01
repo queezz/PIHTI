@@ -13,6 +13,10 @@ not replace this repository's rules.
 CAD work does not require Python. The existing documentation commands use the
 external `~/.venvs/mkdocs` environment documented in `README.md`.
 
+Keep scratch trial imports, builds and verification renders outside Dropbox.
+Promote finished native files, their required source assets and durable evidence
+into the repository's designated folders. Link those durable paths at handoff.
+
 PIHTI-specific duplicate tooling uses `~/.venvs/pihti-dedup`; never create a
 venv in this Dropbox repository. Do not use `~/.venvs/pihti`: that environment
 belongs to the separate pihtivacuum application. Install or refresh this project
@@ -67,6 +71,15 @@ Before native Inventor assembly editing or COM automation, read
 `.agents/inventor-how-tos.md` for verified recipes and known failure modes.
 Its part-specific dimensions and face indices are examples to remeasure,
 not defaults to apply to an edited model.
+
+Before PCB imports or enclosure changes, read `.agents/pcb-and-fdm.md`.
+Find the owning Fleet repository and its existing export tools before making
+geometry. Preserve KiCad colors, solder mask, silkscreen and separate component
+bodies. Start FDM variants from the owner's manually drawn, print-tested parts:
+rounded-square sandwich posts with panel screw stations, tapered PCB boss roots,
+and the proven panel/retainer interfaces. Center controls on the final panel;
+do not append blank padding or substitute generic round posts. Review the full
+sandwich and both removable panels, not just an isolated added layer.
 
 Every CAD task includes a proactive review of the catalog's Doctor and STEP
 mirror findings. Inspect the affected files and their referring assemblies

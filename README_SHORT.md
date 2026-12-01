@@ -29,6 +29,8 @@ review-oriented trees such as `BoronProbe_2026/`, `Plasma Vessel_2026/`, and
   must be separate from tooling changes.
 - Use the external `~/.venvs/pihti-dedup` environment and launch the viewer with
   `lab pihti`. Never create a venv inside Dropbox.
+- For electronics and printed enclosures, read `.agents/pcb-and-fdm.md`:
+  use the owning Fleet repo's KiCad export and the owner's print-tested parts.
 
 The detailed and authoritative rules are in `AGENTS.md`. Fleet context is read
 after PIHTI's files and does not replace them.

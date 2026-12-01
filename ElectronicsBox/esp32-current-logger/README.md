@@ -1,47 +1,89 @@
 # ESP32 current logger
 
-The Rev A display and three-button board fits on a replacement front face inside a 113.29 mm version of the TC logger sleeve.
+The Hall current logger adds its Rev A sensor board to the proven ESP32 sandwich, with a centered OLED/button panel and one rear XT60 current input.
 
-## Current head as another sandwich layer
+## Hall current logger variants
 
-Open [TC-current-layer-fit.iam](TC-current-layer-fit.iam) for the current layered
-variant. It keeps the successful display assembly and original electronics,
-then adds [TC-current-head-layer.iam](TC-current-head-layer.iam) inside the
-sandwich. The head sits below the red shelf in the supplied orientation, with
-the sensor facing the new outside wall. Its loop connects to one XT60E-F on
-the additional rear-panel area. Wires are intentionally omitted.
+The fresh [inward trial](Hall-current-inward-trial.iam) turns the Hall sensor
+into the middle section and reduces the nominal stack width to **65 mm**.
+Open [Hall-inward-sandwich.iam](Hall-inward-sandwich.iam) to inspect the inner
+assembly. The Hall mounting plate itself closes that end of the sandwich;
+the additional outer frame and four outer posts are unnecessary. Its separate
+printed shelf moves the RTC and its mounting holes down 0.8 mm. Shared
+electronics and the original outward assembly are preserved.
 
-![Current-head layer, rendered from the saved STEP without live desktop access](current-layer-head.png)
+![Inward Hall sandwich, rendered offline from its saved STEP](hall-inward-sandwich.png)
 
-The sleeve's nominal stack width increases from 60 to 100 mm. Its 113.29 mm
-length and other cross-section dimension remain. The display and rear panels
-extend only onto the added-layer side, preserving the existing control and
-USB/SD positions. The new front wing has the same flat retaining-lip bearing
-plane and rounded corners as the original face. This is a wider whole-box
-variant of the existing sandwich, rather than the superseded front bay below.
+The inward PCB has a nominal 3 mm stand-off, with 1.095 mm pin-tail clearance
+to the plate. Its blind M3 pilots leave a 1 mm closed floor and 0.545 mm
+screw-tip clearance. The display group is centered on the narrower front. Separate
+front/rear panels retain four panel fixings each, and the rear XT60 uses the
+same tested TempController mounting geometry. The sleeve, rods and panels
+belong to this trial; it does not alter the outward variant's dimensions.
+Both Hall sleeves are engraved `Hall Logger`.
+The [complete inward box view](hall-inward-box.png) shows the centered controls.
 
-The 3 mm mounting plate uses the corner tie rods and four 4 mm bosses on the
-head's actual 57 x 39 mm mounting pattern. The Ø2.5 mm blind pilots accept four
-M3 x 6 screws directly in plastic. A second instance of the existing outer
-frame encloses the layer; the previous frame remains its inner support. Four
-100 mm rods replace the 60 mm rods. New plain Ø7 x Ø3.2 mm spacers are 2 and
-32 mm long. Existing frames, electronics, nuts and hardware files are reused.
+The **95 mm outward version** remains available for comparison:
 
-The current-head STEP shells are now stitched into a solid PCB/component body,
-including the actual sensor aperture; the source part is updated in place.
-The PCB underside is 4 mm above the added plate. Pin tails clear that plate by
-2.095 mm; the sensor clears the outer frame by 5.505 mm. The XT60E-F uses its
-real 25 mm flange-hole pitch, two M3 x 10 screws and M3 nuts. There are no case
-holes for a conductor through the sensor and no change to the original TC logger.
+Open [Hall-current-logger.iam](Hall-current-logger.iam) for the complete box,
+or [Hall-current-sandwich.iam](Hall-current-sandwich.iam) for the complete inner
+stack. The current head sits below the original red shelf in the supplied
+orientation, with the sensor facing outward and an internal loop to one rear
+XT60E-F. Wires are omitted. The original RTC, SD reader, ESP32 and display parts
+remain shared.
 
-Native checks found 215 leaf occurrences and no missing references or unhealthy
-features. Independent BRep checks tested 810 candidate solid pairs; only expected
-threaded engagements remain. Doctor has no affected blockers and all affected
-STEP mirrors are current. Measurements and ownership evidence are recorded in
-`current-layer-build.json`, `current-layer-check.json` and
-`current-layer-ownership-check.json`. The new additions are grounded for fit
-review; the inherited assembly relationships remain healthy. Physical fit,
-printed pilots and the actual wire loop still need a dry assembly.
+![Complete Hall sandwich, rendered offline from its saved STEP](hall-current-sandwich.png)
+
+The sleeve's nominal stack width is 95 mm. Its 113.29 mm
+length and other cross-section dimension remain. The display, carrier and keys
+are centered together on the widened front. Its native outline and bearing land
+are continuous; the added blank wing is gone. USB/SD access remains in its tested
+position. The rear has the XT60 and USB/SD openings only; the weather-sensor hole
+is removed. Each panel has six internal screw stations, including the new layer.
+
+The new 3 mm red plate is a structural sandwich member. The redundant inner
+frame and four tiny shims are removed. A 29 mm variant of the existing green
+panel post meets it directly and preserves the original panel screw stations.
+Four 27 mm rounded rectangular posts support the added layer and its additional
+panel fixings. Existing outer frames, four 95 mm tie rods, nuts and screws
+complete the full stack.
+
+The plate follows the print-tested red shelf: rounded outline, edge breaks and
+45-degree tapered boss roots. Its 57 x 39 mm PCB mounting pattern has straight
+Ø2.5 mm blind plastic pilots for M3 x 6 screws. Bosses seat on the actual bottom
+copper at 3.965 mm above the plate; the nominal laminate underside is 4 mm above
+it. A rounded front-edge relief clears the centered carrier connector. Pin tails
+clear the flat plate by 2.095 mm; the sensor clears the outer frame by 0.505 mm.
+
+The XT60 cut is the actual finished negative from the owner's
+`TempController-v2/tc-back-panel-150W.ipt`, including its polarized corner radii
+and screw seats. Two M3 x 10 screws and M3 nuts retain the connector on its
+25 mm flange pitch. There are no conductor holes through the case.
+
+The PCB is a native multibody import of [current-head-revA.step](current-head-revA.step),
+exported directly from `code/labkeeper-boards` with KiCad colors, solder mask,
+silkscreen and copper. Only the documented short Hall proxy is replaced by the
+existing corrected housing/aperture; the PCB is not fused into one grey body.
+Source hashes, export options and library-reader messages are in
+`current-head-import-check.json`.
+
+Feet follow the outer edges through `feet_side_edge_inset` and the depth-driven
+foot span. A temporary +10 mm width/depth change preserved their measured edge
+offsets; the final dimensions were restored. Evidence is in `current-layer-feet-check.json`.
+
+Native reference, relationship and solid-fit evidence is in
+`current-layer-check.json`, `hall-inward-fit-check.json`, `current-layer-structural-check.json`,
+`current-layer-xt60-check.json` and `hall-current-native-rename-check.json`.
+The original downloaded SD PCB has a 0.01147 mm nominal edge overlap with its
+print-tested post; the new post reproduces exactly the same contact, documented
+in `hall-current-legacy-sd-fit.json`. The original fit and USB/SD positions are
+preserved. Physical assembly, printed pilots and the actual wire loop still need
+a dry fit of this new variant. No new fabrication STLs are published here.
+
+The inward shelf's three small RTC/SD reference contacts reproduce the original
+tested shelf exactly; see `hall-inward-shelf-contact-check.json`. Both variants
+have no unexplained new solid contacts. These are CAD layout trials; electrical
+interference and the physical loop are not simulated.
 
 ## Rev A display panel for the original sandwich
 

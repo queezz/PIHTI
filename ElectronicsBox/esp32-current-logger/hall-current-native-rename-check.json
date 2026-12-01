@@ -1,0 +1,77 @@
+{
+  "renames": [
+    {
+      "old": "ElectronicsBox/esp32-current-logger/TC-current-layer-M3-tie-rod.iam",
+      "new": "ElectronicsBox/esp32-current-logger/Hall-current-M3-tie-rod.iam",
+      "native_references": [
+        "ContentCenter/Fastners/M3-nut.ipt",
+        "ElectronicsBox/esp32-current-logger/LK-current-layer-M3-rod-100.ipt"
+      ]
+    },
+    {
+      "old": "ElectronicsBox/esp32-current-logger/TC-current-head-layer.iam",
+      "new": "ElectronicsBox/esp32-current-logger/Hall-current-head-layer.iam",
+      "native_references": [
+        "ContentCenter/Fastners/M3x6-BHCS.ipt",
+        "ElectronicsBox/esp32-ambient-logger/temp-logger-base-plate-v2.ipt",
+        "ElectronicsBox/esp32-current-logger/LK-current-head-layer-plate.ipt",
+        "ElectronicsBox/esp32-current-logger/LK-current-head-revA-reference.ipt",
+        "ElectronicsBox/esp32-current-logger/LK-current-layer-spacer-32.ipt"
+      ]
+    },
+    {
+      "old": "ElectronicsBox/esp32-current-logger/TC-current-layer-sandwich.iam",
+      "new": "ElectronicsBox/esp32-current-logger/Hall-current-sandwich.iam",
+      "native_references": [
+        "ElectronicsBox/esp32-ambient-logger/shaft-10mm.ipt",
+        "ElectronicsBox/esp32-ambient-logger/STEPs/DS3231 RTC/DS2321 RTC.ipt",
+        "ElectronicsBox/esp32-ambient-logger/STEPs/ESP32-DevkitC32U.iam",
+        "ElectronicsBox/esp32-ambient-logger/STEPs/Product_TF Micro SD Card Memory Modul .iam",
+        "ElectronicsBox/esp32-ambient-logger/temp-logger-base-plate-v2.ipt",
+        "ElectronicsBox/esp32-ambient-logger/TempLoggerRev1.iam",
+        "ElectronicsBox/esp32-ambient-logger/temp-logger-shelf-v2.ipt",
+        "ElectronicsBox/esp32-current-logger/Hall-current-head-layer.iam",
+        "ElectronicsBox/esp32-current-logger/Hall-current-M3-tie-rod.iam",
+        "ElectronicsBox/esp32-current-logger/LK-current-layer-inner-panel-post.ipt",
+        "ElectronicsBox/modular-sensor-box/sensor-box-upper-mount-spacer.ipt"
+      ]
+    },
+    {
+      "old": "ElectronicsBox/esp32-current-logger/TC-current-layer-display-module.iam",
+      "new": "ElectronicsBox/esp32-current-logger/Hall-current-display-module.iam",
+      "native_references": [
+        "ContentCenter/Fastners/M2x4-SHCS.ipt",
+        "ContentCenter/Fastners/M3x8-BHCS.ipt",
+        "ElectronicsBox/esp32-current-logger/LK-current-layer-front-face.ipt",
+        "ElectronicsBox/esp32-current-logger/LK-front-panel-revA.ipt",
+        "ElectronicsBox/esp32-current-logger/LK-TC-logger-display-key.ipt",
+        "ElectronicsBox/esp32-current-logger/TC-logger-OLED-mount.iam"
+      ]
+    },
+    {
+      "old": "ElectronicsBox/esp32-current-logger/TC-current-layer-rear-module.iam",
+      "new": "ElectronicsBox/esp32-current-logger/Hall-current-rear-module.iam",
+      "native_references": [
+        "ContentCenter/Electrics/Amass_XT60E-F.iam",
+        "ContentCenter/Fastners/M3-nut.ipt",
+        "ContentCenter/Fastners/M3x10-BHCS.ipt",
+        "ContentCenter/Fastners/M3x8-BHCS.ipt",
+        "ElectronicsBox/esp32-current-logger/LK-current-layer-rear-panel.ipt"
+      ]
+    },
+    {
+      "old": "ElectronicsBox/esp32-current-logger/TC-current-layer-fit.iam",
+      "new": "ElectronicsBox/esp32-current-logger/Hall-current-logger.iam",
+      "native_references": [
+        "ElectronicsBox/esp32-current-logger/Hall-current-display-module.iam",
+        "ElectronicsBox/esp32-current-logger/Hall-current-rear-module.iam",
+        "ElectronicsBox/esp32-current-logger/Hall-current-sandwich.iam",
+        "ElectronicsBox/esp32-current-logger/LK-current-layer-sleeve.ipt"
+      ]
+    }
+  ],
+  "native_reference_and_constraint_health": "pass",
+  "old_files_retained_pending_checked_cleanup": false,
+  "save_recipe": "Native SaveAs and Save Copy As with native descriptor repair; both retired zero-view parents closed after saving their complete current state to Hall copies; fresh Hall graph reopened and verified.",
+  "rename_ledger_recorded": true
+}

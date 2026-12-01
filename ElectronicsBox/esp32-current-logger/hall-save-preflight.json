@@ -1,0 +1,31 @@
+{
+  "task_created_renames": "hall-current-native-rename-check.json",
+  "all_current_poses_equal_completed_fit_check": true,
+  "documents": [
+    {
+      "file": "Hall-current-M3-tie-rod.iam",
+      "dirty": true,
+      "views": 0,
+      "missing": []
+    },
+    {
+      "file": "Hall-current-head-layer.iam",
+      "dirty": true,
+      "views": 0,
+      "missing": []
+    },
+    {
+      "file": "Hall-current-display-module.iam",
+      "dirty": true,
+      "views": 0,
+      "missing": []
+    },
+    {
+      "file": "Hall-current-logger.iam",
+      "dirty": true,
+      "views": 0,
+      "missing": []
+    }
+  ],
+  "save_scope": "These four exact task-created Hall documents only; no dependency saves."
+}

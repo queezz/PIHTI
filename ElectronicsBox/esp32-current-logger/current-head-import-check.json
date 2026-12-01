@@ -1,0 +1,36 @@
+{
+  "source_repository": "code/labkeeper-boards",
+  "source_commit": "869242346210731468df1d756ccb3c6c0994609f",
+  "pcb": "boards/current-head/current-head.kicad_pcb",
+  "pcb_sha256": "f039be065fa4f00ce71c00460dbe68e7f15bcef8437781ef490cb752a86ca85f",
+  "step": "current-head-revA.step",
+  "step_sha256": "238564cacf05faddf84251e0db7c0baebba6c131ee0d48c5aa4104d545adf564",
+  "options": [
+    "--subst-models",
+    "--no-dnp",
+    "--drill-origin",
+    "--include-soldermask",
+    "--include-silkscreen",
+    "--include-pads",
+    "--include-tracks",
+    "--include-zones"
+  ],
+  "solid_bodies": 432,
+  "work_surfaces": 426,
+  "sensor_correction": "Retained the existing HO 6-P housing/aperture alone, replacing only the short HO8-NP proxy and preserving its original pin geometry. No PCB-wide knit/fuse.",
+  "export_messages": "KiCad returned 0 and wrote the STEP; two StepReaderData unresolved-reference messages occurred while reading the U3/U2 library models. Inspect those components when refreshing their source models.",
+  "sampled_face_appearances_before_pin_finish": {
+    "210,209,199": 31,
+    "38,37,37": 3,
+    "228,227,207": 3,
+    "218,205,0": 228,
+    "188,188,188": 164,
+    "149,149,149": 1,
+    "166,171,179": 1,
+    "255,255,255": 423,
+    "80,124,105": 2,
+    "PCB green": 1
+  },
+  "final_pin_finish": "Retained short-proxy pins use the existing metal appearance; the corrected housing remains separate.",
+  "final_color_verification": "Native STEP mirror rendered offline without recoloring; full sandwich has 42 source material colors. See hall-render-check.json."
+}
