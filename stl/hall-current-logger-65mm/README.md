@@ -79,3 +79,8 @@ with Open Cascade BRepMesh: **0.025 mm absolute deflection, 5 degrees angular
 deflection**. Write binary STL. Reload independently and verify the listed
 bounds, volumes, closed constituent solids, winding and bed contact. No existing
 coarse STL is used as a geometry source.
+
+The unused MAX mounting sketch was subsequently deleted from the native shelf.
+Native solid differences before/after are zero in both directions; all STL files
+remain unchanged. The manifest records the cleaned shelf's new source/STEP hashes
+and links the cleanup evidence.

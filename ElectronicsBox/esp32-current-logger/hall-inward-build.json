@@ -39,5 +39,7 @@
   "unused_MAX_mounts_removed": true,
   "sd_module": "Hall-SD-XH-module.iam",
   "initial_trial_fit_report": "hall-inward-fit-check.json",
-  "print_kit": "../../stl/hall-current-logger-65mm"
+  "print_kit": "../../stl/hall-current-logger-65mm",
+  "unused_MAX_sketch_removed": true,
+  "native_sketch_cleanup_report": "hall-sketch-cleanup-check.json"
 }

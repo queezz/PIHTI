@@ -89,6 +89,14 @@ saved catalog evidence without opening Inventor.
 
 ## Units, COM collections and proxies
 
+After removing or replacing a feature, inspect its profile sketches and their
+consumers. Delete task-obsoleted sketches with no remaining consumers; hiding
+them leaves an unfinished feature tree. Retain shared sketches that still drive
+live features. Check consumed status and visibility before the final save:
+healthy feature statuses alone do not detect an orphaned sketch. Removing the
+Hall shelf's MAX posts once left visible `Sketch7` behind; its native deletion
+was verified to leave the solid unchanged.
+
 For submission reference repairs, prefer `document.Save2(False)` after native
 health checks: it saves that document without recursively saving referenced
 parts. An assembly `Save()` during the 2026-11-21 Kawabata intake also migrated

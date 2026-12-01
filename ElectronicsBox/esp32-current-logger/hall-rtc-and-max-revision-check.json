@@ -101,5 +101,9 @@
   "top_document_saved_by_task": false,
   "rtc_mounts": "Original Sketch6 pattern moved; Extrusion6 and Chamfer9 tapered roots retained",
   "rtc_sketch_circle_count": 8,
-  "removed_MAX_mount_plane_z_mm": 2
+  "removed_MAX_mount_plane_z_mm": 2,
+  "removed_MAX_sketches": [
+    "Sketch7"
+  ],
+  "native_sketch_cleanup_report": "hall-sketch-cleanup-check.json"
 }

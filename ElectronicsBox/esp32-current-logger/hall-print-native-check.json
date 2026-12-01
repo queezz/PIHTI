@@ -147,5 +147,11 @@
     "unrelated_missing": [
       "BoronProbe_2026/parts/C25K22A4CU.iam"
     ]
+  },
+  "native_history_followup": {
+    "report": "hall-sketch-cleanup-check.json",
+    "source_sha256": "ce879f11270ad40c8c053670c2c45d8c046095a209e8608f742b8f2b133af9dc",
+    "step_sha256": "490ec096034190fe788c9e7547a7204077d0e227b8d38586b951f22c47d00849",
+    "all_print_meshes_unchanged": true
   }
 }

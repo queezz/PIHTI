@@ -6,6 +6,9 @@ remains authoritative for exact file changes.
 
 ## 2026-12-01
 
+- Removed the orphaned MAX mounting sketch from the Hall shelf. Verified that
+  the solid and printable STL are unchanged and refreshed their provenance.
+
 - Cleared the selected 65 mm Hall logger's working XH plug by rotating and
   relocating the RTC with its tested tapered mounts. Removed unused MAX
   mounts, added a Hall-only direct-XH SD reference, and prepared the complete

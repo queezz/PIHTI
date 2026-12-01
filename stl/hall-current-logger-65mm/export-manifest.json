@@ -433,9 +433,9 @@
       "quantity_per_box": 1,
       "source": "ElectronicsBox/esp32-current-logger/LK-Hall-inward-shelf.ipt",
       "model_state": "[Primary]",
-      "source_sha256": "d9ff6c25ee402b11eb64e7268d6ae660bca9546c440ced3566c53d394c365d57",
+      "source_sha256": "ce879f11270ad40c8c053670c2c45d8c046095a209e8608f742b8f2b133af9dc",
       "step_source": "ElectronicsBox/esp32-current-logger/LK-Hall-inward-shelf.ipt.step",
-      "step_sha256": "3adc64888a2705a8813408963337ddfc4107c678ae6465ad26492e2c036f3456",
+      "step_sha256": "490ec096034190fe788c9e7547a7204077d0e227b8d38586b951f22c47d00849",
       "native_bounds_mm": [
         [
           -45.0,
@@ -504,7 +504,10 @@
         "bed_contact_area_mm2": 5502.780718669492,
         "constituent_solids": []
       },
-      "selected_native_bodies": "all physical solids of selected model state"
+      "selected_native_bodies": "all physical solids of selected model state",
+      "prior_native_source_sha256": "d9ff6c25ee402b11eb64e7268d6ae660bca9546c440ced3566c53d394c365d57",
+      "prior_step_sha256": "3adc64888a2705a8813408963337ddfc4107c678ae6465ad26492e2c036f3456",
+      "native_history_cleanup": "Unused Sketch7 deleted; native symmetric difference is zero in both directions. Existing printable mesh retained."
     },
     {
       "file": "hall65-outer-frame.stl",
@@ -1123,5 +1126,7 @@
         ]
       }
     ]
-  }
+  },
+  "native_history_cleanup_evidence": "../../ElectronicsBox/esp32-current-logger/hall-sketch-cleanup-check.json",
+  "source_revision_note": "The shelf source hash includes the orphan-sketch cleanup. Other source hashes identify the original print-export snapshot; later owner resaves are outside this cleanup."
 }
