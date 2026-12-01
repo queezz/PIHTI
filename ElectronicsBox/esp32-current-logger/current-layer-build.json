@@ -50,11 +50,13 @@
   "contact_classification": "Expected thread, plastic-pilot, soldered-header and key press-fit contacts; unchanged legacy SD edge contact. See complete occurrence-qualified current-layer-check.json.",
   "top_modules": [
     "LK-current-layer-sleeve.ipt",
-    "TC-current-layer-sandwich.iam",
-    "TC-current-layer-display-module.iam",
-    "TC-current-layer-rear-module.iam"
+    "Hall-current-sandwich.iam",
+    "Hall-current-display-module.iam",
+    "Hall-current-rear-module.iam"
   ],
-  "sandwich_added_module": "TC-current-head-layer.iam",
-  "inward_alternative": "Hall-current-inward-trial.iam",
-  "inward_nominal_width_mm": 65
+  "sandwich_added_module": "Hall-current-head-layer.iam",
+  "inward_nominal_width_mm": 65,
+  "design_role": "95 mm outward alternative",
+  "selected_assembly": "Hall-current-inward-trial.iam",
+  "owner_selection_date": "2026-12-01"
 }

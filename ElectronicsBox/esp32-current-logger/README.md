@@ -1,11 +1,13 @@
 # ESP32 current logger
 
-The Hall current logger adds its Rev A sensor board to the proven ESP32 sandwich, with a centered OLED/button panel and one rear XT60 current input.
+The selected Hall current logger is the 65 mm inward-sensor design, with a centered OLED/button panel and one rear XT60 current input (owner, 2026-12-01).
 
-## Hall current logger variants
+## Selected 65 mm Hall current logger
 
-The fresh [inward trial](Hall-current-inward-trial.iam) turns the Hall sensor
-into the middle section and reduces the nominal stack width to **65 mm**.
+Open [Hall-current-inward-trial.iam](Hall-current-inward-trial.iam) for the
+selected complete box. The owner chose this **65 mm** inward design on
+2026-12-01; its existing native filename is retained. The Hall sensor faces
+into the middle section.
 Open [Hall-inward-sandwich.iam](Hall-inward-sandwich.iam) to inspect the inner
 assembly. The Hall mounting plate itself closes that end of the sandwich;
 the additional outer frame and four outer posts are unnecessary. Its separate
@@ -19,11 +21,14 @@ to the plate. Its blind M3 pilots leave a 1 mm closed floor and 0.545 mm
 screw-tip clearance. The display group is centered on the narrower front. Separate
 front/rear panels retain four panel fixings each, and the rear XT60 uses the
 same tested TempController mounting geometry. The sleeve, rods and panels
-belong to this trial; it does not alter the outward variant's dimensions.
+belong to the selected design. The 95 mm outward variant is retained separately.
 Both Hall sleeves are engraved `Hall Logger`.
 The [complete inward box view](hall-inward-box.png) shows the centered controls.
 
-The **95 mm outward version** remains available for comparison:
+## 95 mm outward alternative
+
+The **95 mm outward version** remains available for comparison. It is not the
+selected Hall logger design.
 
 Open [Hall-current-logger.iam](Hall-current-logger.iam) for the complete box,
 or [Hall-current-sandwich.iam](Hall-current-sandwich.iam) for the complete inner
@@ -78,12 +83,12 @@ The original downloaded SD PCB has a 0.01147 mm nominal edge overlap with its
 print-tested post; the new post reproduces exactly the same contact, documented
 in `hall-current-legacy-sd-fit.json`. The original fit and USB/SD positions are
 preserved. Physical assembly, printed pilots and the actual wire loop still need
-a dry fit of this new variant. No new fabrication STLs are published here.
+a dry fit of the selected design. No new fabrication STLs are published here.
 
 The inward shelf's three small RTC/SD reference contacts reproduce the original
 tested shelf exactly; see `hall-inward-shelf-contact-check.json`. Both variants
-have no unexplained new solid contacts. These are CAD layout trials; electrical
-interference and the physical loop are not simulated.
+have no unexplained new solid contacts. Selection does not constitute a physical
+print test; electrical interference and the physical loop are not simulated.
 
 ## Rev A display panel for the original sandwich
 

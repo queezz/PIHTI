@@ -1,6 +1,4 @@
 ---
-hero: true
-featured: true
 status: draft
 tags: [ESP32, display, enclosure]
 ---

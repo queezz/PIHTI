@@ -19,11 +19,13 @@
   "display_center_world_x_mm": 2.5,
   "xt60_center_world_x_mm": 19.5,
   "panel_screws_each": 4,
-  "status": "Complete native trial; healthy references/features/relationships; no unexplained new solid contacts; STEP mirrors current. Physical dry fit pending.",
+  "status": "Owner-selected 65 mm design; verified native geometry unchanged from inward trial. Physical dry fit pending.",
   "shared_unchanged_electronics": true,
   "wires_modelled": false,
   "blind_pilot_floor_mm": 1,
   "m3_screw_tip_to_floor_mm": 0.545,
   "fit_report": "hall-inward-fit-check.json",
-  "legacy_contact_proof": "hall-inward-shelf-contact-check.json"
+  "legacy_contact_proof": "hall-inward-shelf-contact-check.json",
+  "design_role": "selected main Hall current logger",
+  "owner_selection_date": "2026-12-01"
 }

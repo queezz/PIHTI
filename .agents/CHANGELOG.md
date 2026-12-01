@@ -6,6 +6,9 @@ remains authoritative for exact file changes.
 
 ## 2026-12-01
 
+- Selected the 65 mm inward Hall current logger as the main design. Retained
+  the verified native assembly path and the 95 mm outward comparison version.
+
 - Reworked the full Hall current logger sandwich around the owner's tested
   rounded rectangular posts, tapered PCB bosses and TempController XT60 seat.
   Centered the controls, removed the weather opening and redundant shims,
