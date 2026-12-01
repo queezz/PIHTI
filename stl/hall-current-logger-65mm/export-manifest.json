@@ -1,0 +1,1127 @@
+{
+  "assembly": "ElectronicsBox/esp32-current-logger/Hall-current-inward-trial.iam",
+  "date": "2026-12-01",
+  "units": "mm",
+  "format": "binary STL",
+  "tessellation": {
+    "engine": "Open Cascade BRepMesh",
+    "absolute_linear_deflection_mm": 0.025,
+    "angular_deflection_degrees": 5
+  },
+  "destination": "stl/hall-current-logger-65mm",
+  "files": [
+    {
+      "file": "hall65-sleeve-with-grips.stl",
+      "quantity_per_box": 1,
+      "source": "ElectronicsBox/esp32-current-logger/LK-Hall-inward-sleeve.ipt",
+      "model_state": "[Primary]",
+      "source_sha256": "48e1a3d86e640efe2bc342fa53ac46297545bfaaab2bf7c74601f30535a5426d",
+      "step_source": "ElectronicsBox/esp32-current-logger/LK-Hall-inward-sleeve.ipt.step",
+      "step_sha256": "506198685cdb8fbe4ad1265d87dc4b2c068d9f0ebfdc54c3c63efeaa1b56f7f9",
+      "native_bounds_mm": [
+        [
+          -36.60000000000001,
+          -40.499999999999986,
+          0.0
+        ],
+        [
+          36.60000000000001,
+          40.099999999999994,
+          113.291421356237
+        ]
+      ],
+      "native_volume_mm3": 98074.70228937833,
+      "orientation": "Rear end down; keep both grip volumes with the sleeve for fuzzy skin.",
+      "native_to_print_transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.19999999950293557
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          2.6645352591003757e-15
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "stl_sha256": "e9042772cc4675c0b3ddccd7342c0b8f2c0b98581a22e4025c46357b7b46e043",
+      "verification": {
+        "triangles": 1353736,
+        "watertight": false,
+        "consistent_winding": true,
+        "positive_volume": true,
+        "bounds_mm": [
+          [
+            -36.599998474121094,
+            -40.29999923706055,
+            2.6645352591003757e-15
+          ],
+          [
+            36.599998474121094,
+            40.29999923706055,
+            113.29141998291016
+          ]
+        ],
+        "dimensions_mm": [
+          73.19999694824219,
+          80.5999984741211,
+          113.29141998291016
+        ],
+        "max_bounds_difference_mm": 1.5258789076710855e-06,
+        "relative_volume_difference": 4.603850165507987e-05,
+        "bed_contact_area_mm2": 473.9402278928246,
+        "constituent_solids": [
+          {
+            "solid": 0,
+            "watertight": true,
+            "consistent_winding": true,
+            "positive_volume": true,
+            "triangles": 1352336
+          },
+          {
+            "solid": 1,
+            "watertight": true,
+            "consistent_winding": true,
+            "positive_volume": true,
+            "triangles": 700
+          },
+          {
+            "solid": 2,
+            "watertight": true,
+            "consistent_winding": true,
+            "positive_volume": true,
+            "triangles": 700
+          }
+        ],
+        "touching_solids_note": "Separate closed native case and grip volumes retained. Welding across their shared contact faces is nonmanifold; import as parts of one object, preserving the grip regions."
+      },
+      "selected_native_bodies": [
+        "case",
+        "grip"
+      ]
+    },
+    {
+      "file": "hall65-retainer.stl",
+      "quantity_per_box": 1,
+      "source": "ElectronicsBox/esp32-current-logger/LK-Hall-inward-sleeve.ipt",
+      "model_state": "[Primary]",
+      "source_sha256": "48e1a3d86e640efe2bc342fa53ac46297545bfaaab2bf7c74601f30535a5426d",
+      "step_source": "ElectronicsBox/esp32-current-logger/LK-Hall-inward-sleeve.ipt.step",
+      "step_sha256": "506198685cdb8fbe4ad1265d87dc4b2c068d9f0ebfdc54c3c63efeaa1b56f7f9",
+      "native_bounds_mm": [
+        [
+          -33.675735931288074,
+          -38.17573593128809,
+          108.53284271247432
+        ],
+        [
+          33.67573593128806,
+          38.17573593128805,
+          112.04999999999968
+        ]
+      ],
+      "native_volume_mm3": 2606.0624803637197,
+      "orientation": "Broad flat bearing face down.",
+      "native_to_print_transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -3.552713678800501e-15
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          3.552713678800501e-15
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          112.05
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "stl_sha256": "02bdf5d15b7d95c4b99cde4beddc58e9d61799346141f1c1459cd83ae1ba266b",
+      "verification": {
+        "triangles": 3844,
+        "watertight": true,
+        "consistent_winding": true,
+        "positive_volume": true,
+        "bounds_mm": [
+          [
+            -33.67573547363281,
+            -38.17573547363281,
+            -1.8353149912103597e-16
+          ],
+          [
+            33.67573547363281,
+            38.17573547363281,
+            3.5171573162078857
+          ]
+        ],
+        "dimensions_mm": [
+          67.35147094726562,
+          76.35147094726562,
+          3.5171573162078857
+        ],
+        "max_bounds_difference_mm": 4.5765529677055383e-07,
+        "relative_volume_difference": 7.759121025210289e-05,
+        "bed_contact_area_mm2": 420.2699872630801,
+        "constituent_solids": []
+      },
+      "selected_native_bodies": [
+        "retainer"
+      ]
+    },
+    {
+      "file": "hall65-front-panel.stl",
+      "quantity_per_box": 1,
+      "source": "ElectronicsBox/esp32-current-logger/LK-Hall-inward-front-panel.ipt",
+      "model_state": "[Primary]",
+      "source_sha256": "4bf97cd19d49b23d3b6d22127cb9c016306f8928d647491dc85c1766e99924a6",
+      "step_source": "ElectronicsBox/esp32-current-logger/LK-Hall-inward-front-panel.ipt.step",
+      "step_sha256": "4f2168ca5535f3f4672c372e0d9bf3b8163764e039017e5d018bdc6d13c86af6",
+      "native_bounds_mm": [
+        [
+          -36.7,
+          -8.0,
+          -34.69999999999999
+        ],
+        [
+          36.7,
+          6.35,
+          29.699999999999996
+        ]
+      ],
+      "native_volume_mm3": 22715.211105130373,
+      "orientation": "Exterior face down, mounting ears upward.",
+      "native_to_print_transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          2.4999999999999982
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          6.350000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "stl_sha256": "28a47455f1da1cfa048feb5e80b14173da0bb6e438b4a50a81b8ddaa26479aed",
+      "verification": {
+        "triangles": 23428,
+        "watertight": true,
+        "consistent_winding": true,
+        "positive_volume": true,
+        "bounds_mm": [
+          [
+            -36.70000076293945,
+            -32.20000076293945,
+            3.552713678800501e-15
+          ],
+          [
+            36.70000076293945,
+            32.20000076293945,
+            14.350000381469727
+          ]
+        ],
+        "dimensions_mm": [
+          73.4000015258789,
+          64.4000015258789,
+          14.350000381469723
+        ],
+        "max_bounds_difference_mm": 6.629394491142193e-07,
+        "relative_volume_difference": 3.805294276465794e-05,
+        "bed_contact_area_mm2": 3762.5151851040087,
+        "constituent_solids": []
+      },
+      "selected_native_bodies": "all physical solids of selected model state"
+    },
+    {
+      "file": "hall65-rear-panel.stl",
+      "quantity_per_box": 1,
+      "source": "ElectronicsBox/esp32-current-logger/LK-Hall-inward-rear-panel.ipt",
+      "model_state": "[Primary]",
+      "source_sha256": "c5d7a27795399b53815e1af28c93700b57632e78d77c1851312883e4240670b4",
+      "step_source": "ElectronicsBox/esp32-current-logger/LK-Hall-inward-rear-panel.ipt.step",
+      "step_sha256": "3b96332992cb951bf61a5364710729a7bb0aa04c0bcfef9f485d6faa6c1824f1",
+      "native_bounds_mm": [
+        [
+          -36.99999999999999,
+          -16.0,
+          -35.000000000000014
+        ],
+        [
+          36.99999999999999,
+          3.0000000000000004,
+          29.999999999999986
+        ]
+      ],
+      "native_volume_mm3": 14871.994711832534,
+      "orientation": "Exterior face down, mounting ears upward.",
+      "native_to_print_transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          2.4999999999999982
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          3.000000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "stl_sha256": "0dcd945f4fedcd65c8f9f9848543a08cb2205bacd1a9304fe7d5a0c1037e6178",
+      "verification": {
+        "triangles": 23978,
+        "watertight": true,
+        "consistent_winding": true,
+        "positive_volume": true,
+        "bounds_mm": [
+          [
+            -37.0,
+            -32.5,
+            3.1086244689504383e-15
+          ],
+          [
+            37.0,
+            32.5,
+            19.0
+          ]
+        ],
+        "dimensions_mm": [
+          74.0,
+          65.0,
+          18.999999999999996
+        ],
+        "max_bounds_difference_mm": 7.105427357601002e-15,
+        "relative_volume_difference": 9.57759637985716e-07,
+        "bed_contact_area_mm2": 4065.512422901882,
+        "constituent_solids": []
+      },
+      "selected_native_bodies": "all physical solids of selected model state"
+    },
+    {
+      "file": "hall65-sensor-mounting-plate.stl",
+      "quantity_per_box": 1,
+      "source": "ElectronicsBox/esp32-current-logger/LK-Hall-inward-head-plate.ipt",
+      "model_state": "[Primary]",
+      "source_sha256": "708f2756ae0ae77747b2a2368b3d91d3df1a5f255dd9e5c5533d0788381dffe5",
+      "step_source": "ElectronicsBox/esp32-current-logger/LK-Hall-inward-head-plate.ipt.step",
+      "step_sha256": "12478a1dc2f575db46c5bf88be3afbedd82b7a58bc9db708fd78494e955c5a24",
+      "native_bounds_mm": [
+        [
+          -45.0,
+          -32.5,
+          0.0
+        ],
+        [
+          45.0,
+          32.5,
+          5.965
+        ]
+      ],
+      "native_volume_mm3": 17582.651201272394,
+      "orientation": "Flat plate back down; tapered PCB bosses upward.",
+      "native_to_print_transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          9.992007221626409e-16
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "stl_sha256": "a035209038dbeb194566361154f67ddeb3124b8f90516167894e75beadaa1ad3",
+      "verification": {
+        "triangles": 15356,
+        "watertight": true,
+        "consistent_winding": true,
+        "positive_volume": true,
+        "bounds_mm": [
+          [
+            -45.0,
+            -32.5,
+            9.992007221626409e-16
+          ],
+          [
+            45.0,
+            32.5,
+            5.965000152587891
+          ]
+        ],
+        "dimensions_mm": [
+          90.0,
+          65.0,
+          5.96500015258789
+        ],
+        "max_bounds_difference_mm": 1.5258788987893013e-07,
+        "relative_volume_difference": 1.1822464465377749e-05,
+        "bed_contact_area_mm2": 5623.196956794767,
+        "constituent_solids": []
+      },
+      "selected_native_bodies": "all physical solids of selected model state"
+    },
+    {
+      "file": "hall65-electronics-shelf.stl",
+      "quantity_per_box": 1,
+      "source": "ElectronicsBox/esp32-current-logger/LK-Hall-inward-shelf.ipt",
+      "model_state": "[Primary]",
+      "source_sha256": "d9ff6c25ee402b11eb64e7268d6ae660bca9546c440ced3566c53d394c365d57",
+      "step_source": "ElectronicsBox/esp32-current-logger/LK-Hall-inward-shelf.ipt.step",
+      "step_sha256": "3adc64888a2705a8813408963337ddfc4107c678ae6465ad26492e2c036f3456",
+      "native_bounds_mm": [
+        [
+          -45.0,
+          -32.50000000000001,
+          0.0
+        ],
+        [
+          45.0,
+          32.49999999999999,
+          9.000000000000002
+        ]
+      ],
+      "native_volume_mm3": 12177.088781937757,
+      "orientation": "Flat plate back down; bosses upward.",
+      "native_to_print_transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -3.552713678800501e-15
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          7.105427357601002e-15
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.3306690738754696e-16
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "stl_sha256": "b7f1aa1ce20e8d5c5417b012ab5953fc976b19ea5ce394bc79fdf981c5350b0f",
+      "verification": {
+        "triangles": 23950,
+        "watertight": true,
+        "consistent_winding": true,
+        "positive_volume": true,
+        "bounds_mm": [
+          [
+            -45.0,
+            -32.5,
+            3.3306690738754696e-16
+          ],
+          [
+            45.0,
+            32.5,
+            9.0
+          ]
+        ],
+        "dimensions_mm": [
+          90.0,
+          65.0,
+          9.0
+        ],
+        "max_bounds_difference_mm": 7.105427357601002e-15,
+        "relative_volume_difference": 6.53963007238305e-05,
+        "bed_contact_area_mm2": 5502.780718669492,
+        "constituent_solids": []
+      },
+      "selected_native_bodies": "all physical solids of selected model state"
+    },
+    {
+      "file": "hall65-outer-frame.stl",
+      "quantity_per_box": 1,
+      "source": "ElectronicsBox/esp32-ambient-logger/temp-logger-base-plate-v2.ipt",
+      "model_state": "[Primary]",
+      "source_sha256": "00d42867f3723b94cb143d30ede3b68fd4183a34ca50f7c9c078f415dd68f47d",
+      "step_source": "ElectronicsBox/esp32-ambient-logger/temp-logger-base-plate-v2.ipt.step",
+      "step_sha256": "2a60b2d1af8a020a0552278b9af53a41525c606686bd50d1b032a7367aba48c3",
+      "native_bounds_mm": [
+        [
+          -45.0,
+          -35.0,
+          0.0
+        ],
+        [
+          50.0,
+          35.0,
+          3.0000000000000004
+        ]
+      ],
+      "native_volume_mm3": 7363.207618220986,
+      "orientation": "Broad frame face down.",
+      "native_to_print_transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -2.5
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.1086244689504383e-15
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "stl_sha256": "d0d16e65dd003ec8ad719aa806ae3f622d8626c0c3d27609136c1a6e720ff1f9",
+      "verification": {
+        "triangles": 12398,
+        "watertight": true,
+        "consistent_winding": true,
+        "positive_volume": true,
+        "bounds_mm": [
+          [
+            -47.5,
+            -35.0,
+            3.1086244689504383e-15
+          ],
+          [
+            47.5,
+            35.0,
+            3.0
+          ]
+        ],
+        "dimensions_mm": [
+          95.0,
+          70.0,
+          2.999999999999997
+        ],
+        "max_bounds_difference_mm": 6.217248937900877e-15,
+        "relative_volume_difference": 1.2875626073499914e-05,
+        "bed_contact_area_mm2": 2199.008367108141,
+        "constituent_solids": []
+      },
+      "selected_native_bodies": "all physical solids of selected model state"
+    },
+    {
+      "file": "hall65-outer-post-17p49mm.stl",
+      "quantity_per_box": 4,
+      "source": "ElectronicsBox/modular-sensor-box/sensor-box-upper-mount-spacer.ipt",
+      "model_state": "[Primary]",
+      "source_sha256": "1bd9e6cdc0a4bf1fac10bdd6539d6d269780205ec12618d30a1bd2b6e1b28dce",
+      "step_source": "ElectronicsBox/modular-sensor-box/sensor-box-upper-mount-spacer.ipt.step",
+      "step_sha256": "9685a7af27351e7849a5b42427fa456bfb151ac9524695f9c4b1ad6e0d08e9df",
+      "native_bounds_mm": [
+        [
+          -3.5,
+          -9.5,
+          0.0
+        ],
+        [
+          3.5000000000000018,
+          3.4999999999999987,
+          17.49
+        ]
+      ],
+      "native_volume_mm3": 1304.9444395468781,
+      "orientation": "Flat axial end down; rod bore vertical.",
+      "native_to_print_transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          3.0000000499999997
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          1.6653345369377348e-16
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "stl_sha256": "8680abafcc14f4ac387fdc22ddfc04f5f28df721e949368a22b50907bc776467",
+      "verification": {
+        "triangles": 5424,
+        "watertight": true,
+        "consistent_winding": true,
+        "positive_volume": true,
+        "bounds_mm": [
+          [
+            -3.5,
+            -6.5,
+            1.6653345369377348e-16
+          ],
+          [
+            3.5,
+            6.5,
+            17.489999771118164
+          ]
+        ],
+        "dimensions_mm": [
+          7.0,
+          13.0,
+          17.489999771118164
+        ],
+        "max_bounds_difference_mm": 2.2888183437430598e-07,
+        "relative_volume_difference": 8.377783301115196e-06,
+        "bed_contact_area_mm2": 53.452588595983116,
+        "constituent_solids": []
+      },
+      "selected_native_bodies": "all physical solids of selected model state"
+    },
+    {
+      "file": "hall65-inner-post-29mm.stl",
+      "quantity_per_box": 4,
+      "source": "ElectronicsBox/esp32-current-logger/LK-current-layer-inner-panel-post.ipt",
+      "model_state": "[Primary]",
+      "source_sha256": "2478bb221f6cc67ec806c7518f7370763e2fb2ffd7162ffbb8f84697c4720a6b",
+      "step_source": "ElectronicsBox/esp32-current-logger/LK-current-layer-inner-panel-post.ipt.step",
+      "step_sha256": "411a39ce795d64eade135594384489c85c491d5c00467a7d825c70e727257427",
+      "native_bounds_mm": [
+        [
+          -3.5,
+          -9.5,
+          0.0
+        ],
+        [
+          3.5000000000000018,
+          3.4999999999999987,
+          29.000000000000004
+        ]
+      ],
+      "native_volume_mm3": 2195.675835443417,
+      "orientation": "Flat axial end down; rod bore vertical.",
+      "native_to_print_transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          3.0000000499999997
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.3306690738754696e-16
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "stl_sha256": "ff96c2ceecef72328471b9f3ac2a0d96667392b6179d8fc2e98eb8f1c787e6ba",
+      "verification": {
+        "triangles": 5430,
+        "watertight": true,
+        "consistent_winding": true,
+        "positive_volume": true,
+        "bounds_mm": [
+          [
+            -3.5,
+            -6.5,
+            3.3306690738754696e-16
+          ],
+          [
+            3.5,
+            6.5,
+            29.0
+          ]
+        ],
+        "dimensions_mm": [
+          7.0,
+          13.0,
+          29.0
+        ],
+        "max_bounds_difference_mm": 9.999999983634211e-08,
+        "relative_volume_difference": 4.535093632985171e-06,
+        "bed_contact_area_mm2": 53.452588595983116,
+        "constituent_solids": []
+      },
+      "selected_native_bodies": "all physical solids of selected model state"
+    },
+    {
+      "file": "hall65-pcb-spacer-3mm.stl",
+      "quantity_per_box": 4,
+      "source": "ElectronicsBox/esp32-ambient-logger/shaft-10mm.ipt",
+      "model_state": "[Primary]",
+      "source_sha256": "6d121076dd4f3868fdbe22605eae30e0d2bf1edc4ea327f95e4fc1269ae0b340",
+      "step_source": "ElectronicsBox/esp32-ambient-logger/shaft-10mm.ipt.step",
+      "step_sha256": "025f1e35b75c84cb91b2e9c40436bece53cd73e7355c075883d35483a3c18e4e",
+      "native_bounds_mm": [
+        [
+          -3.5000000000000004,
+          -3.500000000000001,
+          0.0
+        ],
+        [
+          3.499999999999999,
+          3.5,
+          3.0000000000000004
+        ]
+      ],
+      "native_volume_mm3": 93.0587614034027,
+      "orientation": "Flat end down. Source filename is historical; actual spacer height is 3 mm.",
+      "native_to_print_transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "stl_sha256": "25a96350b2b0409279ae1f9bf2ce77a60e8a8754767760a85dc043abdb324a4f",
+      "verification": {
+        "triangles": 3496,
+        "watertight": true,
+        "consistent_winding": true,
+        "positive_volume": true,
+        "bounds_mm": [
+          [
+            -3.5,
+            -3.5,
+            0.0
+          ],
+          [
+            3.5,
+            3.5,
+            3.0
+          ]
+        ],
+        "dimensions_mm": [
+          7.0,
+          7.0,
+          3.0
+        ],
+        "max_bounds_difference_mm": 4.440892098500626e-16,
+        "relative_volume_difference": 3.975430837301201e-05,
+        "bed_contact_area_mm2": 18.15009189090921,
+        "constituent_solids": []
+      },
+      "selected_native_bodies": "all physical solids of selected model state"
+    },
+    {
+      "file": "hall65-key.stl",
+      "quantity_per_box": 3,
+      "source": "ElectronicsBox/esp32-current-logger/LK-TC-logger-display-key.ipt",
+      "model_state": "[Primary]",
+      "source_sha256": "d4a7e5c749957471743c50116a8345a7e1a0785deaa3614954521f7d3e3365ed",
+      "step_source": "ElectronicsBox/esp32-current-logger/LK-TC-logger-display-key.ipt.step",
+      "step_sha256": "05ae42705656f5dc35ecd584d714361e5362fe9e24e54464f62236bff0e9a8f2",
+      "native_bounds_mm": [
+        [
+          -6.0,
+          0.0,
+          -6.0
+        ],
+        [
+          6.0,
+          3.0,
+          6.0
+        ]
+      ],
+      "native_volume_mm3": 308.6354468306439,
+      "orientation": "Closed finger face down, socket upward.",
+      "native_to_print_transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          4.440892098500626e-16
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -0.0
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          3.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "stl_sha256": "11d12fc1364627e2e9ea73f35fc9a2cb6ad7db3fcea60ea83acdb24ab8e1ecf6",
+      "verification": {
+        "triangles": 4374,
+        "watertight": true,
+        "consistent_winding": true,
+        "positive_volume": true,
+        "bounds_mm": [
+          [
+            -6.0,
+            -6.0,
+            0.0
+          ],
+          [
+            6.0,
+            6.0,
+            3.0
+          ]
+        ],
+        "dimensions_mm": [
+          12.0,
+          12.0,
+          3.0
+        ],
+        "max_bounds_difference_mm": 8.881784197001252e-16,
+        "relative_volume_difference": 0.00037197048499987685,
+        "bed_contact_area_mm2": 96.73820518242059,
+        "constituent_solids": []
+      },
+      "selected_native_bodies": "all physical solids of selected model state"
+    },
+    {
+      "file": "hall65-oled-spacer-2p54mm.stl",
+      "quantity_per_box": 2,
+      "source": "ElectronicsBox/esp32-current-logger/LK-OLED-insulating-standoff.ipt",
+      "model_state": "[Primary]",
+      "source_sha256": "4db3e5d54548a5f7f2f770578b062e92e7fef96f53f26d68a3157939620968c3",
+      "step_source": "ElectronicsBox/esp32-current-logger/Hall-current-inward-trial.iam.step",
+      "step_sha256": "267c076d93ccab1d86b0fd00184d04a944f56dfa605eca73bda260c63aefba5c",
+      "native_bounds_mm": [
+        [
+          -2.3,
+          0.0,
+          -2.3
+        ],
+        [
+          2.3,
+          2.54,
+          2.3
+        ]
+      ],
+      "native_volume_mm3": 35.010693929766546,
+      "orientation": "Flat annular end down; bore vertical.",
+      "native_to_print_transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          2.220446049250313e-16
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -0.0
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          2.539999999999993
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "stl_sha256": "15cbb74bd73c830b9a2a84323b80936428c1e1a1c07b3955eeee372ddf028c81",
+      "verification": {
+        "triangles": 1160,
+        "watertight": true,
+        "consistent_winding": true,
+        "positive_volume": true,
+        "bounds_mm": [
+          [
+            -2.299999952316284,
+            -2.2998650074005127,
+            0.0
+          ],
+          [
+            2.2994601726531982,
+            2.2998650074005127,
+            2.5399999618530273
+          ]
+        ],
+        "dimensions_mm": [
+          4.599460124969482,
+          4.599730014801025,
+          2.5399999618530273
+        ],
+        "max_bounds_difference_mm": 0.0005398273468020243,
+        "relative_volume_difference": 0.0003129311907366362,
+        "bed_contact_area_mm2": 13.779424613098396,
+        "constituent_solids": []
+      },
+      "selected_native_bodies": "all physical solids of selected model state"
+    },
+    {
+      "file": "hall65-oled-spacer-2p52mm.stl",
+      "quantity_per_box": 2,
+      "source": "ElectronicsBox/esp32-current-logger/LK-OLED-insulating-standoff.ipt",
+      "model_state": "Lower pads 2.52 mm",
+      "source_sha256": "4db3e5d54548a5f7f2f770578b062e92e7fef96f53f26d68a3157939620968c3",
+      "step_source": "ElectronicsBox/esp32-current-logger/Hall-current-inward-trial.iam.step",
+      "step_sha256": "267c076d93ccab1d86b0fd00184d04a944f56dfa605eca73bda260c63aefba5c",
+      "native_bounds_mm": [
+        [
+          -2.3,
+          0.0,
+          -2.3
+        ],
+        [
+          2.3,
+          2.52,
+          2.3
+        ]
+      ],
+      "native_volume_mm3": 34.73501917441405,
+      "orientation": "Flat annular end down; bore vertical.",
+      "native_to_print_transform_mm": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          2.220446049250313e-16
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -0.0
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          2.519999999999998
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "stl_sha256": "3ca9be35c6eb054776c545a874e031e9f5c0cc28de6519e5dd76a7d6b801ee5c",
+      "verification": {
+        "triangles": 1160,
+        "watertight": true,
+        "consistent_winding": true,
+        "positive_volume": true,
+        "bounds_mm": [
+          [
+            -2.299999952316284,
+            -2.2998650074005127,
+            -1.7763568394002505e-15
+          ],
+          [
+            2.2994601726531982,
+            2.2998650074005127,
+            2.5199999809265137
+          ]
+        ],
+        "dimensions_mm": [
+          4.599460124969482,
+          4.599730014801025,
+          2.5199999809265154
+        ],
+        "max_bounds_difference_mm": 0.0005398273468020243,
+        "relative_volume_difference": 0.0003129237434176442,
+        "bed_contact_area_mm2": 13.779424613098396,
+        "constituent_solids": []
+      },
+      "selected_native_bodies": "all physical solids of selected model state"
+    }
+  ],
+  "status": "Verified for printing; physical dry fit pending",
+  "native_measurement_source": "Refreshed native preflight after RTC, MAX and SD revisions; all printable features and references healthy. Unsaved owner metadata preserved.",
+  "assembly_sha256": "f1ac93682253e65bd15df90bc9175eabfa870d789090fe3e440bdf9870c88de4",
+  "unique_stl_files": 13,
+  "printed_pieces_per_box": 26,
+  "visual_review": "Inspected every supplied bed orientation, curved sleeve corners, panel ears, tapered roots, bores and keys in print-orientations.png.",
+  "sleeve_geometry": "The sleeve STL preserves three touching closed solids, without a Boolean union; individual watertight checks pass. The named-parts 3MF is an alternative container for grip-specific fuzzy skin.",
+  "sd_connection": "Direct soldered six-way XH header; clip tails to about 1 mm beyond 1.25 mm PCB. XH 2.50 mm pitch versus SD 2.54 mm pads requires slight end-lead adjustment.",
+  "normal_head_connection": "J1 LOGGER six-way only; optional AUX/CAL left unconnected.",
+  "fit_evidence": "../../ElectronicsBox/esp32-current-logger/hall-wired-layout-check.json",
+  "oled_step_extraction": "Both installed spacer model states extracted afresh from the current full assembly STEP; native bounds and volumes checked independently.",
+  "source_input_note": "Includes the owner's saved working front-panel and top-assembly inputs; their hashes identify the exact sources used.",
+  "alternate_sleeve_container": {
+    "file": "hall65-sleeve-with-grips.3mf",
+    "sha256": "a96a5b948f7c4768fd84fe6df1893ba5e1200f86570b0d4147df79a5aca42371",
+    "purpose": "Alternative sleeve container retaining three closed named parts for grip-specific fuzzy skin. No slicer profile or print settings embedded. Print this OR the sleeve STL, not both.",
+    "units": "mm",
+    "parts": [
+      {
+        "name": "Sleeve case",
+        "triangles": 1352336,
+        "watertight": true,
+        "bounds_mm": [
+          [
+            -35.599998474121094,
+            -40.29999923706055,
+            2.6645352591003757e-15
+          ],
+          [
+            35.599998474121094,
+            40.29999923706055,
+            113.29141998291016
+          ]
+        ]
+      },
+      {
+        "name": "Grip right",
+        "triangles": 700,
+        "watertight": true,
+        "bounds_mm": [
+          [
+            34.599998474121094,
+            20.299999237060547,
+            4.0
+          ],
+          [
+            36.599998474121094,
+            30.299999237060547,
+            109.29141998291016
+          ]
+        ]
+      },
+      {
+        "name": "Grip left",
+        "triangles": 700,
+        "watertight": true,
+        "bounds_mm": [
+          [
+            -36.599998474121094,
+            20.299999237060547,
+            4.0
+          ],
+          [
+            -34.599998474121094,
+            30.299999237060547,
+            109.29141998291016
+          ]
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "assembly": "Hall-current-inward-trial.iam",
+  "targeted_pairs": 43,
+  "contacts": [
+    {
+      "a": "Hall-inward-sandwich:1/LK-Hall-inward-shelf:1",
+      "apath": "ElectronicsBox/esp32-current-logger/LK-Hall-inward-shelf.ipt",
+      "b": "Hall-inward-sandwich:1/DS2321 RTC:1",
+      "bpath": "ElectronicsBox/esp32-ambient-logger/STEPs/DS3231 RTC/DS2321 RTC.ipt",
+      "mm3": 0.09109941636186922,
+      "bounds_mm": [
+        [
+          6.399999999999908,
+          -24.104040899999973,
+          -28.691544699999962
+        ],
+        [
+          6.999999999999908,
+          -21.75404089999998,
+          -10.091544699999965
+        ]
+      ],
+      "classification": "Inherited RTC reference contact reproduced by the moved original mounts"
+    },
+    {
+      "a": "Hall-inward-sandwich:1/SD module - direct XH header/PCB.1",
+      "apath": "ElectronicsBox/esp32-ambient-logger/STEPs/Product_TF Micro SD Card Memory Modul Arduino/Product_TF Micro SD Card Memory Modul Arduino/PCB.ipt",
+      "b": "Hall-inward-sandwich:1/SD module - direct XH header/SD direct top-entry XH 6-way",
+      "bpath": "ElectronicsBox/esp32-current-logger/Hall-SD-XH-header-short-tails.ipt",
+      "mm3": 0.024141225226212766,
+      "bounds_mm": [
+        [
+          3.000000000000158,
+          4.964009692444553,
+          4.416469557554824
+        ],
+        [
+          4.250000000000158,
+          5.7790096924444745,
+          17.556469557554824
+        ]
+      ],
+      "classification": "SD header pins in SD PCB solder interface; intended 2.50/2.54 mm lead adjustment"
+    }
+  ],
+  "mated_connector_and_wire_envelopes_mm": [
+    [
+      "J1 LOGGER mated plug and 4 mm wire exit",
+      [
+        [
+          10.605,
+          6.55,
+          -21.9
+        ],
+        [
+          24.405,
+          24.95,
+          -15.15
+        ]
+      ]
+    ],
+    [
+      "SD direct XH mated plug and 4 mm wire exit",
+      [
+        [
+          4.25,
+          1.8,
+          1.786
+        ],
+        [
+          18.05,
+          9.4,
+          20.186
+        ]
+      ]
+    ]
+  ],
+  "expected_header_occupancy": [
+    {
+      "envelope": "J1 LOGGER mated plug and 4 mm wire exit",
+      "occurrence": "Hall-inward-sandwich:1/Current-head sandwich layer/Hall current PCB - sensor inward",
+      "source": "ElectronicsBox/esp32-current-logger/LK-current-head-revA-reference.ipt",
+      "mm3": 330.55350545348335,
+      "body_bounds_mm": [
+        [
+          17.405,
+          7.050000000000001,
+          -21.4
+        ],
+        [
+          27.805,
+          24.450000000000003,
+          -15.649999999999999
+        ]
+      ],
+      "classification": "Existing J1 header occupies its own mating envelope; not an obstruction"
+    }
+  ],
+  "unexpected_envelope_contacts": [],
+  "rtc_envelope_contacts": [],
+  "installed_sleeve_clearances": [
+    {
+      "part": "Hall-inward-sandwich:1/DS2321 RTC:1",
+      "gap_mm": 9.308455300000027
+    },
+    {
+      "part": "Hall-inward-sandwich:1/DS2321 RTC:1",
+      "gap_mm": 16.238455300000027
+    },
+    {
+      "part": "Hall-inward-sandwich:1/DS2321 RTC:1",
+      "gap_mm": 8.408455300000025
+    },
+    {
+      "part": "Hall-inward-sandwich:1/DS2321 RTC:1",
+      "gap_mm": 7.908455300000021
+    },
+    {
+      "part": "Hall-inward-sandwich:1/SD module - direct XH header/SD direct top-entry XH 6-way",
+      "gap_mm": 17.413530442445172
+    },
+    {
+      "part": "J1 LOGGER mated plug and 4 mm wire exit",
+      "gap_mm": 10.694999999999983
+    },
+    {
+      "part": "SD direct XH mated plug and 4 mm wire exit",
+      "gap_mm": 16.913999999999994
+    }
+  ],
+  "header_directions": "Top-entry XH, normal to each PCB; J1 normal -X, SD normal +X",
+  "scope": "Changed RTC, shelf and SD header versus all other physical solids; both mated connector and initial wire exit envelopes versus all neighboring solids. Native minimum-distance checks against case in verified installed pose.",
+  "required_normal_connector": "J1 LOGGER six-way; J2 AUX and J3 CAL optional",
+  "physical_dry_fit_pending": true
+}

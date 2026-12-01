@@ -6,6 +6,11 @@ remains authoritative for exact file changes.
 
 ## 2026-12-01
 
+- Cleared the selected 65 mm Hall logger's working XH plug by rotating and
+  relocating the RTC with its tested tapered mounts. Removed unused MAX
+  mounts, added a Hall-only direct-XH SD reference, and prepared the complete
+  oriented print kit under `stl/hall-current-logger-65mm/`.
+
 - Selected the 65 mm inward Hall current logger as the main design. Retained
   the verified native assembly path and the 95 mm outward comparison version.
 

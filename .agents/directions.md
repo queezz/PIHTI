@@ -11,6 +11,10 @@ session evidence in `log/`.
   is an alternative. The completed geometry and checks are in the folder README.
 - Dry-fit the new printed parts against the actual boards, display and XT60
   loop. Selection is recorded; physical print/assembly fit remains to verify.
+  Use `stl/hall-current-logger-65mm/` for the complete 26-piece print set.
+  Keep the revised RTC orientation; normal operation uses J1 LOGGER. The SD
+  reference now has a directly soldered XH header with 1 mm clipped tails;
+  check its 2.50/2.54 mm lead/pad fit and actual cable bends physically.
 
 ## Dedup viewer — next review slice
 

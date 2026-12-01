@@ -1,0 +1,59 @@
+{
+  "file": "hall65-sleeve-with-grips.3mf",
+  "sha256": "a96a5b948f7c4768fd84fe6df1893ba5e1200f86570b0d4147df79a5aca42371",
+  "purpose": "Alternative sleeve container retaining three closed named parts for grip-specific fuzzy skin. No slicer profile or print settings embedded. Print this OR the sleeve STL, not both.",
+  "units": "mm",
+  "parts": [
+    {
+      "name": "Sleeve case",
+      "triangles": 1352336,
+      "watertight": true,
+      "bounds_mm": [
+        [
+          -35.599998474121094,
+          -40.29999923706055,
+          2.6645352591003757e-15
+        ],
+        [
+          35.599998474121094,
+          40.29999923706055,
+          113.29141998291016
+        ]
+      ]
+    },
+    {
+      "name": "Grip right",
+      "triangles": 700,
+      "watertight": true,
+      "bounds_mm": [
+        [
+          34.599998474121094,
+          20.299999237060547,
+          4.0
+        ],
+        [
+          36.599998474121094,
+          30.299999237060547,
+          109.29141998291016
+        ]
+      ]
+    },
+    {
+      "name": "Grip left",
+      "triangles": 700,
+      "watertight": true,
+      "bounds_mm": [
+        [
+          -36.599998474121094,
+          20.299999237060547,
+          4.0
+        ],
+        [
+          -34.599998474121094,
+          30.299999237060547,
+          109.29141998291016
+        ]
+      ]
+    }
+  ]
+}

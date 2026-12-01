@@ -1,0 +1,31 @@
+{
+  "assembly": "Hall-SD-XH-module.iam",
+  "source_sd_module": "ElectronicsBox/esp32-ambient-logger/STEPs/Product_TF Micro SD Card Memory Modul .iam",
+  "original_source_unchanged": true,
+  "removed_right_angle_header_occurrences": [
+    "1 Pin 2.54 mm Right Angle Single Row Pin Header Male 90 degrees Needle Connector.1",
+    "1 Pin 2.54 mm Right Angle Single Row Pin Header Male 90 degrees Needle Connector.2",
+    "1 Pin 2.54 mm Right Angle Single Row Pin Header Male 90 degrees Needle Connector.3",
+    "1 Pin 2.54 mm Right Angle Single Row Pin Header Male 90 degrees Needle Connector.4",
+    "1 Pin 2.54 mm Right Angle Single Row Pin Header Male 90 degrees Needle Connector.5",
+    "1 Pin 2.54 mm Right Angle Single Row Pin Header Male 90 degrees Needle Connector.6"
+  ],
+  "header_source": "ElectronicsBox/esp32-current-logger/Hall-SD-XH-header-short-tails.ipt",
+  "header_pin_1_world_mm": [
+    4.25,
+    5.459009692444465,
+    4.736469557554824
+  ],
+  "header_mating_direction_world": "+X, normal to SD board",
+  "pin_pitch_mm": 2.5,
+  "original_sd_pad_pitch_mm": 2.54,
+  "end_pin_pitch_adjustment_mm": 0.1,
+  "pcb_and_card_slot_positions_unchanged": true,
+  "physical_solder_modification_pending": true,
+  "mated_height_reference_mm": 9.8,
+  "datasheet": "https://www.jst-mfg.com/product/pdf/eng/eXH.pdf",
+  "header_source_original": "ElectronicsBox/esp32-ambient-logger/TempLoggerRev1/JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical.ipt",
+  "solder_tail_beyond_board_mm": 1,
+  "original_sd_pcb_thickness_mm": 1.25,
+  "assembly_instruction": "Solder the XH header directly to the SD board, then clip the six tails to about 1 mm beyond the PCB underside, as modeled."
+}

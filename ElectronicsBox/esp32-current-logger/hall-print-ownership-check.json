@@ -1,0 +1,40 @@
+{
+  "live_ui_access": false,
+  "owner_documents_saved_by_audit": false,
+  "verified_task_reference_release": [
+    {
+      "file": "Hall-SD-XH-module.iam",
+      "result": "Verified saved design; released task reference and requested close. Loaded owner-parent dependencies retain automatic update flags.",
+      "source_sha256_unchanged": "bee051a1b3b28d276b1d04cad4437d7513ba1347dfffc08290021d59ef41be98",
+      "same_saved_and_loaded_design_signature": true,
+      "design_signature_sha256": "188bf019748dc550acc7ecc6f2a29763362b9732513d1a25bf254bac8c61a0cc"
+    },
+    {
+      "file": "Hall-SD-XH-header-short-tails.ipt",
+      "result": "Verified saved design; released task reference and requested close. Loaded owner-parent dependencies retain automatic update flags.",
+      "source_sha256_unchanged": "2cdfa62f6c114a4b65327c964a1acda7fa01d38ae2c800427077da458cfd83bc",
+      "same_saved_and_loaded_design_signature": true,
+      "design_signature_sha256": "50a3521c8ba48f257f0df334aaaa4c7f2697506a8e4a47c446c629dbddb7c198"
+    }
+  ],
+  "loaded_task_inspection_copies": [],
+  "retained_new_dependencies": [
+    {
+      "file": "Hall-SD-XH-module.iam",
+      "dirty": true,
+      "views": 0
+    },
+    {
+      "file": "Hall-SD-XH-header-short-tails.ipt",
+      "dirty": true,
+      "views": 0
+    }
+  ],
+  "retained_dependency_reason": "Hall-inward-sandwich.iam and the top assembly were already loaded owner documents; preserve their dependency closure. No task-owned inspection copy remains and task open references were released.",
+  "protected_parent_chain": [
+    "Hall-current-inward-trial.iam",
+    "Hall-inward-sandwich.iam",
+    "Hall-SD-XH-module.iam",
+    "Hall-SD-XH-header-short-tails.ipt"
+  ]
+}

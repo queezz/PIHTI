@@ -11,8 +11,22 @@ into the middle section.
 Open [Hall-inward-sandwich.iam](Hall-inward-sandwich.iam) to inspect the inner
 assembly. The Hall mounting plate itself closes that end of the sandwich;
 the additional outer frame and four outer posts are unnecessary. Its separate
-printed shelf moves the RTC and its mounting holes down 0.8 mm. Shared
-electronics and the original outward assembly are preserved.
+printed shelf retains the original tapered mounting roots. The RTC is turned
+180 degrees in its PCB plane and shifted 13 mm across the shelf, with its
+mounting holes moved together. This clears the six-way J1 LOGGER connector's
+mating plug and an initial 4 mm wire exit. J2 AUX and J3 CAL are optional; J1 is
+the normal operating connection. The original outward assembly is preserved.
+
+The unused MAX sensor bosses are removed from this Hall-only shelf. A separate
+[SD module](Hall-SD-XH-module.iam) replaces the old right-angle pins with a
+six-way XH header soldered directly to the board. Clip its solder tails to
+about 1 mm beyond the PCB underside. The XH's 2.50 mm pitch differs from the
+SD board's 2.54 mm pads: the centered row needs about 0.10 mm adjustment at
+each end. Check that soldered fit before assembly. The shared SD model and
+card-slot position are unchanged.
+
+The [print kit](../../stl/hall-current-logger-65mm/README.md) contains the
+complete 65 mm printed set, quantities and bed orientations.
 
 ![Inward Hall sandwich, rendered offline from its saved STEP](hall-inward-sandwich.png)
 
@@ -89,12 +103,15 @@ The original downloaded SD PCB has a 0.01147 mm nominal edge overlap with its
 print-tested post; the new post reproduces exactly the same contact, documented
 in `hall-current-legacy-sd-fit.json`. The original fit and USB/SD positions are
 preserved. Physical assembly, printed pilots and the actual wire loop still need
-a dry fit of the selected design. No new fabrication STLs are published here.
+a dry fit of the selected design.
 
-The inward shelf's three small RTC/SD reference contacts reproduce the original
-tested shelf exactly; see `hall-inward-shelf-contact-check.json`. Both variants
-have no unexplained new solid contacts. Selection does not constitute a physical
-print test; electrical interference and the physical loop are not simulated.
+The original inward-trial contact evidence remains in
+`hall-inward-shelf-contact-check.json`. The final connector revision is checked
+in `hall-wired-layout-check.json`: the RTC's small inherited reference contact
+is unchanged; the SD pin/PCB overlap is the intended solder interface. The
+new header clears the printed shelf. Both mated connector envelopes clear the
+RTC and other neighboring parts. Selection does not constitute a physical
+print test; electrical interference and the complete cable loop are not simulated.
 
 ## Rev A display panel for the original sandwich
 

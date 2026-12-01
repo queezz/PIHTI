@@ -219,7 +219,7 @@
   },
   {
     "model": "Hall-inward-sandwich.iam",
-    "triangles": 514606,
+    "triangles": 511508,
     "material_colors": 42,
     "colors": [
       [
@@ -437,7 +437,7 @@
   },
   {
     "model": "Hall-current-inward-trial.iam",
-    "triangles": 819898,
+    "triangles": 818724,
     "material_colors": 57,
     "colors": [
       [
