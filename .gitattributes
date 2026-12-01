@@ -1,2 +1,5 @@
 # Preserve the KiCad source export bytes and its recorded SHA-256.
 ElectronicsBox/esp32-current-logger/current-head-revA.step -text -diff
+
+# Keep DXF export bytes intact; whitespace inside CAD string fields is data.
+*.dxf -text -whitespace
