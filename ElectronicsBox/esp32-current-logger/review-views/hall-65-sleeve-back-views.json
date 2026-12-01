@@ -1,0 +1,81 @@
+{
+  "source_glb_sha256": "35070cd05a2b0bdc60c4f1b1448b9a0016db76aab940e59bcc14168af94a24c3",
+  "source_step": "Hall-current-inward-trial.iam.step",
+  "sleeve_translation_world_mm": [
+    0,
+    120,
+    0
+  ],
+  "sleeve_meshes_moved": [
+    {
+      "node": "enclosure:1_0695b1",
+      "geometry": "LK-Hall-inward-sleeve",
+      "triangles": 194056
+    },
+    {
+      "node": "enclosure:1_07d346",
+      "geometry": "LK-Hall-inward-sleeve_1",
+      "triangles": 1792
+    },
+    {
+      "node": "enclosure:1_a19b78",
+      "geometry": "LK-Hall-inward-sleeve_2",
+      "triangles": 312
+    }
+  ],
+  "fixed_mesh_nodes": 300,
+  "triangles": 819898,
+  "views": [
+    {
+      "filename": "hall-65-sleeve-back-front.png",
+      "title": "Front and internals",
+      "eye": [
+        1,
+        -1.2,
+        1.3
+      ],
+      "size": [
+        1430,
+        1408
+      ]
+    },
+    {
+      "filename": "hall-65-sleeve-back-opposite.png",
+      "title": "Opposite side",
+      "eye": [
+        -1.5,
+        -0.7,
+        1.1
+      ],
+      "size": [
+        1430,
+        910
+      ]
+    },
+    {
+      "filename": "hall-65-sleeve-back-top.png",
+      "title": "Elevated side",
+      "eye": [
+        1,
+        0.3,
+        2.1
+      ],
+      "size": [
+        1430,
+        901
+      ]
+    }
+  ],
+  "native_assembly": "ElectronicsBox/esp32-current-logger/Hall-current-inward-trial.iam",
+  "native_assembly_sha256": "90b5638bd1ce1f97049d7a169a096327d80fdda377bd110037ac1d896dcb78e8",
+  "step_sha256": "62305feeb5b418ed6cf925d5ceee390d6ba2a1fd6ee8735169ec480e26f1ad75",
+  "native_cad_edits": false,
+  "camera_up": [
+    0,
+    0,
+    1
+  ],
+  "renderer": "pihti_dedup.mesh_render software z-buffer with source GLB material colors, two-sided flat shading, orthographic projection",
+  "reproduction": "Export the named saved assembly through the existing STEP mirror, convert with cascadio.step_to_glb, transform each node into world coordinates, then translate only the three LK-Hall-inward-sleeve mesh nodes by [0, 0.120, 0] metres. Render the listed eye directions with Z up. All other world transforms stay unchanged.",
+  "purpose": "Exploded review views for visibility; 120 mm sleeve displacement is a presentation pose, not a validated removal-path animation."
+}

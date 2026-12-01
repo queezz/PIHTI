@@ -25,6 +25,12 @@ belong to the selected design. The 95 mm outward variant is retained separately.
 Both Hall sleeves are engraved `Hall Logger`.
 The [complete inward box view](hall-inward-box.png) shows the centered controls.
 
+Full assembly with the sleeve pulled rearward for visibility:
+[front and internals](review-views/hall-65-sleeve-back-front.png),
+[opposite side](review-views/hall-65-sleeve-back-opposite.png), and
+[elevated side](review-views/hall-65-sleeve-back-top.png).
+The boards, both panels and their hardware retain their assembled positions.
+
 ## 95 mm outward alternative
 
 The **95 mm outward version** remains available for comparison. It is not the
