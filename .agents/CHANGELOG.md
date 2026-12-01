@@ -4,6 +4,13 @@ Shipped archive milestones only. PIHTI does not yet have a formal release/versio
 contract, so entries are dated rather than assigned software versions. Git history
 remains authoritative for exact file changes.
 
+## 2026-12-01
+
+- Added the current head as another plate-and-spacer layer in the TC logger
+  sandwich, with an outward sensor and rear XT60 input. Widened the whole sleeve
+  and panel wings, retained the working display, and converted the head reference
+  into real solids. Native fit and Doctor checks pass; STEP mirrors refreshed.
+
 ## 2026-11-27
 
 - Added the four bolted OLED standoffs and soldered DS1 header to the TC display module. Included both flat-ended spacer lengths and a measured mounting section.

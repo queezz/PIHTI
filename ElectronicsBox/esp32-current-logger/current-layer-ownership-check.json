@@ -1,0 +1,129 @@
+{
+  "explicit_created_documents": [
+    "TC-current-layer-fit.iam",
+    "TC-current-layer-display-module.iam",
+    "TC-current-layer-rear-module.iam",
+    "TC-current-layer-sandwich.iam",
+    "TC-current-head-layer.iam",
+    "TC-current-layer-M3-tie-rod.iam",
+    "LK-current-layer-front-face.ipt",
+    "LK-current-layer-rear-panel.ipt",
+    "LK-current-layer-sleeve.ipt",
+    "LK-current-layer-M3-rod-100.ipt",
+    "LK-current-head-layer-plate.ipt",
+    "LK-current-layer-spacer-2.ipt",
+    "LK-current-layer-spacer-32.ipt"
+  ],
+  "closed_clean_created": [
+    "TC-current-layer-fit.iam",
+    "TC-current-layer-display-module.iam",
+    "TC-current-layer-rear-module.iam",
+    "TC-current-layer-sandwich.iam",
+    "TC-current-head-layer.iam",
+    "TC-current-layer-M3-tie-rod.iam",
+    "LK-current-layer-front-face.ipt",
+    "LK-current-layer-rear-panel.ipt",
+    "LK-current-layer-sleeve.ipt",
+    "LK-current-layer-M3-rod-100.ipt",
+    "LK-current-head-layer-plate.ipt",
+    "LK-current-layer-spacer-2.ipt",
+    "LK-current-layer-spacer-32.ipt"
+  ],
+  "held_created": [],
+  "preexisting_or_unproven_documents_left_open": true,
+  "read_only_parent_inspection": [
+    {
+      "path": "ElectronicsBox\\esp32-current-logger\\TC-logger-display-panel-fit.iam",
+      "dirty": false,
+      "views": 0,
+      "references": [
+        "LK-TC-logger-display-sleeve.ipt",
+        "TC-logger-display-module.iam",
+        "TC-logger-rear-module.iam",
+        "TC-logger-sandwich.iam"
+      ]
+    },
+    {
+      "path": "ElectronicsBox\\esp32-current-logger\\TC-logger-display-module.iam",
+      "dirty": true,
+      "views": 0,
+      "references": [
+        "M2x4-SHCS.ipt",
+        "M3x8-BHCS.ipt",
+        "LK-front-panel-revA.ipt",
+        "LK-TC-logger-display-face.ipt",
+        "LK-TC-logger-display-key.ipt",
+        "TC-logger-OLED-mount.iam"
+      ]
+    },
+    {
+      "path": "ElectronicsBox\\esp32-current-logger\\TC-logger-rear-module.iam",
+      "dirty": false,
+      "views": 0,
+      "references": [
+        "M3x8-BHCS.ipt",
+        "sensor-box-back-panel.ipt"
+      ]
+    },
+    {
+      "path": "ElectronicsBox\\esp32-current-logger\\TC-logger-sandwich.iam",
+      "dirty": false,
+      "views": 0,
+      "references": [
+        "shaft-10mm.ipt",
+        "DS2321 RTC.ipt",
+        "ESP32-DevkitC32U.iam",
+        "Product_TF Micro SD Card Memory Modul .iam",
+        "temp-logger-base-plate-v2.ipt",
+        "TempLoggerRev1.iam",
+        "temp-logger-shelf-v2.ipt",
+        "TC-logger-M3-tie-rod.iam",
+        "sensor-box-lower-mount-spacer.ipt",
+        "sensor-box-upper-mount-spacer.ipt"
+      ]
+    },
+    {
+      "path": "ElectronicsBox\\esp32-current-logger\\TC-logger-M3-tie-rod.iam",
+      "dirty": false,
+      "views": 0,
+      "references": [
+        "M3-nut.ipt",
+        "m3-60-pin.ipt"
+      ]
+    },
+    {
+      "path": "ElectronicsBox\\esp32-current-logger\\TC-logger-OLED-mount.iam",
+      "dirty": false,
+      "views": 0,
+      "references": [
+        "OLED-128x64-0.96.ipt",
+        "LK-OLED-1x04-P254-header.ipt",
+        "LK-OLED-insulating-standoff.ipt",
+        "LK-OLED-insulating-standoff.ipt",
+        "LK-OLED-M1_6-hex-nut.ipt",
+        "LK-OLED-M1_6x8-socket-screw.ipt"
+      ]
+    }
+  ],
+  "baseline_evidence": "Initial session snapshot contained TempController-v2 and its dependencies only; none of these six logger assemblies was loaded. They were acquired invisibly by this task, initially clean.",
+  "user_approved_original_inspection_update_discarded": true,
+  "restored_incidental_auto_saves_from_verified_pre_task_native_backups": [
+    "LK-OLED-insulating-standoff.ipt",
+    "TC-logger-OLED-mount.iam"
+  ],
+  "remaining_logger_documents": [
+    {
+      "file": "ElectronicsBox\\esp32-current-logger\\LK-TC-logger-display-sleeve.ipt",
+      "dirty": false,
+      "views": 0
+    },
+    {
+      "file": "ElectronicsBox\\esp32-current-logger\\OldVersions\\LK-OLED-insulating-standoff.0003.ipt",
+      "dirty": false,
+      "views": 0
+    }
+  ],
+  "remaining_task_created_work_documents": [],
+  "remaining_dirty_logger_work_documents": [],
+  "retained_clean_read_only_entries_note": "The last audit found only original sleeve and optional spacer-backup entries, with zero views and no unsaved edits. Repeated ReleaseReference/Close attempts did not remove them; no global close was forced. Optional stalled probe helpers were stopped, never Inventor."
+}

@@ -2,6 +2,47 @@
 
 The Rev A display and three-button board fits on a replacement front face inside a 113.29 mm version of the TC logger sleeve.
 
+## Current head as another sandwich layer
+
+Open [TC-current-layer-fit.iam](TC-current-layer-fit.iam) for the current layered
+variant. It keeps the successful display assembly and original electronics,
+then adds [TC-current-head-layer.iam](TC-current-head-layer.iam) inside the
+sandwich. The head sits below the red shelf in the supplied orientation, with
+the sensor facing the new outside wall. Its loop connects to one XT60E-F on
+the additional rear-panel area. Wires are intentionally omitted.
+
+![Current-head layer, rendered from the saved STEP without live desktop access](current-layer-head.png)
+
+The sleeve's nominal stack width increases from 60 to 100 mm. Its 113.29 mm
+length and other cross-section dimension remain. The display and rear panels
+extend only onto the added-layer side, preserving the existing control and
+USB/SD positions. The new front wing has the same flat retaining-lip bearing
+plane and rounded corners as the original face. This is a wider whole-box
+variant of the existing sandwich, rather than the superseded front bay below.
+
+The 3 mm mounting plate uses the corner tie rods and four 4 mm bosses on the
+head's actual 57 x 39 mm mounting pattern. The Ø2.5 mm blind pilots accept four
+M3 x 6 screws directly in plastic. A second instance of the existing outer
+frame encloses the layer; the previous frame remains its inner support. Four
+100 mm rods replace the 60 mm rods. New plain Ø7 x Ø3.2 mm spacers are 2 and
+32 mm long. Existing frames, electronics, nuts and hardware files are reused.
+
+The current-head STEP shells are now stitched into a solid PCB/component body,
+including the actual sensor aperture; the source part is updated in place.
+The PCB underside is 4 mm above the added plate. Pin tails clear that plate by
+2.095 mm; the sensor clears the outer frame by 5.505 mm. The XT60E-F uses its
+real 25 mm flange-hole pitch, two M3 x 10 screws and M3 nuts. There are no case
+holes for a conductor through the sensor and no change to the original TC logger.
+
+Native checks found 215 leaf occurrences and no missing references or unhealthy
+features. Independent BRep checks tested 810 candidate solid pairs; only expected
+threaded engagements remain. Doctor has no affected blockers and all affected
+STEP mirrors are current. Measurements and ownership evidence are recorded in
+`current-layer-build.json`, `current-layer-check.json` and
+`current-layer-ownership-check.json`. The new additions are grounded for fit
+review; the inherited assembly relationships remain healthy. Physical fit,
+printed pilots and the actual wire loop still need a dry assembly.
+
 ## Rev A display panel for the original sandwich
 
 Open [TC-logger-display-panel-fit.iam](TC-logger-display-panel-fit.iam) under `PIHTI.ipj` to see the new front PCB, OLED and three keys installed in the TC logger. The face uses the original four panel fixings. The one-piece sleeve and its red retaining lip surround the controls.
@@ -20,7 +61,7 @@ The [sleeve](LK-TC-logger-display-sleeve.ipt) extends 3.29 mm at the front. The 
 
 ![Section through the flat bearing band and nearest button](TC-logger-retainer-section.png)
 
-The [print kit and assembly notes](../../3D-printing/TC-logger-display-panel/) cover this front-panel revision. The current-head layer is a separate design step. It calls for flat aluminium shield plates in the sandwich and a single Amass XT60E-F panel socket with the measured path between its two pins.
+The [print kit and assembly notes](../../3D-printing/TC-logger-display-panel/) cover this front-panel revision. The current-head sandwich layer is described above. It uses one Amass XT60E-F panel socket; the former machined front-bay study is superseded.
 
 ## Superseded enclosure study of 26 November
 

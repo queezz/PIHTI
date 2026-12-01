@@ -1,0 +1,175 @@
+{
+  "leaf_count": 215,
+  "solid_count": 461,
+  "boolean_pairs": 810,
+  "contacts": [
+    {
+      "a": "JIS B 1181 Style 1 - Metric A M3:1",
+      "apath": "ContentCenter/Fastners/M3-nut.ipt",
+      "b": "LK-current-layer-M3-rod-100:1",
+      "bpath": "ElectronicsBox/esp32-current-logger/LK-current-layer-M3-rod-100.ipt",
+      "mm3": 5.216236939972032
+    },
+    {
+      "a": "JIS B 1181 Style 1 - Metric A M3:2",
+      "apath": "ContentCenter/Fastners/M3-nut.ipt",
+      "b": "LK-current-layer-M3-rod-100:1",
+      "bpath": "ElectronicsBox/esp32-current-logger/LK-current-layer-M3-rod-100.ipt",
+      "mm3": 5.216236939972033
+    },
+    {
+      "a": "JIS B 1181 Style 1 - Metric A M3:1",
+      "apath": "ContentCenter/Fastners/M3-nut.ipt",
+      "b": "LK-current-layer-M3-rod-100:1",
+      "bpath": "ElectronicsBox/esp32-current-logger/LK-current-layer-M3-rod-100.ipt",
+      "mm3": 5.216236939972348
+    },
+    {
+      "a": "JIS B 1181 Style 1 - Metric A M3:2",
+      "apath": "ContentCenter/Fastners/M3-nut.ipt",
+      "b": "LK-current-layer-M3-rod-100:1",
+      "bpath": "ElectronicsBox/esp32-current-logger/LK-current-layer-M3-rod-100.ipt",
+      "mm3": 5.216236939972044
+    },
+    {
+      "a": "JIS B 1181 Style 1 - Metric A M3:1",
+      "apath": "ContentCenter/Fastners/M3-nut.ipt",
+      "b": "LK-current-layer-M3-rod-100:1",
+      "bpath": "ElectronicsBox/esp32-current-logger/LK-current-layer-M3-rod-100.ipt",
+      "mm3": 5.216236939972232
+    },
+    {
+      "a": "JIS B 1181 Style 1 - Metric A M3:2",
+      "apath": "ContentCenter/Fastners/M3-nut.ipt",
+      "b": "LK-current-layer-M3-rod-100:1",
+      "bpath": "ElectronicsBox/esp32-current-logger/LK-current-layer-M3-rod-100.ipt",
+      "mm3": 5.216236939972035
+    },
+    {
+      "a": "JIS B 1181 Style 1 - Metric A M3:1",
+      "apath": "ContentCenter/Fastners/M3-nut.ipt",
+      "b": "LK-current-layer-M3-rod-100:1",
+      "bpath": "ElectronicsBox/esp32-current-logger/LK-current-layer-M3-rod-100.ipt",
+      "mm3": 5.216236939972147
+    },
+    {
+      "a": "JIS B 1181 Style 1 - Metric A M3:2",
+      "apath": "ContentCenter/Fastners/M3-nut.ipt",
+      "b": "LK-current-layer-M3-rod-100:1",
+      "bpath": "ElectronicsBox/esp32-current-logger/LK-current-layer-M3-rod-100.ipt",
+      "mm3": 5.216236939972032
+    },
+    {
+      "a": "Current head mounting layer",
+      "apath": "ElectronicsBox/esp32-current-logger/LK-current-head-layer-plate.ipt",
+      "b": "Current head M3 screw -28.5 -19.5",
+      "bpath": "ContentCenter/Fastners/M3x6-BHCS.ipt",
+      "mm3": 9.297024768262256
+    },
+    {
+      "a": "Current head mounting layer",
+      "apath": "ElectronicsBox/esp32-current-logger/LK-current-head-layer-plate.ipt",
+      "b": "Current head M3 screw -28.5 19.5",
+      "bpath": "ContentCenter/Fastners/M3x6-BHCS.ipt",
+      "mm3": 9.297024768262256
+    },
+    {
+      "a": "Current head mounting layer",
+      "apath": "ElectronicsBox/esp32-current-logger/LK-current-head-layer-plate.ipt",
+      "b": "Current head M3 screw 28.5 -19.5",
+      "bpath": "ContentCenter/Fastners/M3x6-BHCS.ipt",
+      "mm3": 9.297024768262256
+    },
+    {
+      "a": "Current head mounting layer",
+      "apath": "ElectronicsBox/esp32-current-logger/LK-current-head-layer-plate.ipt",
+      "b": "Current head M3 screw 28.5 19.5",
+      "bpath": "ContentCenter/Fastners/M3x6-BHCS.ipt",
+      "mm3": 9.297024768262256
+    },
+    {
+      "a": "Inset OLED and keys",
+      "apath": "ElectronicsBox/esp32-current-logger/LK-current-layer-front-face.ipt",
+      "b": "Panel board screw -20 -10",
+      "bpath": "ContentCenter/Fastners/M2x4-SHCS.ipt",
+      "mm3": 2.551381222880725
+    },
+    {
+      "a": "Inset OLED and keys",
+      "apath": "ElectronicsBox/esp32-current-logger/LK-current-layer-front-face.ipt",
+      "b": "Panel board screw -20 21",
+      "bpath": "ContentCenter/Fastners/M2x4-SHCS.ipt",
+      "mm3": 2.5513812228807096
+    },
+    {
+      "a": "Inset OLED and keys",
+      "apath": "ElectronicsBox/esp32-current-logger/LK-current-layer-front-face.ipt",
+      "b": "Panel board screw 20 -10",
+      "bpath": "ContentCenter/Fastners/M2x4-SHCS.ipt",
+      "mm3": 2.551381222880725
+    },
+    {
+      "a": "Inset OLED and keys",
+      "apath": "ElectronicsBox/esp32-current-logger/LK-current-layer-front-face.ipt",
+      "b": "Panel board screw 20 21",
+      "bpath": "ContentCenter/Fastners/M2x4-SHCS.ipt",
+      "mm3": 2.5513812228807096
+    }
+  ],
+  "missing_refs": [],
+  "unhealthy": [],
+  "new_bounds": {
+    "enclosure:1": [
+      [
+        -34.1,
+        -61.091421356237,
+        -40.499999999999986
+      ],
+      [
+        74.1,
+        52.199999999999996,
+        40.10953858311474
+      ]
+    ],
+    "TC-current-layer-sandwich:1": [
+      [
+        -30.100000000000033,
+        -50.00000000000013,
+        -35.00000000000006
+      ],
+      [
+        69.90000000000003,
+        45.0,
+        34.999999999999986
+      ]
+    ],
+    "TC-current-layer-display-module:1": [
+      [
+        -29.7022559691096,
+        -56.6,
+        -37.00000000000001
+      ],
+      [
+        70.00000000000001,
+        -41.32000000000001,
+        37.00000000000001
+      ]
+    ],
+    "TC-current-layer-rear-module:1": [
+      [
+        -30.000000000000018,
+        28.999999999999993,
+        -37.00000000000001
+      ],
+      [
+        70.0,
+        52.75,
+        37.000000000000014
+      ]
+    ]
+  },
+  "unexpected_contacts": [],
+  "classification": "Eight cosmetic rod/nut threaded overlaps, four M3 PCB screw/plastic-pilot engagements, four inherited M2 display screw/plastic-pilot engagements. All other tested pairs clear.",
+  "head_to_outer_frame_gap_mm": 5.505,
+  "pin_tails_to_plate_gap_mm": 2.095
+}
