@@ -1,0 +1,10 @@
+{
+  "source_assembly_sha256": "795721b0ef8783befc16a4182b56f9e8596fd189c9d6441b45a10de296fd4cca",
+  "source_step_sha256": "df1825bce79ceae00771a7ef0ff603d16a47f1cd773fd2e93c78d3d3b0aeb7c9",
+  "triangles": 397220,
+  "material_colors": 28,
+  "views": [
+    "prototype-holder-assembly.png",
+    "prototype-holder-top.png"
+  ]
+}

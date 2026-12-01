@@ -6,6 +6,10 @@ remains authoritative for exact file changes.
 
 ## 2026-12-01
 
+- Added a simple open prototype holder for the original ESP32 breakout and Hall
+  head: one 95 × 130 mm plate, eight tapered standoffs, native assembly and
+  verified print STL under `stl/hall-breakout-prototype/`.
+
 - Removed the orphaned MAX mounting sketch from the Hall shelf. Verified that
   the solid and printable STL are unchanged and refreshed their provenance.
 

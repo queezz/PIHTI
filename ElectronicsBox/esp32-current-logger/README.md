@@ -45,6 +45,23 @@ Full assembly with the sleeve pulled rearward for visibility:
 [elevated side](review-views/hall-65-sleeve-back-top.png).
 The boards, both panels and their hardware retain their assembled positions.
 
+## Open prototyping holder
+
+[Hall-breakout-prototype.iam](Hall-breakout-prototype.iam) mounts the original
+Rev 1 breakout and Rev A Hall board side by side on one open plate, with the
+existing socketed ESP32. The 95 × 130 mm holder has a 3 mm base and eight 6 mm
+standoffs with 45-degree tapered roots. Both measured hole patterns are retained;
+eight M3 × 8 screws fasten directly into blind plastic pilots. USB, XH connectors,
+jumper rows and the current aperture remain accessible.
+
+![Assembled open prototype holder](prototype-holder-assembly.png)
+
+The [print kit](../../stl/hall-breakout-prototype/README.md) contains one oriented
+STL and hardware/fit notes. The [editable holder](LK-Hall-breakout-prototype-holder.ipt)
+has fully constrained, consumed sketches. Native fit and mesh evidence is in
+`prototype-holder-check.json` and the kit manifest. The new print needs a physical
+dry fit; shared board and enclosure sources are preserved.
+
 ## 95 mm outward alternative
 
 The **95 mm outward version** remains available for comparison. It is not the

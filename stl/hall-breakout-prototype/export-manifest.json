@@ -1,0 +1,57 @@
+{
+  "file": "hall-breakout-prototype-holder.stl",
+  "quantity": 1,
+  "units": "mm",
+  "source": "ElectronicsBox/esp32-current-logger/LK-Hall-breakout-prototype-holder.ipt",
+  "source_sha256": "141a3572086bad0dea46669add69d9ac724b851374e41c4b2fb45490026da36e",
+  "step_sha256": "1f0fed97278125c99aeedfe51d7e65caabb371845d39b088dc93d46343edaea4",
+  "stl_sha256": "391fc0edd75d588918c8051b0ab0ba5442f31a886ad67faf3b6eb0ba67d624b6",
+  "native_to_print_matrix_mm": [
+    [
+      1,
+      0,
+      0,
+      -47.5
+    ],
+    [
+      0,
+      1,
+      0,
+      -65
+    ],
+    [
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1
+    ]
+  ],
+  "orientation": "Flat plate underside on bed; eight tapered bosses upward",
+  "tessellation": {
+    "absolute_linear_deflection_mm": 0.025,
+    "angular_deflection_degrees": 5
+  },
+  "verification": {
+    "watertight": true,
+    "consistent_winding": true,
+    "triangles": 17660,
+    "dimensions_mm": [
+      95.0,
+      130.0,
+      9.0
+    ],
+    "native_volume_mm3": 38862.91438728559,
+    "mesh_volume_mm3": 38861.14353782293,
+    "relative_volume_difference": 4.556656366572955e-05,
+    "bed_contact_area_mm2": 12152.454378418974
+  },
+  "hardware": "8 x M3 x 8 button head screws",
+  "fit_evidence": "../../ElectronicsBox/esp32-current-logger/prototype-holder-check.json",
+  "visual_review": "Passed: assembled, top and print-orientation views inspected"
+}

@@ -1,0 +1,282 @@
+{
+  "assembly": "ElectronicsBox/esp32-current-logger/Hall-breakout-prototype.iam",
+  "holder": "ElectronicsBox/esp32-current-logger/LK-Hall-breakout-prototype-holder.ipt",
+  "dimensions_mm": [
+    95,
+    130,
+    9
+  ],
+  "plate_thickness_mm": 3,
+  "standoff_above_plate_mm": 6,
+  "boss_diameter_mm": 6,
+  "root_diameter_mm": 12,
+  "root_angle_degrees": 45,
+  "pilot_diameter_mm": 2.5,
+  "closed_pilot_floor_mm": 1,
+  "mount_centers_mm": [
+    {
+      "board": "Breakout",
+      "x": 9,
+      "y": 8.5
+    },
+    {
+      "board": "Breakout",
+      "x": 9,
+      "y": 61.5
+    },
+    {
+      "board": "Breakout",
+      "x": 86,
+      "y": 8.5
+    },
+    {
+      "board": "Breakout",
+      "x": 86,
+      "y": 61.5
+    },
+    {
+      "board": "Hall",
+      "x": 19,
+      "y": 81.5
+    },
+    {
+      "board": "Hall",
+      "x": 19,
+      "y": 120.5
+    },
+    {
+      "board": "Hall",
+      "x": 76,
+      "y": 81.5
+    },
+    {
+      "board": "Hall",
+      "x": 76,
+      "y": 120.5
+    }
+  ],
+  "breakout_pattern_mm": [
+    77,
+    53
+  ],
+  "hall_pattern_mm": [
+    57,
+    39
+  ],
+  "board_gap_mm": 12.994,
+  "board_transforms_cm": {
+    "breakout": [
+      [
+        0.0,
+        -1.0,
+        0.0,
+        -6.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0,
+        -9.5
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.9035
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "hall": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        1.55
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        7.8
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.9035
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "esp32": [
+      [
+        -4.0657581468493964e-20,
+        -1.0000000000000597,
+        -6.117009294343595e-32,
+        8.939684716100004
+      ],
+      [
+        1.0000000000000593,
+        -1.3552527129592661e-20,
+        -6.0023542119005485e-33,
+        2.1769987212000004
+      ],
+      [
+        4.69715617241267e-30,
+        -5.2349703303023305e-25,
+        0.9999999999999998,
+        2.154499961229999
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  "hardware": "8 x M3 x 8 button head screws, directly into printed pilots",
+  "screw_tip_z_mm": 2.58,
+  "screw_tip_to_pilot_floor_mm": 1.58,
+  "fully_constrained_consumed_hidden_sketches": [
+    "Dimensioned plate outline",
+    "Eight dimensioned PCB boss centers",
+    "Tapered root centers",
+    "Eight straight blind M3 pilots"
+  ],
+  "native_health": "pass",
+  "initial_document_count": 0,
+  "fit_check": {
+    "candidate_boolean_pairs": 84,
+    "contacts": [
+      {
+        "a": "Open prototype holder",
+        "b": "Breakout M3 x 8 screw 1",
+        "mm3": 13.46552552049507,
+        "intentional_plastic_thread": true
+      },
+      {
+        "a": "Open prototype holder",
+        "b": "Breakout M3 x 8 screw 2",
+        "mm3": 13.465525520495042,
+        "intentional_plastic_thread": true
+      },
+      {
+        "a": "Open prototype holder",
+        "b": "Breakout M3 x 8 screw 3",
+        "mm3": 13.46552552049501,
+        "intentional_plastic_thread": true
+      },
+      {
+        "a": "Open prototype holder",
+        "b": "Breakout M3 x 8 screw 4",
+        "mm3": 13.465525520495014,
+        "intentional_plastic_thread": true
+      },
+      {
+        "a": "Open prototype holder",
+        "b": "Hall M3 x 8 screw 5",
+        "mm3": 13.465525520495017,
+        "intentional_plastic_thread": true
+      },
+      {
+        "a": "Open prototype holder",
+        "b": "Hall M3 x 8 screw 6",
+        "mm3": 13.465525520495017,
+        "intentional_plastic_thread": true
+      },
+      {
+        "a": "Open prototype holder",
+        "b": "Hall M3 x 8 screw 7",
+        "mm3": 13.465525520495017,
+        "intentional_plastic_thread": true
+      },
+      {
+        "a": "Open prototype holder",
+        "b": "Hall M3 x 8 screw 8",
+        "mm3": 13.465525520495017,
+        "intentional_plastic_thread": true
+      }
+    ],
+    "unexpected_contacts": [],
+    "physical_solids": 750,
+    "leaves": 123
+  },
+  "native_body": {
+    "bounds_mm": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        95.0,
+        130.0,
+        9.000000000000002
+      ]
+    ],
+    "volume_mm3": 38862.91438728559
+  },
+  "lowest_electronic_solid_z_mm": 5.0,
+  "flat_plate_pin_tail_clearance_mm": 2.0,
+  "sources": [
+    {
+      "file": "ElectronicsBox/esp32-ambient-logger/TempLoggerRev1.iam",
+      "sha256": "95c1f7d1782ab411674067a1d13fc6a513f73c0f6a0c663ea1dd60e3c6ad686a"
+    },
+    {
+      "file": "ElectronicsBox/esp32-current-logger/LK-current-head-revA-reference.ipt",
+      "sha256": "a0a6185eee92b73bfcfae2642e5cc6d7a77a86aa0f670376b070017af34a337b"
+    },
+    {
+      "file": "ElectronicsBox/esp32-ambient-logger/STEPs/ESP32-DevkitC32U.iam",
+      "sha256": "d87b81dbd8c41bbc582f652d6c284aff83062a4d48784d0d8b096862073bbaf1"
+    },
+    {
+      "file": "ElectronicsBox/esp32-ambient-logger/temp-logger-shelf-v2.ipt",
+      "sha256": "69f4436cfcd636e4a111a1970c53e19987b0f10c18ab5892de20fc98d54f4556"
+    },
+    {
+      "file": "ElectronicsBox/esp32-ambient-logger/temp-logger-base-plate-dobule.ipt",
+      "sha256": "fda9ab5231c1e8b2a04590c50824f9fdf8237d7c09c9c33b483c41446a79f0fe"
+    }
+  ],
+  "mount_axis_max_error_mm": 1.4210854715202004e-14,
+  "step_exports": [
+    {
+      "file": "ElectronicsBox/esp32-current-logger/LK-Hall-breakout-prototype-holder.ipt",
+      "source_sha256": "141a3572086bad0dea46669add69d9ac724b851374e41c4b2fb45490026da36e",
+      "step_sha256": "1f0fed97278125c99aeedfe51d7e65caabb371845d39b088dc93d46343edaea4"
+    },
+    {
+      "file": "ElectronicsBox/esp32-current-logger/Hall-breakout-prototype.iam",
+      "source_sha256": "795721b0ef8783befc16a4182b56f9e8596fd189c9d6441b45a10de296fd4cca",
+      "step_sha256": "df1825bce79ceae00771a7ef0ff603d16a47f1cd773fd2e93c78d3d3b0aeb7c9"
+    }
+  ],
+  "doctor": {
+    "current": 988,
+    "stale": 146,
+    "missing": 1,
+    "blockers": [],
+    "pre_existing_baseline": "hall-sketch-cleanup-check.json / doctor"
+  },
+  "original_sources_saved_by_task": false,
+  "visual_review": "Inspected the colored assembled and top views and the print mesh: accessible USB/XH connectors, correct eight mounting stations, tapered roots and flat bed face.",
+  "task_owned_background_documents_remaining": [],
+  "physical_dry_fit_pending": true,
+  "source_revisions": {
+    "breakout": "Original July 2025 Temp Logger Rev 1 from the existing native assembly, matching the supplied photo; no Rev 1.5 substitution",
+    "hall": "Current-head Rev A, existing colored KiCad import with documented HO 6-P housing correction; see current-head-import-check.json"
+  },
+  "print_folder": "../../stl/hall-breakout-prototype"
+}
