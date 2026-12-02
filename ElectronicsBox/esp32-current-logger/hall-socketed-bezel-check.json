@@ -1,0 +1,23 @@
+{
+  "bezel": "LK-Hall-socketed-OLED-bezel.ipt",
+  "panel": "LK-Hall-inward-front-panel.ipt",
+  "preserved_panel_front_plane_mm": 6.35,
+  "bezel_front_plane_mm": 15.14,
+  "bezel_depth_mm": 8.79,
+  "bezel_roof_mm": 1.2,
+  "minimum_OLED_glass_to_roof_mm": 0.475,
+  "minimum_M1_6_head_to_roof_mm": 0.375,
+  "main_opening_mm": [
+    30,
+    30
+  ],
+  "bezel_cavity_mm": [
+    28.46,
+    27.3
+  ],
+  "fastening": "Original four PCB stations; M2 x 12 screws pass through PCB and panel into blind bezel pilots",
+  "M2_bezel_thread_engagement_mm": 4.055,
+  "M2_tip_to_pilot_floor_mm": 0.245,
+  "cap_and_LED_positions_preserved": true,
+  "printed_sleeve_sha256_unchanged": "48e1a3d86e640efe2bc342fa53ac46297545bfaaab2bf7c74601f30535a5426d"
+}

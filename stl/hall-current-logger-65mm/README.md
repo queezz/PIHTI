@@ -1,14 +1,17 @@
 # 65 mm Hall current logger print kit
 
 The original complete print set for the selected 65 mm Hall current logger.
+Use the [current panel kit](../hall-current-logger-oled-fronts/README.md)
+for either front option and the compact XT60 nut-trap rear. Its integral simple
+mount and socketed PCB stack supersede the older front instructions and short
+OLED spacer set below. Replace `hall65-rear-panel.stl` with the new nut-trap
+rear; use two M3 nuts and M3 × 10 screws.
 
-**Panel revision:** use the [replacement panel kit](../hall-current-logger-panel-revision/README.md)
-for the XT60 heat-insert rear, captive PCB-front keys, or the separate simple
-OLED front. Its rear panel supersedes `hall65-rear-panel.stl`; its PCB front
-and caps supersede `hall65-front-panel.stl` and `hall65-key.stl` together.
-For the simple OLED option, omit this kit's front, keys and four OLED spacers,
-and use its three simple-OLED files instead. Keep the already printed sleeve
-and the remaining parts. The files below retain their original export snapshot.
+For the PCB option, replace this kit's front, keys and four OLED spacers with
+the new panel, bezel, taller captive caps and socket spacers. For the simple
+OLED option, omit those front parts and print the single integral-mount front.
+Keep the already printed sleeve and remaining parts. The files below retain
+their original export snapshot.
 
 Print **26 pieces from 13 STL files** for the selected
 [65 mm inward Hall assembly](../../ElectronicsBox/esp32-current-logger/Hall-current-inward-trial.iam).

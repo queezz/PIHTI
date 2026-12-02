@@ -4,6 +4,17 @@ Shipped archive milestones only. PIHTI does not yet have a formal release/versio
 contract, so entries are dated rather than assigned software versions. Git history
 remains authoritative for exact file changes.
 
+## 2026-12-03
+
+- Corrected both Hall OLED fronts: the simple panel now has four integral screw
+  supports, and the PCB front models its female socket plus male header with a
+  separate printed bezel, longer supports and screws. Preserved the printed
+  sleeve, checked both complete boxes and refreshed the seven-file panel print kit
+  under `stl/hall-current-logger-oled-fronts/`.
+- Replaced the Hall rear's long heat-insert posts with 4 mm side-loading M3 nut
+  holders and M3 × 10 screws. Raised the socketed front's captive button faces
+  0.8 mm above its bezel; checked nut loading and cap travel in both full boxes.
+
 ## 2026-12-02
 
 - Added an alternative complete Hall logger assembly using the owner's original

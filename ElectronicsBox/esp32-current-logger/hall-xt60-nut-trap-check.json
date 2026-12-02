@@ -1,0 +1,82 @@
+{
+  "panel": "LK-Hall-inward-rear-panel.ipt",
+  "module": "Hall-inward-rear-module.iam",
+  "holder_projection_inside_mm": 4,
+  "old_insert_post_projection_mm": 16,
+  "nut": "ContentCenter/Fastners/M3-nut.ipt",
+  "nut_across_flats_mm": 5.5,
+  "nut_thickness_mm": 2.4,
+  "pocket_across_flats_mm": 5.8,
+  "pocket_depth_mm": 2.6,
+  "front_nut_land_mm": 0.6,
+  "rear_retaining_roof_mm": 0.8,
+  "nut_loading": "Slide in from the two outside edges; hex walls stop rotation and the roof retains the nut axially. Start both flange screws before closing the box.",
+  "screws": "2 x M3 x 10 button head",
+  "thread_engagement_mm": 2.4,
+  "screw_tip_projection_past_nut_mm": 1.9,
+  "insert_occurrences_remaining": 0,
+  "printed_sleeve_sha256_unchanged": "48e1a3d86e640efe2bc342fa53ac46297545bfaaab2bf7c74601f30535a5426d",
+  "note": "The inside aperture relief is deliberately open beside the nut; it avoids a thin printed ligament against the XT60 body.",
+  "native_loading_and_seating_check": [
+    {
+      "nut": "Captured XT60 M3 nut -12.5",
+      "minimum_XT60_case_clearance_mm": 0.4999999999999949,
+      "loading_steps": [
+        {
+          "outward_slide_mm": 0,
+          "holder_intersection_mm3": 0
+        },
+        {
+          "outward_slide_mm": 1,
+          "holder_intersection_mm3": 0
+        },
+        {
+          "outward_slide_mm": 2,
+          "holder_intersection_mm3": 0
+        },
+        {
+          "outward_slide_mm": 4,
+          "holder_intersection_mm3": 0
+        },
+        {
+          "outward_slide_mm": 6,
+          "holder_intersection_mm3": 0
+        },
+        {
+          "outward_slide_mm": 8,
+          "holder_intersection_mm3": 0
+        }
+      ]
+    },
+    {
+      "nut": "Captured XT60 M3 nut 12.5",
+      "minimum_XT60_case_clearance_mm": 0.4999999999999938,
+      "loading_steps": [
+        {
+          "outward_slide_mm": 0,
+          "holder_intersection_mm3": 0
+        },
+        {
+          "outward_slide_mm": 1,
+          "holder_intersection_mm3": 0
+        },
+        {
+          "outward_slide_mm": 2,
+          "holder_intersection_mm3": 0
+        },
+        {
+          "outward_slide_mm": 4,
+          "holder_intersection_mm3": 0
+        },
+        {
+          "outward_slide_mm": 6,
+          "holder_intersection_mm3": 0
+        },
+        {
+          "outward_slide_mm": 8,
+          "holder_intersection_mm3": 0
+        }
+      ]
+    }
+  ]
+}

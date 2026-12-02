@@ -1,0 +1,90 @@
+{
+  "front": "LK-Hall-simple-oled-front-panel.ipt",
+  "module": "Hall-simple-oled-display-module.iam",
+  "integral_mounting_posts": 4,
+  "mount_pattern_mm": [
+    23,
+    21
+  ],
+  "OLED_reference": "LK-Hall-OLED-096-reference.ipt",
+  "screws": "4 x M2 x 3 socket head, direct blind plastic pilots",
+  "support_seat_y_mm": 3.54,
+  "pilot_diameter_mm": 1.8,
+  "pilot_depth_mm": 2.3,
+  "screw_engagement_mm": 1.98,
+  "screw_tip_to_pilot_floor_mm": 0.32,
+  "pilot_floor_thickness_mm": 0.51,
+  "glass_recess_mm": 1.3,
+  "view_window_mm": [
+    13.1,
+    23.4
+  ],
+  "view_center_xz_mm": [
+    0,
+    -2.5
+  ],
+  "OLED_transform_cm": [
+    [
+      0,
+      -1,
+      0,
+      -0.24439870340356
+    ],
+    [
+      0,
+      0,
+      1,
+      0.3785
+    ],
+    [
+      -1,
+      0,
+      0,
+      -3.6830390627576
+    ],
+    [
+      0,
+      0,
+      0,
+      1
+    ]
+  ],
+  "post_hole_centers_xz_mm": [
+    [
+      -9.57,
+      -13
+    ],
+    [
+      -9.57,
+      8
+    ],
+    [
+      13.43,
+      -13
+    ],
+    [
+      13.43,
+      8
+    ]
+  ],
+  "removed_loose_mount_and_surround": true,
+  "printed_sleeve_sha256_unchanged": "48e1a3d86e640efe2bc342fa53ac46297545bfaaab2bf7c74601f30535a5426d",
+  "bounds_mm": [
+    [
+      -36.7,
+      -8.0,
+      -34.69999999999999
+    ],
+    [
+      36.7,
+      6.35,
+      29.699999999999996
+    ]
+  ],
+  "right_copper_pad_seat_y_mm": 3.55,
+  "left_bare_PCB_seat_y_mm": 3.54,
+  "post_copper_adjustment_mm": 0.01,
+  "header_pin_trim_mm": 1.373,
+  "remaining_male_pin_length_mm": 4.469,
+  "note": "Clip the four long OLED male pin ends by about 1.4 mm before fitting this front; this clears the existing shelf without changing the sandwich or printed sleeve."
+}

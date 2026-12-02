@@ -1,0 +1,21 @@
+{
+  "socket_height_mm": 8.5,
+  "socket_native": "LK-Hall-OLED-female-socket.ipt",
+  "OLED_raise_from_old_stack_mm": 8.5,
+  "laminate_to_laminate_gap_mm": 11.04,
+  "upper_support_mm": 11.04,
+  "lower_support_mm": 11.02,
+  "OLED_screws": "4 x M1.6 x 16 with original nuts",
+  "front_board_and_bezel_screws": "4 x M2 x 12",
+  "stack": "Hall-socketed-OLED-mount.iam",
+  "one_grounded_datum": "DS1 standard female socket 8.5 mm",
+  "native_relationships": 39,
+  "OLED_holes_mm": [
+    21,
+    23
+  ],
+  "male_header": "LK-Hall-OLED-male-header.ipt",
+  "male_insulator_height_mm": 2.54,
+  "male_socket_pin_engagement_mm": 6,
+  "separate_original_header_removed_from_OLED_copy": true
+}

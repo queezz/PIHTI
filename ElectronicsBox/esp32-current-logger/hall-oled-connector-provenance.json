@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-03",
+  "user_selected_socket": "Standard female socket",
+  "socket_body_height_mm": 8.5,
+  "male_insulator_height_mm": 2.54,
+  "nominal_board_gap_mm": 11.04,
+  "male_mating_pin_length_mm": 6,
+  "assets": [
+    {
+      "file": "OLED-PinSocket-1x04-P254.step",
+      "installed_KiCad_9_library_model": "Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x04_P2.54mm_Vertical.step",
+      "sha256": "76063e5b34d90fc10c0dbef08c12530783765cdc34c08acf4bbd23fe7c7671e3",
+      "source_bytes_preserved": true,
+      "import": "Linked native multibody import; the library component is one solid with separate face appearances"
+    },
+    {
+      "file": "OLED-PinHeader-1x04-P254.step",
+      "installed_KiCad_9_library_model": "Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x04_P2.54mm_Vertical.step",
+      "sha256": "a74079b8d06bda78847623b39ee1855ffd1d9a8c1e896b349e4f1dc2056d44d9",
+      "source_bytes_preserved": true,
+      "import": "Linked native multibody import; the library component is one solid with separate face appearances"
+    }
+  ],
+  "license": "KiCad library CC BY-SA 4.0 with KiCad design exception",
+  "license_url": "https://github.com/KiCad/kicad-packages3D/blob/master/LICENSE.md",
+  "shared_OLED_source": "ElectronicsBox/esp32-ambient-logger/STEPs/OLED-128x64-0.96.ipt",
+  "shared_OLED_source_sha256_unchanged": "3c32d037130c37308d42abb5d0ea116d2459df072999dbb81fc8f370a4d0d0d7",
+  "shared_source_primary_observed_hole_pitch_mm": [
+    18.9,
+    22.44
+  ],
+  "Hall_copy_hole_pitch_mm": [
+    21,
+    23
+  ],
+  "Hall_copy_native_hole_centers_mm": [
+    [
+      -44.830390627575994,
+      -15.8739870340356,
+      -1.2650000000000001
+    ],
+    [
+      -23.830390627576,
+      -15.8739870340356,
+      -1.2650000000000001
+    ],
+    [
+      -23.830390627576,
+      7.12601296596436,
+      -1.2650000000000001
+    ],
+    [
+      -44.830390627575994,
+      7.12601296596436,
+      -1.2650000000000001
+    ]
+  ],
+  "hole_model_note": "The saved source Primary state reapplied stored hole moves to geometry already on the tested pattern. Hall copies remove the repeated moves and retain measured 21 x 23 mm holes; the shared source is untouched. Other legacy Primary-state parents remain outside this revision.",
+  "male_header_solder_tail_trim_mm": 1.37,
+  "male_header_solder_tail_remaining_from_insulator_mm": 1.63,
+  "simple_OLED_exposed_pin_trim_mm": 1.373,
+  "simple_OLED_exposed_pin_remaining_mm": 4.469,
+  "hardware_and_seat_checks": "hall-oled-fronts-fit-check.json"
+}

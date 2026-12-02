@@ -1,0 +1,11 @@
+{
+  "part": "LK-Hall-socketed-captive-key.ipt",
+  "quantity": 3,
+  "finger_pad_length_mm": 12.34,
+  "total_height_mm": 14.14,
+  "face_y_mm": 15.94,
+  "bezel_front_y_mm": 15.14,
+  "proud_above_bezel_mm": 0.8,
+  "guide_and_capture_geometry_unchanged": true,
+  "source_short_cap_preserved": "LK-Hall-captive-key.ipt"
+}

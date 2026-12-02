@@ -83,6 +83,31 @@ making a variant. The owner has repeatedly printed and tested these parts:
 | `ElectronicsBox/TempController-v2/tc-back-panel-150W.ipt` | Print-tested XT60 flange/body seat and fastening, including the `XT60`, `Hole7`, `Fillet6` and `Fillet7` features. Inspect the actual cut and seats before adapting them. |
 
 Use those sections and feature choices as design inputs, not just their colors.
+
+Check the complete mating connector stack against the physical build even when
+KiCad omits a socket or module model. The Hall front's female socket is 8.5 mm
+high and its male-strip insulator is 2.54 mm: the nominal board gap is 11.04 mm,
+not 2.54 mm. Include the full mating pins, solder tails, supports and matching
+screw lengths. A bare-module STEP and a count of healthy solids cannot establish
+that spacing. Verify hole centers in the exact active model state too; the
+shared OLED's Primary and headerless states once applied different hole moves.
+Use the checked Hall-specific references rather than altering the shared source
+to make one assembly appear to fit.
+
+A simple front needs positive OLED fastening. The current Hall simple panel has
+four integral mounting posts and blind M2 pilots on the proven 21 × 23 mm
+pattern. A square opening or loose locating pocket alone is not a screen mount.
+For the taller socketed PCB option, a separate screwed-on bezel allows the main
+panel and bezel to print flat while retaining the already printed sleeve fit.
+Size the finger caps against the final bezel as well as the switch: the socketed
+Hall variant uses taller caps standing 0.8 mm above it, with the original rear
+flanges and travel. A mechanically captive cap still needs an accessible face.
+
+For the Hall XT60, the owner selected simple captured nuts over inserts. The
+current rear has side-loading M3 hex pockets, axial retaining roofs and 4 mm
+projection inside the panel. Inspect this interface and its nut insertion path
+before adapting it; do not bring back the superseded 16 mm insert posts.
+
 Reuse unchanged files. Create a uniquely named variant only for geometry that
 must differ; expose meaningful lengths, thicknesses and pilots as named
 dimensions. Preserve the wire gap deliberately. Direct plastic screws and a

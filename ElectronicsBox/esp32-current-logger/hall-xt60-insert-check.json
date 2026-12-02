@@ -47,5 +47,7 @@
     ]
   ],
   "printed_sleeve_sha256_unchanged": "48e1a3d86e640efe2bc342fa53ac46297545bfaaab2bf7c74601f30535a5426d",
-  "native_health": "pass"
+  "native_health": "pass",
+  "rear_status": "Historical insert-post rear, superseded 2026-12-03 by compact nut holders",
+  "rear_checks_superseded_by": "hall-xt60-nut-trap-check.json"
 }

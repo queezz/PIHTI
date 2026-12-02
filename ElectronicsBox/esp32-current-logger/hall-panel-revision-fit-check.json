@@ -251,5 +251,9 @@
     "live_desktop_or_browser_access": false
   },
   "step_tessellation_note": "One valid curved face on the original OLED mount is skipped by Open Cascade meshing. Native geometry is healthy; the native Inventor STL translator produces a closed mesh matching native volume within 0.01%.",
-  "affected_STEP_mirrors_current": true
+  "affected_STEP_mirrors_current": true,
+  "front_status": "Historical front revision, superseded 2026-12-03",
+  "front_checks_superseded_by": "hall-oled-fronts-fit-check.json",
+  "rear_status": "Historical insert-post rear, superseded 2026-12-03 by compact nut holders",
+  "rear_checks_superseded_by": "hall-xt60-nut-trap-check.json"
 }

@@ -1,5 +1,12 @@
 # Hall current logger panel revision
 
+This is a historical panel revision snapshot. **Use the
+[current panel kit](../hall-current-logger-oled-fronts/README.md) instead.**
+The simple front now has integral screw supports, the PCB front accounts for
+the female socket, and the rear uses short 4 mm M3 nut holders instead of the
+long insert posts. The instructions and files below describe the old snapshot;
+its native assembly links now open the updated design.
+
 Replacement panels for the selected **65 mm Hall logger**. Keep the sleeve,
 retainer, sandwich, posts and rods already printed. Their interfaces and the
 sleeve's native file are unchanged. Choose one front option below; both use the

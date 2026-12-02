@@ -1,0 +1,62 @@
+[
+  {
+    "native": "LK-Hall-simple-oled-front-panel.ipt",
+    "image": "review-views/hall-simple-four-posts-inside.png",
+    "triangles": 5380,
+    "material_colors": 1,
+    "source_step_sha256": "cf4ec2e9ce433207960a782663f11975691d3837646419ae6dd1c83b49f46640",
+    "mode": "assembled",
+    "gltf_m_to_mm_scale": 1000,
+    "image_sha256": "ddd6134855d21a001b73163a8e59489bf12f9f4a7ded1b38b88a2992fde3865b"
+  },
+  {
+    "native": "Hall-simple-oled-display-module.iam",
+    "image": "review-views/hall-simple-four-posts-exploded.png",
+    "triangles": 37962,
+    "material_colors": 15,
+    "source_step_sha256": "fa95b2c468f34acb1a16a7ff0d3122a75f395fb5dc1b0d683100be56e26923dd",
+    "mode": "exploded",
+    "gltf_m_to_mm_scale": 1000,
+    "image_sha256": "6c47a7db8a1a2f8fa3f7d4cee5c4e285bcfaf5349e214aad392f109262537e6f"
+  },
+  {
+    "native": "Hall-inward-display-module.iam",
+    "image": "review-views/hall-socketed-headers-stack.png",
+    "triangles": 30338,
+    "material_colors": 21,
+    "source_step_sha256": "57ba32fa46d068655b00494281e99bcb50210e6dcd5d674a0453bfc71a77c717",
+    "mode": "stack",
+    "gltf_m_to_mm_scale": 1000,
+    "image_sha256": "cd05364c465cb7a4294b317b115aff8243207caa13db7adb7e21412e22763ebe"
+  },
+  {
+    "native": "Hall-current-simple-oled.iam",
+    "image": "review-views/hall-simple-direct-box.png",
+    "triangles": 792076,
+    "material_colors": 54,
+    "source_step_sha256": "dd38d3e30af907c7737680281ba58b4509955d084b65f2f5d3eb7c838c08a2d1",
+    "mode": "assembled",
+    "gltf_m_to_mm_scale": 1000,
+    "image_sha256": "bc81ce19ca46802f66f7659179aca6c685d46f6cbdd91fc4663559e30ba4a56f"
+  },
+  {
+    "native": "Hall-current-inward-trial.iam",
+    "image": "review-views/hall-socketed-front-box.png",
+    "triangles": 824440,
+    "material_colors": 57,
+    "source_step_sha256": "be9f7dc6ba5c48048f1f6822a4021657d47c4d8f86ddfa7277fd36c055c1dfa5",
+    "mode": "assembled",
+    "gltf_m_to_mm_scale": 1000,
+    "image_sha256": "dfcc03d3d5b84af1cea6d01d1f0982272da2f5c9eed9ad3546d65825b21b16c4"
+  },
+  {
+    "native": "Hall-inward-rear-module.iam",
+    "image": "review-views/hall-xt60-compact-nut-traps.png",
+    "triangles": 46446,
+    "material_colors": 4,
+    "source_step_sha256": "792f5ac9f971fe6755b707ec8f674d6625bcff4b808e902b8fa38d0bd4cdddbb",
+    "mode": "assembled",
+    "gltf_m_to_mm_scale": 1000,
+    "image_sha256": "9dcb563a42701c2d558f996a977f79b56898592172b1940c9daa20b7d388fcd5"
+  }
+]

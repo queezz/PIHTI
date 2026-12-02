@@ -1,0 +1,677 @@
+{
+  "assemblies": [
+    {
+      "file": "Hall-current-simple-oled.iam",
+      "physical_solids": 836,
+      "candidate_pairs": 214,
+      "contacts": [
+        {
+          "a": "Simple OLED front option/Simple OLED removable front panel [1]",
+          "afile": "ElectronicsBox/esp32-current-logger/LK-Hall-simple-oled-front-panel.ipt",
+          "b": "Simple OLED front option/OLED M2 x 3 fixing 1 [1]",
+          "bfile": "ContentCenter/Fastners/M2x3-SHCS.ipt",
+          "volume_mm3": 1.0647207266999577,
+          "classification": "Intended M2 direct-plastic engagement"
+        },
+        {
+          "a": "Simple OLED front option/Simple OLED removable front panel [1]",
+          "afile": "ElectronicsBox/esp32-current-logger/LK-Hall-simple-oled-front-panel.ipt",
+          "b": "Simple OLED front option/OLED M2 x 3 fixing 2 [1]",
+          "bfile": "ContentCenter/Fastners/M2x3-SHCS.ipt",
+          "volume_mm3": 1.0647207266999572,
+          "classification": "Intended M2 direct-plastic engagement"
+        },
+        {
+          "a": "Simple OLED front option/Simple OLED removable front panel [1]",
+          "afile": "ElectronicsBox/esp32-current-logger/LK-Hall-simple-oled-front-panel.ipt",
+          "b": "Simple OLED front option/OLED M2 x 3 fixing 3 [1]",
+          "bfile": "ContentCenter/Fastners/M2x3-SHCS.ipt",
+          "volume_mm3": 1.0587517006581202,
+          "classification": "Intended M2 direct-plastic engagement"
+        },
+        {
+          "a": "Simple OLED front option/Simple OLED removable front panel [1]",
+          "afile": "ElectronicsBox/esp32-current-logger/LK-Hall-simple-oled-front-panel.ipt",
+          "b": "Simple OLED front option/OLED M2 x 3 fixing 4 [1]",
+          "bfile": "ContentCenter/Fastners/M2x3-SHCS.ipt",
+          "volume_mm3": 1.0587517006581215,
+          "classification": "Intended M2 direct-plastic engagement"
+        },
+        {
+          "a": "Simple OLED front option/LK-Hall-OLED-096-reference:1 [2]",
+          "afile": "ElectronicsBox/esp32-current-logger/LK-Hall-OLED-096-reference.ipt",
+          "b": "Simple OLED front option/OLED M2 x 3 fixing 1 [1]",
+          "bfile": "ContentCenter/Fastners/M2x3-SHCS.ipt",
+          "volume_mm3": 0.006123234055603208,
+          "classification": "Nominal PCB drill edge / standard screw underhead fillet contact"
+        },
+        {
+          "a": "Simple OLED front option/LK-Hall-OLED-096-reference:1 [2]",
+          "afile": "ElectronicsBox/esp32-current-logger/LK-Hall-OLED-096-reference.ipt",
+          "b": "Simple OLED front option/OLED M2 x 3 fixing 2 [1]",
+          "bfile": "ContentCenter/Fastners/M2x3-SHCS.ipt",
+          "volume_mm3": 0.006123234055602989,
+          "classification": "Nominal PCB drill edge / standard screw underhead fillet contact"
+        },
+        {
+          "a": "Simple OLED front option/LK-Hall-OLED-096-reference:1 [2]",
+          "afile": "ElectronicsBox/esp32-current-logger/LK-Hall-OLED-096-reference.ipt",
+          "b": "Simple OLED front option/OLED M2 x 3 fixing 3 [1]",
+          "bfile": "ContentCenter/Fastners/M2x3-SHCS.ipt",
+          "volume_mm3": 0.013785016621776273,
+          "classification": "Nominal PCB drill edge / standard screw underhead fillet contact"
+        },
+        {
+          "a": "Simple OLED front option/LK-Hall-OLED-096-reference:1 [2]",
+          "afile": "ElectronicsBox/esp32-current-logger/LK-Hall-OLED-096-reference.ipt",
+          "b": "Simple OLED front option/OLED M2 x 3 fixing 4 [1]",
+          "bfile": "ContentCenter/Fastners/M2x3-SHCS.ipt",
+          "volume_mm3": 0.013785016621776313,
+          "classification": "Nominal PCB drill edge / standard screw underhead fillet contact"
+        }
+      ],
+      "native_references_features_relationships": "pass"
+    },
+    {
+      "file": "Hall-current-inward-trial.iam",
+      "physical_solids": 872,
+      "candidate_pairs": 330,
+      "contacts": [
+        {
+          "a": "Hall-inward-display-module:1/Finger key 1 [1]",
+          "afile": "ElectronicsBox/esp32-current-logger/LK-Hall-socketed-captive-key.ipt",
+          "b": "Hall-inward-display-module:1/LK-front-panel-revA:1 [3]",
+          "bfile": "ElectronicsBox/esp32-current-logger/LK-front-panel-revA.ipt",
+          "volume_mm3": 0.28817560572352374,
+          "classification": "Unchanged original switch socket contact"
+        },
+        {
+          "a": "Hall-inward-display-module:1/Finger key 2 [1]",
+          "afile": "ElectronicsBox/esp32-current-logger/LK-Hall-socketed-captive-key.ipt",
+          "b": "Hall-inward-display-module:1/LK-front-panel-revA:1 [2]",
+          "bfile": "ElectronicsBox/esp32-current-logger/LK-front-panel-revA.ipt",
+          "volume_mm3": 0.28817560572352696,
+          "classification": "Unchanged original switch socket contact"
+        },
+        {
+          "a": "Hall-inward-display-module:1/Finger key 3 [1]",
+          "afile": "ElectronicsBox/esp32-current-logger/LK-Hall-socketed-captive-key.ipt",
+          "b": "Hall-inward-display-module:1/LK-front-panel-revA:1 [4]",
+          "bfile": "ElectronicsBox/esp32-current-logger/LK-front-panel-revA.ipt",
+          "volume_mm3": 0.2881756057235318,
+          "classification": "Unchanged original switch socket contact"
+        },
+        {
+          "a": "Hall-inward-display-module:1/Board and bezel M2 x 12 -20 -10 [1]",
+          "afile": "ElectronicsBox/esp32-current-logger/LK-Hall-front-M2x12-SHCS.ipt",
+          "b": "Hall-inward-display-module:1/Removable socketed OLED bezel [1]",
+          "bfile": "ElectronicsBox/esp32-current-logger/LK-Hall-socketed-OLED-bezel.ipt",
+          "volume_mm3": 2.3032936303779077,
+          "classification": "Intended M2 direct-plastic engagement"
+        },
+        {
+          "a": "Hall-inward-display-module:1/Board and bezel M2 x 12 -20 21 [1]",
+          "afile": "ElectronicsBox/esp32-current-logger/LK-Hall-front-M2x12-SHCS.ipt",
+          "b": "Hall-inward-display-module:1/Removable socketed OLED bezel [1]",
+          "bfile": "ElectronicsBox/esp32-current-logger/LK-Hall-socketed-OLED-bezel.ipt",
+          "volume_mm3": 2.3032936303779614,
+          "classification": "Intended M2 direct-plastic engagement"
+        },
+        {
+          "a": "Hall-inward-display-module:1/Board and bezel M2 x 12 20 -10 [1]",
+          "afile": "ElectronicsBox/esp32-current-logger/LK-Hall-front-M2x12-SHCS.ipt",
+          "b": "Hall-inward-display-module:1/Removable socketed OLED bezel [1]",
+          "bfile": "ElectronicsBox/esp32-current-logger/LK-Hall-socketed-OLED-bezel.ipt",
+          "volume_mm3": 2.303293630377906,
+          "classification": "Intended M2 direct-plastic engagement"
+        },
+        {
+          "a": "Hall-inward-display-module:1/Board and bezel M2 x 12 20 21 [1]",
+          "afile": "ElectronicsBox/esp32-current-logger/LK-Hall-front-M2x12-SHCS.ipt",
+          "b": "Hall-inward-display-module:1/Removable socketed OLED bezel [1]",
+          "bfile": "ElectronicsBox/esp32-current-logger/LK-Hall-socketed-OLED-bezel.ipt",
+          "volume_mm3": 2.3032936303779596,
+          "classification": "Intended M2 direct-plastic engagement"
+        },
+        {
+          "a": "Hall-inward-display-module:1/Socketed OLED and supports/LK-Hall-OLED-096-headerless:1 [2]",
+          "afile": "ElectronicsBox/esp32-current-logger/LK-Hall-OLED-096-headerless.ipt",
+          "b": "Hall-inward-display-module:1/Socketed OLED and supports/OLED standard male header with full mating pins [1]",
+          "bfile": "ElectronicsBox/esp32-current-logger/LK-Hall-OLED-male-header.ipt",
+          "volume_mm3": 0.25804799999999933,
+          "classification": "Intended header pin to OLED solder pad joint"
+        },
+        {
+          "a": "Hall-inward-display-module:1/Socketed OLED and supports/LK-Hall-OLED-096-headerless:1 [3]",
+          "afile": "ElectronicsBox/esp32-current-logger/LK-Hall-OLED-096-headerless.ipt",
+          "b": "Hall-inward-display-module:1/Socketed OLED and supports/OLED standard male header with full mating pins [1]",
+          "bfile": "ElectronicsBox/esp32-current-logger/LK-Hall-OLED-male-header.ipt",
+          "volume_mm3": 0.2580479999999992,
+          "classification": "Intended header pin to OLED solder pad joint"
+        },
+        {
+          "a": "Hall-inward-display-module:1/Socketed OLED and supports/LK-Hall-OLED-096-headerless:1 [4]",
+          "afile": "ElectronicsBox/esp32-current-logger/LK-Hall-OLED-096-headerless.ipt",
+          "b": "Hall-inward-display-module:1/Socketed OLED and supports/OLED standard male header with full mating pins [1]",
+          "bfile": "ElectronicsBox/esp32-current-logger/LK-Hall-OLED-male-header.ipt",
+          "volume_mm3": 0.2580479999999989,
+          "classification": "Intended header pin to OLED solder pad joint"
+        },
+        {
+          "a": "Hall-inward-display-module:1/Socketed OLED and supports/LK-Hall-OLED-096-headerless:1 [5]",
+          "afile": "ElectronicsBox/esp32-current-logger/LK-Hall-OLED-096-headerless.ipt",
+          "b": "Hall-inward-display-module:1/Socketed OLED and supports/OLED standard male header with full mating pins [1]",
+          "bfile": "ElectronicsBox/esp32-current-logger/LK-Hall-OLED-male-header.ipt",
+          "volume_mm3": 0.25804799999999933,
+          "classification": "Intended header pin to OLED solder pad joint"
+        },
+        {
+          "a": "Hall-inward-display-module:1/Socketed OLED and supports/M1.6 socket screw lower left [1]",
+          "afile": "ElectronicsBox/esp32-current-logger/LK-Hall-OLED-M1_6x16-socket-screw.ipt",
+          "b": "Hall-inward-display-module:1/Socketed OLED and supports/M1.6 nut lower left [1]",
+          "bfile": "ElectronicsBox/esp32-current-logger/LK-OLED-M1_6-hex-nut.ipt",
+          "volume_mm3": 1.0184650683855967,
+          "classification": "Intended cosmetic-thread engagement"
+        },
+        {
+          "a": "Hall-inward-display-module:1/Socketed OLED and supports/M1.6 socket screw lower right [1]",
+          "afile": "ElectronicsBox/esp32-current-logger/LK-Hall-OLED-M1_6x16-socket-screw.ipt",
+          "b": "Hall-inward-display-module:1/Socketed OLED and supports/M1.6 nut lower right [1]",
+          "bfile": "ElectronicsBox/esp32-current-logger/LK-OLED-M1_6-hex-nut.ipt",
+          "volume_mm3": 1.018465068385596,
+          "classification": "Intended cosmetic-thread engagement"
+        },
+        {
+          "a": "Hall-inward-display-module:1/Socketed OLED and supports/M1.6 socket screw upper left [1]",
+          "afile": "ElectronicsBox/esp32-current-logger/LK-Hall-OLED-M1_6x16-socket-screw.ipt",
+          "b": "Hall-inward-display-module:1/Socketed OLED and supports/M1.6 nut upper left [1]",
+          "bfile": "ElectronicsBox/esp32-current-logger/LK-OLED-M1_6-hex-nut.ipt",
+          "volume_mm3": 1.0184650683855967,
+          "classification": "Intended cosmetic-thread engagement"
+        },
+        {
+          "a": "Hall-inward-display-module:1/Socketed OLED and supports/M1.6 socket screw upper right [1]",
+          "afile": "ElectronicsBox/esp32-current-logger/LK-Hall-OLED-M1_6x16-socket-screw.ipt",
+          "b": "Hall-inward-display-module:1/Socketed OLED and supports/M1.6 nut upper right [1]",
+          "bfile": "ElectronicsBox/esp32-current-logger/LK-OLED-M1_6-hex-nut.ipt",
+          "volume_mm3": 1.018465068385596,
+          "classification": "Intended cosmetic-thread engagement"
+        },
+        {
+          "a": "Hall-inward-display-module:1/Socketed OLED and supports/DS1 standard female socket 8.5 mm [1]",
+          "afile": "ElectronicsBox/esp32-current-logger/LK-Hall-OLED-female-socket.ipt",
+          "b": "Hall-inward-display-module:1/Socketed OLED and supports/OLED standard male header with full mating pins [1]",
+          "bfile": "ElectronicsBox/esp32-current-logger/LK-Hall-OLED-male-header.ipt",
+          "volume_mm3": 1.4839695483473476,
+          "classification": "Mated standard contacts inside generic female socket model"
+        }
+      ],
+      "native_references_features_relationships": "pass"
+    }
+  ],
+  "parts": [
+    {
+      "file": "LK-Hall-OLED-096-reference.ipt",
+      "sha256": "eabe330964e4556ad87cf62de8305a74ff59c437d7c96283abcd3d4bf063ed15",
+      "volume_mm3": 1432.8611168191062,
+      "bounds_mm": [
+        [
+          -39.2121199079261,
+          6.032913140623281,
+          -7.999999999999999
+        ],
+        [
+          -29.4585199079261,
+          8.369713140623261,
+          1.4728000000000796
+        ]
+      ]
+    },
+    {
+      "file": "LK-Hall-OLED-096-headerless.ipt",
+      "sha256": "2fa260fafc566b86ade99f888ead1936e6952e436416b6d205fe1d9eed295bff",
+      "volume_mm3": 1374.4047103223086,
+      "bounds_mm": [
+        [
+          -47.68039062757601,
+          -18.3039870340356,
+          -1.2650000000000001
+        ],
+        [
+          -20.980390627576,
+          9.556012965964351,
+          1.2650000000000001
+        ]
+      ]
+    },
+    {
+      "file": "LK-Hall-OLED-female-socket.ipt",
+      "sha256": "fb4494799f9c3841fe566210f8bfae477fe1a758c104fc0c649adde78aedcd40",
+      "volume_mm3": 206.56354666666363,
+      "bounds_mm": [
+        [
+          -1.27,
+          -8.89,
+          -3.1000000000000005
+        ],
+        [
+          1.27,
+          1.269999999999999,
+          8.5
+        ]
+      ]
+    },
+    {
+      "file": "LK-Hall-OLED-male-header.ipt",
+      "sha256": "24e3ab37a7977eac4333f0e7f82c611c6ca76a95f8d44679fe24599f8234120d",
+      "volume_mm3": 76.6290562133334,
+      "bounds_mm": [
+        [
+          -1.27,
+          -8.89,
+          -1.6300000000000003
+        ],
+        [
+          1.27,
+          1.269999999999999,
+          8.54
+        ]
+      ]
+    },
+    {
+      "file": "LK-Hall-OLED-socket-standoff.ipt",
+      "sha256": "de08502868b8b8ea5261965c2d9fa867fac6506459a4995e91a315448135b536",
+      "volume_mm3": 152.17246495458892,
+      "bounds_mm": [
+        [
+          -2.3,
+          0.0,
+          -2.3
+        ],
+        [
+          2.3,
+          11.04,
+          2.3
+        ]
+      ]
+    },
+    {
+      "file": "LK-Hall-OLED-socket-standoff-lower.ipt",
+      "sha256": "d4b86332a8a40058581530ea4a01b5359af2368d266a5c0a0bdcc106fee09f5d",
+      "volume_mm3": 151.89679019923645,
+      "bounds_mm": [
+        [
+          -2.3,
+          0.0,
+          -2.3
+        ],
+        [
+          2.3,
+          11.020000000000001,
+          2.3
+        ]
+      ]
+    },
+    {
+      "file": "LK-Hall-OLED-M1_6x16-socket-screw.ipt",
+      "sha256": "1a31b7b028c99f93a58eb4e36e80c85a561f0eabae21766540169742610e1ccf",
+      "volume_mm3": 42.018224456798364,
+      "bounds_mm": [
+        [
+          -1.5,
+          -16.0,
+          -1.5
+        ],
+        [
+          1.5,
+          1.5999999999999992,
+          1.5
+        ]
+      ]
+    },
+    {
+      "file": "LK-Hall-front-M2x12-SHCS.ipt",
+      "sha256": "40398a4393f8428325b86a3588151544fa5481f6eca8210690341e4f128a3979",
+      "volume_mm3": 57.79095305075745,
+      "bounds_mm": [
+        [
+          -1.9999999999999962,
+          -1.9000000000000017,
+          -1.9000000000000017
+        ],
+        [
+          12.000000000000002,
+          1.9000000000000017,
+          1.9000000000000017
+        ]
+      ]
+    },
+    {
+      "file": "LK-Hall-socketed-OLED-bezel.ipt",
+      "sha256": "c54bd17dd1e350764097a11004a818a35a94aebf9d7a5f523a87dd6d616e2b7e",
+      "volume_mm3": 4162.837298896377,
+      "bounds_mm": [
+        [
+          -23.799999999999997,
+          6.35,
+          -25.300000000000004
+        ],
+        [
+          12.800000000000002,
+          15.139999999999997,
+          20.300000000000004
+        ]
+      ]
+    },
+    {
+      "file": "LK-Hall-inward-front-panel.ipt",
+      "sha256": "294e9bb8a2ce0215ed06f9bf5370009fe1c7e94b89f52b46a2d2748202fe1573",
+      "volume_mm3": 21707.651425607073,
+      "bounds_mm": [
+        [
+          -36.7,
+          -8.0,
+          -34.69999999999999
+        ],
+        [
+          36.7,
+          6.35,
+          29.699999999999996
+        ]
+      ]
+    },
+    {
+      "file": "LK-Hall-simple-oled-front-panel.ipt",
+      "sha256": "fa7ebf46a1eeac55c728be0282dae61970ffa0ac3818ed601d9ba82b82abc58f",
+      "volume_mm3": 26396.283286220347,
+      "bounds_mm": [
+        [
+          -36.7,
+          -8.0,
+          -34.69999999999999
+        ],
+        [
+          36.7,
+          6.35,
+          29.699999999999996
+        ]
+      ]
+    },
+    {
+      "file": "LK-Hall-inward-rear-panel.ipt",
+      "sha256": "ae2218d90597ea98e65cfdabd4d70106933e27323c207f70374a52c764c9b53f",
+      "volume_mm3": 14978.134376623075,
+      "bounds_mm": [
+        [
+          -36.99999999999999,
+          -16.0,
+          -35.000000000000014
+        ],
+        [
+          36.99999999999999,
+          3.0000000000000004,
+          29.999999999999986
+        ]
+      ]
+    },
+    {
+      "file": "LK-Hall-socketed-captive-key.ipt",
+      "sha256": "9aa6b3a08b481c46c9b69f07cd36d714a81179ba21c8aa650481687f8f1bf213",
+      "volume_mm3": 1603.7981731368156,
+      "bounds_mm": [
+        [
+          -7.3,
+          -1.7999999999999998,
+          -7.3
+        ],
+        [
+          7.3,
+          12.34,
+          7.3
+        ]
+      ]
+    }
+  ],
+  "exports": [
+    {
+      "file": "ElectronicsBox/esp32-current-logger/LK-Hall-OLED-096-reference.ipt",
+      "native_sha256": "eabe330964e4556ad87cf62de8305a74ff59c437d7c96283abcd3d4bf063ed15",
+      "step_sha256": "92d97159c95804261bdf39acb75ed1dee08beaa8780e6d75d7fe7a38e86abfef"
+    },
+    {
+      "file": "ElectronicsBox/esp32-current-logger/LK-Hall-OLED-096-headerless.ipt",
+      "native_sha256": "2fa260fafc566b86ade99f888ead1936e6952e436416b6d205fe1d9eed295bff",
+      "step_sha256": "a96995c74db176097dc4f08f1733acacf97e39bf56100f81b7c61f00d6d6112a"
+    },
+    {
+      "file": "ElectronicsBox/esp32-current-logger/LK-Hall-OLED-female-socket.ipt",
+      "native_sha256": "fb4494799f9c3841fe566210f8bfae477fe1a758c104fc0c649adde78aedcd40",
+      "step_sha256": "dc5b1d7e0edd6eb665e4043fb985276b6f6ad4794d090caebbb5a019e1130c33"
+    },
+    {
+      "file": "ElectronicsBox/esp32-current-logger/LK-Hall-OLED-male-header.ipt",
+      "native_sha256": "24e3ab37a7977eac4333f0e7f82c611c6ca76a95f8d44679fe24599f8234120d",
+      "step_sha256": "15bf3cdc70311d3eebe1c8391fde762003bf22b18e89966478b218e113b8ec12"
+    },
+    {
+      "file": "ElectronicsBox/esp32-current-logger/LK-Hall-OLED-socket-standoff.ipt",
+      "native_sha256": "de08502868b8b8ea5261965c2d9fa867fac6506459a4995e91a315448135b536",
+      "step_sha256": "9db39b1ee619619182a0e141cb3776dc49f9e41cfcb2136416dbc206119ba42e"
+    },
+    {
+      "file": "ElectronicsBox/esp32-current-logger/LK-Hall-OLED-socket-standoff-lower.ipt",
+      "native_sha256": "d4b86332a8a40058581530ea4a01b5359af2368d266a5c0a0bdcc106fee09f5d",
+      "step_sha256": "a0afc7a70db30663a1134a43799547fe03d6ba59f6fbcbbe427b0e0fb55965bb"
+    },
+    {
+      "file": "ElectronicsBox/esp32-current-logger/LK-Hall-OLED-M1_6x16-socket-screw.ipt",
+      "native_sha256": "1a31b7b028c99f93a58eb4e36e80c85a561f0eabae21766540169742610e1ccf",
+      "step_sha256": "4f072d581a56473da05ffb4372302492d521b52a9852c4ae2e4923a2462383fb"
+    },
+    {
+      "file": "ElectronicsBox/esp32-current-logger/LK-Hall-front-M2x12-SHCS.ipt",
+      "native_sha256": "40398a4393f8428325b86a3588151544fa5481f6eca8210690341e4f128a3979",
+      "step_sha256": "875417f96205f35d06aa355054facd2876eab227bd0c1cda2e39b209e801f8ae"
+    },
+    {
+      "file": "ElectronicsBox/esp32-current-logger/LK-Hall-socketed-OLED-bezel.ipt",
+      "native_sha256": "c54bd17dd1e350764097a11004a818a35a94aebf9d7a5f523a87dd6d616e2b7e",
+      "step_sha256": "3093a4564c33ec8e9897f7d6f5e7f319cf86cd457cef1c43f460577afb2161e0"
+    },
+    {
+      "file": "ElectronicsBox/esp32-current-logger/Hall-socketed-OLED-mount.iam",
+      "native_sha256": "58a7f4edb95e1f644bf606637bede5c8b9a790c50b892a3e44703abe25705d39",
+      "step_sha256": "60d93ce5d7f967d40b823c0682b9bbffd765ca567d4c874e5b74760d7016980c"
+    },
+    {
+      "file": "ElectronicsBox/esp32-current-logger/LK-Hall-inward-front-panel.ipt",
+      "native_sha256": "294e9bb8a2ce0215ed06f9bf5370009fe1c7e94b89f52b46a2d2748202fe1573",
+      "step_sha256": "73e26682350a65c7244d82c9a5befb0401261ad343b5b625eff6741a82e189a3"
+    },
+    {
+      "file": "ElectronicsBox/esp32-current-logger/LK-Hall-simple-oled-front-panel.ipt",
+      "native_sha256": "fa7ebf46a1eeac55c728be0282dae61970ffa0ac3818ed601d9ba82b82abc58f",
+      "step_sha256": "cf4ec2e9ce433207960a782663f11975691d3837646419ae6dd1c83b49f46640"
+    },
+    {
+      "file": "ElectronicsBox/esp32-current-logger/Hall-inward-display-module.iam",
+      "native_sha256": "834f5bb991ccd323c0624eb18ae85ee5882fb4efc0f793477419b93a5b6935b9",
+      "step_sha256": "57ba32fa46d068655b00494281e99bcb50210e6dcd5d674a0453bfc71a77c717"
+    },
+    {
+      "file": "ElectronicsBox/esp32-current-logger/Hall-simple-oled-display-module.iam",
+      "native_sha256": "6c086151782bd48ef0b0fff8d2dba9e4e67dc389d75695c8cf9b6d7b5b002d4c",
+      "step_sha256": "fa95b2c468f34acb1a16a7ff0d3122a75f395fb5dc1b0d683100be56e26923dd"
+    },
+    {
+      "file": "ElectronicsBox/esp32-current-logger/LK-Hall-inward-rear-panel.ipt",
+      "native_sha256": "ae2218d90597ea98e65cfdabd4d70106933e27323c207f70374a52c764c9b53f",
+      "step_sha256": "62a0d903630724d0a4a7f07fcc97fed395a3e5c257218edabda0054b7aebbc53"
+    },
+    {
+      "file": "ElectronicsBox/esp32-current-logger/Hall-inward-rear-module.iam",
+      "native_sha256": "9e82a519715278ac13f039a904aa096f81ed13bceaaa61e42d59701d0a11aaa2",
+      "step_sha256": "792f5ac9f971fe6755b707ec8f674d6625bcff4b808e902b8fa38d0bd4cdddbb"
+    },
+    {
+      "file": "ElectronicsBox/esp32-current-logger/LK-Hall-socketed-captive-key.ipt",
+      "native_sha256": "9aa6b3a08b481c46c9b69f07cd36d714a81179ba21c8aa650481687f8f1bf213",
+      "step_sha256": "749d96f79ec44427fdcf73f09e746de4b31a358dfc27336f63a0dfb4d8f2079b"
+    },
+    {
+      "file": "ElectronicsBox/esp32-current-logger/Hall-current-inward-trial.iam",
+      "native_sha256": "8e33b883b46a2db011ef02d31a1076c255fd140bace702a698b0d91d8bd38c88",
+      "step_sha256": "be9f7dc6ba5c48048f1f6822a4021657d47c4d8f86ddfa7277fd36c055c1dfa5"
+    },
+    {
+      "file": "ElectronicsBox/esp32-current-logger/Hall-current-simple-oled.iam",
+      "native_sha256": "4b4bcc5691a354d8365439f88990476a4e9832d41c7b13eb05abb711053184d3",
+      "step_sha256": "dd38d3e30af907c7737680281ba58b4509955d084b65f2f5d3eb7c838c08a2d1"
+    }
+  ],
+  "cap_motion": [
+    {
+      "key": "Hall-inward-display-module:1/Finger key 1 [1]",
+      "outward_displacement_mm": 0,
+      "intersections_mm3": {
+        "LK-Hall-inward-front-panel.ipt": 0,
+        "LK-Hall-socketed-OLED-bezel.ipt": 0
+      }
+    },
+    {
+      "key": "Hall-inward-display-module:1/Finger key 1 [1]",
+      "outward_displacement_mm": -0.25,
+      "intersections_mm3": {
+        "LK-Hall-inward-front-panel.ipt": 0,
+        "LK-Hall-socketed-OLED-bezel.ipt": 0
+      }
+    },
+    {
+      "key": "Hall-inward-display-module:1/Finger key 1 [1]",
+      "outward_displacement_mm": -0.4,
+      "intersections_mm3": {
+        "LK-Hall-inward-front-panel.ipt": 0,
+        "LK-Hall-socketed-OLED-bezel.ipt": 0
+      }
+    },
+    {
+      "key": "Hall-inward-display-module:1/Finger key 1 [1]",
+      "outward_displacement_mm": 0.2,
+      "intersections_mm3": {
+        "LK-Hall-inward-front-panel.ipt": 0,
+        "LK-Hall-socketed-OLED-bezel.ipt": 0
+      }
+    },
+    {
+      "key": "Hall-inward-display-module:1/Finger key 1 [1]",
+      "outward_displacement_mm": 0.3,
+      "intersections_mm3": {
+        "LK-Hall-inward-front-panel.ipt": 3.671736413883877,
+        "LK-Hall-socketed-OLED-bezel.ipt": 0
+      }
+    },
+    {
+      "key": "Hall-inward-display-module:1/Finger key 2 [1]",
+      "outward_displacement_mm": 0,
+      "intersections_mm3": {
+        "LK-Hall-inward-front-panel.ipt": 0,
+        "LK-Hall-socketed-OLED-bezel.ipt": 0
+      }
+    },
+    {
+      "key": "Hall-inward-display-module:1/Finger key 2 [1]",
+      "outward_displacement_mm": -0.25,
+      "intersections_mm3": {
+        "LK-Hall-inward-front-panel.ipt": 0,
+        "LK-Hall-socketed-OLED-bezel.ipt": 0
+      }
+    },
+    {
+      "key": "Hall-inward-display-module:1/Finger key 2 [1]",
+      "outward_displacement_mm": -0.4,
+      "intersections_mm3": {
+        "LK-Hall-inward-front-panel.ipt": 0,
+        "LK-Hall-socketed-OLED-bezel.ipt": 0
+      }
+    },
+    {
+      "key": "Hall-inward-display-module:1/Finger key 2 [1]",
+      "outward_displacement_mm": 0.2,
+      "intersections_mm3": {
+        "LK-Hall-inward-front-panel.ipt": 0,
+        "LK-Hall-socketed-OLED-bezel.ipt": 0
+      }
+    },
+    {
+      "key": "Hall-inward-display-module:1/Finger key 2 [1]",
+      "outward_displacement_mm": 0.3,
+      "intersections_mm3": {
+        "LK-Hall-inward-front-panel.ipt": 3.671736413883877,
+        "LK-Hall-socketed-OLED-bezel.ipt": 0
+      }
+    },
+    {
+      "key": "Hall-inward-display-module:1/Finger key 3 [1]",
+      "outward_displacement_mm": 0,
+      "intersections_mm3": {
+        "LK-Hall-inward-front-panel.ipt": 0,
+        "LK-Hall-socketed-OLED-bezel.ipt": 0
+      }
+    },
+    {
+      "key": "Hall-inward-display-module:1/Finger key 3 [1]",
+      "outward_displacement_mm": -0.25,
+      "intersections_mm3": {
+        "LK-Hall-inward-front-panel.ipt": 0,
+        "LK-Hall-socketed-OLED-bezel.ipt": 0
+      }
+    },
+    {
+      "key": "Hall-inward-display-module:1/Finger key 3 [1]",
+      "outward_displacement_mm": -0.4,
+      "intersections_mm3": {
+        "LK-Hall-inward-front-panel.ipt": 0,
+        "LK-Hall-socketed-OLED-bezel.ipt": 0
+      }
+    },
+    {
+      "key": "Hall-inward-display-module:1/Finger key 3 [1]",
+      "outward_displacement_mm": 0.2,
+      "intersections_mm3": {
+        "LK-Hall-inward-front-panel.ipt": 0,
+        "LK-Hall-socketed-OLED-bezel.ipt": 0
+      }
+    },
+    {
+      "key": "Hall-inward-display-module:1/Finger key 3 [1]",
+      "outward_displacement_mm": 0.3,
+      "intersections_mm3": {
+        "LK-Hall-inward-front-panel.ipt": 3.671736413883877,
+        "LK-Hall-socketed-OLED-bezel.ipt": 0
+      }
+    }
+  ],
+  "unexpected_contacts": [],
+  "doctor": {
+    "current": 1002,
+    "stale": 147,
+    "missing": 1,
+    "blockers": [],
+    "baseline": [
+      991,
+      147,
+      1
+    ]
+  },
+  "printed_sleeve_sha256_unchanged": "48e1a3d86e640efe2bc342fa53ac46297545bfaaab2bf7c74601f30535a5426d",
+  "source_OLED_sha256_unchanged": "3c32d037130c37308d42abb5d0ea116d2459df072999dbb81fc8f370a4d0d0d7",
+  "simple_header_pin_clearance_note": "About 1.4 mm is trimmed from the four exposed simple-OLED male pins to clear the unchanged electronics shelf; full flexible wire/plug fit remains a physical check.",
+  "source_model_state_discrepancy": "Hall-specific references checked to 21 x 23 mm; source Primary 18.9 x 22.44 mm discrepancy is recorded in hall-oled-connector-provenance.json.",
+  "revised_print_meshes": {
+    "count": 7,
+    "all_closed_and_consistent": true,
+    "maximum_relative_volume_error": 0.00032846838210139393
+  },
+  "XT60_nut_loading_and_seating": "hall-xt60-nut-trap-check.json",
+  "socketed_button_face_and_capture": "hall-socketed-cap-check.json"
+}

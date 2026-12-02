@@ -45,5 +45,7 @@
     32.4
   ],
   "intermediate_shoulder_clearance_depth_mm": 1,
-  "remaining_30mm_guide_depth_mm": 2
+  "remaining_30mm_guide_depth_mm": 2,
+  "front_status": "Historical front revision, superseded 2026-12-03",
+  "front_checks_superseded_by": "hall-oled-fronts-fit-check.json"
 }

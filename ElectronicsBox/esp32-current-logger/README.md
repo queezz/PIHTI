@@ -30,38 +30,46 @@ complete 65 mm printed set, quantities and bed orientations.
 
 ## Panel revision and front options
 
-The [panel revision print kit](../../stl/hall-current-logger-panel-revision/README.md)
-replaces the rear panel and provides two front options. The already printed
-65 mm sleeve, retaining interface and complete sandwich are unchanged.
+The [current panel kit](../../stl/hall-current-logger-oled-fronts/README.md)
+provides both front options and a compact XT60 nut-trap rear. The already
+printed 65 mm sleeve, retaining interface and complete sandwich are unchanged.
 
 - [Hall-current-simple-oled.iam](Hall-current-simple-oled.iam) uses the owner's
-  original simple OLED mount and surround. Its separate removable front has a
-  centered aperture and pockets matching the mount's stepped flange. The new
-  front PCB and its buttons are omitted.
+  OLED on four integral mounting posts with M2 × 3 screws. It follows the proven
+  21 × 23 mm mounting pattern and centers the actual display window. The loose
+  friction-fit holder is gone; the new front PCB and buttons are omitted.
 - [Hall-current-inward-trial.iam](Hall-current-inward-trial.iam) retains the
-  front PCB option, with three positively captive, flanged button caps. Rear
-  panel shoulders capture the flanges; the PCB closes the inside. The shared
-  original TC key is unchanged.
+  front PCB option with the standard female socket, the OLED's male strip,
+  11.04/11.02 mm supports and longer screws. A separate screwed-on bezel covers
+  the raised OLED while the main panel remains flat. The three flanged caps
+  remain captive behind the original shoulders, with taller finger pads standing
+  0.8 mm above the bezel. The original short caps remain for the older flat front.
 
-Both use the revised rear module: a 1 mm shaped XT60 flange seat, supported
-rounded-square insert posts, **two M3 × 5 heat-set inserts and M3 × 20 screws**.
-The inserts sit behind the connector housing; loose nuts are removed. The
-panel's outer dimensions and screw stations are unchanged. The 95 mm outward
-comparison keeps its earlier rear module.
+Both use the revised rear module: a 1 mm shaped XT60 flange seat and two short,
+side-loading M3 nut holders projecting **4 mm inside** the panel. Use **two M3
+nuts and two M3 × 10 button-head screws**. Hex pockets stop the nuts turning;
+rear roofs capture them axially. Slide the nuts in and start both screws before
+closing the box. No inserts are used. The panel's outer dimensions and corner
+returns are unchanged. The 95 mm outward comparison keeps its earlier rear.
 
-![Simple OLED full box](review-views/hall-simple-oled-box.png)
+![Simple OLED full box](review-views/hall-simple-direct-box.png)
 
-[Simple OLED front](review-views/hall-simple-oled-front.png),
-[captive PCB front](review-views/hall-captive-pcb-front.png), and
-[inside XT60 fastening](review-views/hall-xt60-insert-inside.png) are rendered
-offline from saved native STEP exports, preserving source appearances.
+[Four integral OLED posts](review-views/hall-simple-four-posts-inside.png),
+[exploded screen fixing](review-views/hall-simple-four-posts-exploded.png),
+[socketed PCB front](review-views/hall-socketed-front-box.png), and
+[inside XT60 nut holders](review-views/hall-xt60-compact-nut-traps.png) are rendered
+offline from saved native STEP exports.
 
-Native evidence: `hall-xt60-insert-check.json`, `hall-captive-key-check.json`,
-`hall-simple-oled-check.json` and `hall-panel-revision-fit-check.json`.
-Checks cover full-box contacts, reference/relationship health, cap travel and
-retention, the original OLED mount, and unchanged panel/sleeve interfaces.
-An unused PCB-front sketch was removed with zero solid change. New parts need
-their own physical dry fit; insert pilots must suit the actual insert/material.
+Native evidence: `hall-oled-fronts-fit-check.json`,
+`hall-simple-oled-direct-mount-check.json`, `hall-female-socket-stack-check.json`,
+`hall-socketed-bezel-check.json`, `hall-socketed-cap-check.json` and
+`hall-xt60-nut-trap-check.json`. Checks cover both complete boxes,
+references/relationships, cap travel, nut loading, mounting seats and unchanged
+sleeve fit.
+Clip the simple OLED's long male pins by about 1.4 mm to clear the shelf.
+The [current instructions](../../stl/hall-current-logger-oled-fronts/README.md)
+specify the hardware and physical dry-fit checks. Earlier panel records and
+STLs are retained as historical export snapshots.
 
 ![Inward Hall sandwich, rendered offline from its saved STEP](hall-inward-sandwich.png)
 
