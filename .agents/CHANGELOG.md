@@ -4,6 +4,15 @@ Shipped archive milestones only. PIHTI does not yet have a formal release/versio
 contract, so entries are dated rather than assigned software versions. Git history
 remains authoritative for exact file changes.
 
+## 2026-12-02
+
+- Added an alternative complete Hall logger assembly using the owner's original
+  simple OLED mount and surround. Added captive flanged keys to the PCB-front
+  option and replaced the selected rear XT60's loose nuts with M3 × 5 heat-set
+  inserts and a recessed flange seat. Preserved the already printed sleeve;
+  six verified replacement/optional STL files and fit notes are in
+  `stl/hall-current-logger-panel-revision/`.
+
 ## 2026-12-01
 
 - Added a simple open prototype holder for the original ESP32 breakout and Hall

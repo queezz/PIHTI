@@ -1,0 +1,30 @@
+[
+  {
+    "model": "Hall-current-simple-oled.iam",
+    "step_sha256": "9d9fc13b3f168321469668446a1331755a3191cdd87632fb2478c12240f64921",
+    "triangles": 798572,
+    "material_colors": 56,
+    "image": "review-views/hall-simple-oled-box.png"
+  },
+  {
+    "model": "Hall-simple-oled-display-module.iam",
+    "step_sha256": "544cdbed2dffa7f27726733ed1b3dfe38c892e15b5bd0916f3bfd598ceeb6166",
+    "triangles": 44206,
+    "material_colors": 16,
+    "image": "review-views/hall-simple-oled-front.png"
+  },
+  {
+    "model": "Hall-inward-display-module.iam",
+    "step_sha256": "34f4a564b19938f0d192f7c306036f6cb06545f7eac2d16b7ed766536365a265",
+    "triangles": 67692,
+    "material_colors": 24,
+    "image": "review-views/hall-captive-pcb-front.png"
+  },
+  {
+    "model": "Hall-inward-rear-module.iam",
+    "step_sha256": "c1b36917def4f518260e6320ccd0c7dc27c2cc893cacd828c4cc3c61b2eb7ae0",
+    "triangles": 46722,
+    "material_colors": 5,
+    "image": "review-views/hall-xt60-insert-inside.png"
+  }
+]

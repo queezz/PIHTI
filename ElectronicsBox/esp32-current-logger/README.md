@@ -28,6 +28,41 @@ card-slot position are unchanged.
 The [print kit](../../stl/hall-current-logger-65mm/README.md) contains the
 complete 65 mm printed set, quantities and bed orientations.
 
+## Panel revision and front options
+
+The [panel revision print kit](../../stl/hall-current-logger-panel-revision/README.md)
+replaces the rear panel and provides two front options. The already printed
+65 mm sleeve, retaining interface and complete sandwich are unchanged.
+
+- [Hall-current-simple-oled.iam](Hall-current-simple-oled.iam) uses the owner's
+  original simple OLED mount and surround. Its separate removable front has a
+  centered aperture and pockets matching the mount's stepped flange. The new
+  front PCB and its buttons are omitted.
+- [Hall-current-inward-trial.iam](Hall-current-inward-trial.iam) retains the
+  front PCB option, with three positively captive, flanged button caps. Rear
+  panel shoulders capture the flanges; the PCB closes the inside. The shared
+  original TC key is unchanged.
+
+Both use the revised rear module: a 1 mm shaped XT60 flange seat, supported
+rounded-square insert posts, **two M3 × 5 heat-set inserts and M3 × 20 screws**.
+The inserts sit behind the connector housing; loose nuts are removed. The
+panel's outer dimensions and screw stations are unchanged. The 95 mm outward
+comparison keeps its earlier rear module.
+
+![Simple OLED full box](review-views/hall-simple-oled-box.png)
+
+[Simple OLED front](review-views/hall-simple-oled-front.png),
+[captive PCB front](review-views/hall-captive-pcb-front.png), and
+[inside XT60 fastening](review-views/hall-xt60-insert-inside.png) are rendered
+offline from saved native STEP exports, preserving source appearances.
+
+Native evidence: `hall-xt60-insert-check.json`, `hall-captive-key-check.json`,
+`hall-simple-oled-check.json` and `hall-panel-revision-fit-check.json`.
+Checks cover full-box contacts, reference/relationship health, cap travel and
+retention, the original OLED mount, and unchanged panel/sleeve interfaces.
+An unused PCB-front sketch was removed with zero solid change. New parts need
+their own physical dry fit; insert pilots must suit the actual insert/material.
+
 ![Inward Hall sandwich, rendered offline from its saved STEP](hall-inward-sandwich.png)
 
 The inward PCB has a nominal 3 mm stand-off, with 1.095 mm pin-tail clearance

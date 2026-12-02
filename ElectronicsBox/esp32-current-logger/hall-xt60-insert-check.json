@@ -1,0 +1,51 @@
+{
+  "panel": "LK-Hall-inward-rear-panel.ipt",
+  "module": "Hall-inward-rear-module.iam",
+  "seat_recess_mm": 1,
+  "seat_side_clearance_mm": 0.15,
+  "insert": "ContentCenter/Fastners/brass-insert-m3x5.ipt",
+  "insert_outer_diameter_mm": 5,
+  "insert_length_mm": 5,
+  "receiving_pilot_diameter_mm": 4.6,
+  "receiving_depth_mm": 5.2,
+  "post_section_mm": [
+    9,
+    9
+  ],
+  "post_corner_radius_mm": 1.5,
+  "post_depth_mm": 16,
+  "body_relief_depth_mm": 10.8,
+  "insert_to_connector_plastic_axial_gap_mm": 0.5,
+  "screws": "2 x M3 x 20 button head",
+  "thread_engagement_mm": 3.9,
+  "removed_loose_nuts": [
+    "XT60 M3 nut -12.5",
+    "XT60 M3 nut 12.5"
+  ],
+  "original_panel_bounds_mm": [
+    [
+      -36.99999999999999,
+      -16.0,
+      -35.000000000000014
+    ],
+    [
+      36.99999999999999,
+      3.0000000000000004,
+      29.999999999999986
+    ]
+  ],
+  "revised_panel_bounds_mm": [
+    [
+      -36.99999999999999,
+      -16.0,
+      -35.000000000000014
+    ],
+    [
+      36.99999999999999,
+      3.0000000000000004,
+      29.999999999999986
+    ]
+  ],
+  "printed_sleeve_sha256_unchanged": "48e1a3d86e640efe2bc342fa53ac46297545bfaaab2bf7c74601f30535a5426d",
+  "native_health": "pass"
+}

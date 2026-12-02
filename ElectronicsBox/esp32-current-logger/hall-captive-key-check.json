@@ -1,0 +1,42 @@
+{
+  "key": "LK-Hall-captive-key.ipt",
+  "quantity": 3,
+  "cap_guide_diameter_mm": 12.4,
+  "panel_guide_diameter_mm": 12.9,
+  "rear_flange_diameter_mm": 14.6,
+  "flange_thickness_mm": 1,
+  "rear_pocket_diameter_mm": 15,
+  "pocket_depth_mm": 3,
+  "hollow_skirt_inner_diameter_mm": 9.2,
+  "cap_proud_of_panel_mm": 0.8,
+  "rest_flange_to_shoulder_gap_mm": 0.2,
+  "radial_retention_overlap_mm": 0.85,
+  "retention": "Rear flange stops against panel shoulder; PCB closes the inside",
+  "shared_original_key_sha256_unchanged": "8fc924aa3307ffea52db641d2d9853937dce64706bcddbf2b466e5905b0644e6",
+  "printed_sleeve_sha256_unchanged": "48e1a3d86e640efe2bc342fa53ac46297545bfaaab2bf7c74601f30535a5426d",
+  "panel_bounds_before_mm": [
+    [
+      -36.7,
+      -8.0,
+      -34.69999999999999
+    ],
+    [
+      36.7,
+      6.35,
+      29.699999999999996
+    ]
+  ],
+  "panel_bounds_after_mm": [
+    [
+      -36.7,
+      -8.0,
+      -34.69999999999999
+    ],
+    [
+      36.7,
+      6.35,
+      29.699999999999996
+    ]
+  ],
+  "native_health": "pass"
+}

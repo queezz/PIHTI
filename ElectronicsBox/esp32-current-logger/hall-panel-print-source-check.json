@@ -1,0 +1,104 @@
+[
+  {
+    "file": "ElectronicsBox/esp32-current-logger/LK-Hall-inward-rear-panel.ipt",
+    "sha256": "291dbe4c04f328c2551ba08a5bbb8914cf149fe42c009d2930957d6010ece71e",
+    "volume_mm3": 16632.15024180635,
+    "bounds_mm": [
+      [
+        -36.99999999999999,
+        -16.0,
+        -35.000000000000014
+      ],
+      [
+        36.99999999999999,
+        3.0000000000000004,
+        29.999999999999986
+      ]
+    ]
+  },
+  {
+    "file": "ElectronicsBox/esp32-current-logger/LK-Hall-inward-front-panel.ipt",
+    "sha256": "688a54db8e1aa9461c4c22a7b8061bf8ef309b2568f1c7fdf7de581e25823cc5",
+    "volume_mm3": 22323.625718027124,
+    "bounds_mm": [
+      [
+        -36.7,
+        -8.0,
+        -34.69999999999999
+      ],
+      [
+        36.7,
+        6.35,
+        29.699999999999996
+      ]
+    ]
+  },
+  {
+    "file": "ElectronicsBox/esp32-current-logger/LK-Hall-captive-key.ipt",
+    "sha256": "61956e5d2d25c06bac432a89f48a7cc2c32c1b702051e67a670295aa2ff094f5",
+    "volume_mm3": 542.2929712377293,
+    "bounds_mm": [
+      [
+        -7.3,
+        -1.7999999999999998,
+        -7.3
+      ],
+      [
+        7.3,
+        3.5499999999999994,
+        7.3
+      ]
+    ]
+  },
+  {
+    "file": "ElectronicsBox/esp32-current-logger/LK-Hall-simple-oled-front-panel.ipt",
+    "sha256": "34fe94eabc844c440417a34da22a084231194528a5bf734c6650591d33d57b18",
+    "volume_mm3": 23383.614309454282,
+    "bounds_mm": [
+      [
+        -36.7,
+        -8.0,
+        -34.69999999999999
+      ],
+      [
+        36.7,
+        6.35,
+        29.699999999999996
+      ]
+    ]
+  },
+  {
+    "file": "ElectronicsBox/esp32-ambient-logger/oled-screen-mount.ipt",
+    "sha256": "0e0f96d9e60bca410820181a2ce3bd6b8ea4b3f2bcd90b0e0d100c02caeb90ef",
+    "volume_mm3": 2571.3965792496083,
+    "bounds_mm": [
+      [
+        -18.0,
+        -18.000000000000004,
+        0.0
+      ],
+      [
+        18.0,
+        18.0,
+        15.863191942669733
+      ]
+    ]
+  },
+  {
+    "file": "ElectronicsBox/modular-sensor-box/sensor-box-oled-sleeve-trial.ipt",
+    "sha256": "ffa4b8aadfc6cb7338cd99689202840a56942503309065099fe928226034dae7",
+    "volume_mm3": 1815.160671636598,
+    "bounds_mm": [
+      [
+        -16.850000000000005,
+        -16.1,
+        4.15
+      ],
+      [
+        14.750000000000005,
+        16.100000000000005,
+        20.483791594775383
+      ]
+    ]
+  }
+]

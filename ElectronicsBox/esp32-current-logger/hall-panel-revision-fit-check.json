@@ -1,0 +1,255 @@
+{
+  "assemblies": [
+    {
+      "assembly": "Hall-current-inward-trial.iam",
+      "contacts": [
+        {
+          "a": "Hall-inward-display-module:1/Inset OLED and keys",
+          "afile": "ElectronicsBox/esp32-current-logger/LK-Hall-inward-front-panel.ipt",
+          "b": "Hall-inward-display-module:1/Panel board screw -20 -10",
+          "bfile": "ContentCenter/Fastners/M2x4-SHCS.ipt",
+          "mm3": 2.551381222880713,
+          "classification": "Existing direct-plastic screw engagement"
+        },
+        {
+          "a": "Hall-inward-display-module:1/Inset OLED and keys",
+          "afile": "ElectronicsBox/esp32-current-logger/LK-Hall-inward-front-panel.ipt",
+          "b": "Hall-inward-display-module:1/Panel board screw -20 21",
+          "bfile": "ContentCenter/Fastners/M2x4-SHCS.ipt",
+          "mm3": 2.5513812228807002,
+          "classification": "Existing direct-plastic screw engagement"
+        },
+        {
+          "a": "Hall-inward-display-module:1/Inset OLED and keys",
+          "afile": "ElectronicsBox/esp32-current-logger/LK-Hall-inward-front-panel.ipt",
+          "b": "Hall-inward-display-module:1/Panel board screw 20 -10",
+          "bfile": "ContentCenter/Fastners/M2x4-SHCS.ipt",
+          "mm3": 2.551381222880713,
+          "classification": "Existing direct-plastic screw engagement"
+        },
+        {
+          "a": "Hall-inward-display-module:1/Inset OLED and keys",
+          "afile": "ElectronicsBox/esp32-current-logger/LK-Hall-inward-front-panel.ipt",
+          "b": "Hall-inward-display-module:1/Panel board screw 20 21",
+          "bfile": "ContentCenter/Fastners/M2x4-SHCS.ipt",
+          "mm3": 2.5513812228807002,
+          "classification": "Existing direct-plastic screw engagement"
+        },
+        {
+          "a": "Hall-inward-display-module:1/Finger key 1",
+          "afile": "ElectronicsBox/esp32-current-logger/LK-Hall-captive-key.ipt",
+          "b": "Hall-inward-display-module:1/LK-front-panel-revA:1",
+          "bfile": "ElectronicsBox/esp32-current-logger/LK-front-panel-revA.ipt",
+          "mm3": 0.28817560572352374,
+          "classification": "Unchanged original switch socket contact; added skirt and flange clear electronics"
+        },
+        {
+          "a": "Hall-inward-display-module:1/Finger key 2",
+          "afile": "ElectronicsBox/esp32-current-logger/LK-Hall-captive-key.ipt",
+          "b": "Hall-inward-display-module:1/LK-front-panel-revA:1",
+          "bfile": "ElectronicsBox/esp32-current-logger/LK-front-panel-revA.ipt",
+          "mm3": 0.28817560572352696,
+          "classification": "Unchanged original switch socket contact; added skirt and flange clear electronics"
+        },
+        {
+          "a": "Hall-inward-display-module:1/Finger key 3",
+          "afile": "ElectronicsBox/esp32-current-logger/LK-Hall-captive-key.ipt",
+          "b": "Hall-inward-display-module:1/LK-front-panel-revA:1",
+          "bfile": "ElectronicsBox/esp32-current-logger/LK-front-panel-revA.ipt",
+          "mm3": 0.2881756057235318,
+          "classification": "Unchanged original switch socket contact; added skirt and flange clear electronics"
+        },
+        {
+          "a": "Hall-inward-rear-module:1/sensor-box-back-panel",
+          "afile": "ElectronicsBox/esp32-current-logger/LK-Hall-inward-rear-panel.ipt",
+          "b": "Hall-inward-rear-module:1/XT60 M3 x 5 heat insert -12.5",
+          "bfile": "ContentCenter/Fastners/brass-insert-m3x5.ipt",
+          "mm3": 9.34519094687842,
+          "classification": "Intentional heat-set interference with 4.6 mm pilot"
+        },
+        {
+          "a": "Hall-inward-rear-module:1/sensor-box-back-panel",
+          "afile": "ElectronicsBox/esp32-current-logger/LK-Hall-inward-rear-panel.ipt",
+          "b": "Hall-inward-rear-module:1/XT60 M3 x 5 heat insert 12.5",
+          "bfile": "ContentCenter/Fastners/brass-insert-m3x5.ipt",
+          "mm3": 9.34519094687842,
+          "classification": "Intentional heat-set interference with 4.6 mm pilot"
+        }
+      ],
+      "missing_references": [],
+      "unhealthy_features_or_relationships": []
+    },
+    {
+      "assembly": "Hall-current-simple-oled.iam",
+      "contacts": [
+        {
+          "a": "Hall-inward-rear-module:1/sensor-box-back-panel",
+          "afile": "ElectronicsBox/esp32-current-logger/LK-Hall-inward-rear-panel.ipt",
+          "b": "Hall-inward-rear-module:1/XT60 M3 x 5 heat insert -12.5",
+          "bfile": "ContentCenter/Fastners/brass-insert-m3x5.ipt",
+          "mm3": 9.34519094687842,
+          "classification": "Intentional heat-set interference with 4.6 mm pilot"
+        },
+        {
+          "a": "Hall-inward-rear-module:1/sensor-box-back-panel",
+          "afile": "ElectronicsBox/esp32-current-logger/LK-Hall-inward-rear-panel.ipt",
+          "b": "Hall-inward-rear-module:1/XT60 M3 x 5 heat insert 12.5",
+          "bfile": "ContentCenter/Fastners/brass-insert-m3x5.ipt",
+          "mm3": 9.34519094687842,
+          "classification": "Intentional heat-set interference with 4.6 mm pilot"
+        }
+      ],
+      "missing_references": [],
+      "unhealthy_features_or_relationships": []
+    }
+  ],
+  "button_motion": [
+    {
+      "key": "Finger key 1",
+      "outward_displacement_mm": 0,
+      "panel_intersection_mm3": 0
+    },
+    {
+      "key": "Finger key 1",
+      "outward_displacement_mm": -0.25,
+      "panel_intersection_mm3": 0
+    },
+    {
+      "key": "Finger key 1",
+      "outward_displacement_mm": -0.4,
+      "panel_intersection_mm3": 0
+    },
+    {
+      "key": "Finger key 1",
+      "outward_displacement_mm": 0.2,
+      "panel_intersection_mm3": 0
+    },
+    {
+      "key": "Finger key 1",
+      "outward_displacement_mm": 0.3,
+      "panel_intersection_mm3": 3.671736413883634
+    },
+    {
+      "key": "Finger key 2",
+      "outward_displacement_mm": 0,
+      "panel_intersection_mm3": 0
+    },
+    {
+      "key": "Finger key 2",
+      "outward_displacement_mm": -0.25,
+      "panel_intersection_mm3": 0
+    },
+    {
+      "key": "Finger key 2",
+      "outward_displacement_mm": -0.4,
+      "panel_intersection_mm3": 0
+    },
+    {
+      "key": "Finger key 2",
+      "outward_displacement_mm": 0.2,
+      "panel_intersection_mm3": 0
+    },
+    {
+      "key": "Finger key 2",
+      "outward_displacement_mm": 0.3,
+      "panel_intersection_mm3": 3.671736413883636
+    },
+    {
+      "key": "Finger key 3",
+      "outward_displacement_mm": 0,
+      "panel_intersection_mm3": 0
+    },
+    {
+      "key": "Finger key 3",
+      "outward_displacement_mm": -0.25,
+      "panel_intersection_mm3": 0
+    },
+    {
+      "key": "Finger key 3",
+      "outward_displacement_mm": -0.4,
+      "panel_intersection_mm3": 0
+    },
+    {
+      "key": "Finger key 3",
+      "outward_displacement_mm": 0.2,
+      "panel_intersection_mm3": 0
+    },
+    {
+      "key": "Finger key 3",
+      "outward_displacement_mm": 0.3,
+      "panel_intersection_mm3": 3.6717364138836306
+    }
+  ],
+  "unexpected_contacts": [],
+  "scope": "Complete full-box native solid intersections involving revised panels and caps; inherited socket/screw fits and intentional insert interference classified. OLED shoulder retested after removing interfering material. All loaded reference/feature/relationship health checked.",
+  "OLED_mount_intersection_mm3": 0,
+  "unused_PCB_front_sketch_removed": "Bezel capture seat rear profile; solid differences both directions zero",
+  "clean_changed_sketch_trees": true,
+  "exports": [
+    {
+      "file": "ElectronicsBox/esp32-current-logger/LK-Hall-inward-rear-panel.ipt",
+      "native_sha256": "291dbe4c04f328c2551ba08a5bbb8914cf149fe42c009d2930957d6010ece71e",
+      "step_sha256": "4bc63d457844d9ff347990e768ec92c207612bccf0cc75c5c71d4d6f6b21ec95"
+    },
+    {
+      "file": "ElectronicsBox/esp32-current-logger/LK-Hall-inward-front-panel.ipt",
+      "native_sha256": "688a54db8e1aa9461c4c22a7b8061bf8ef309b2568f1c7fdf7de581e25823cc5",
+      "step_sha256": "f9706e79b2ce367f1fd5e0ad678dac9a9515677b40443c22bc6b38118d59e57f"
+    },
+    {
+      "file": "ElectronicsBox/esp32-current-logger/LK-Hall-captive-key.ipt",
+      "native_sha256": "61956e5d2d25c06bac432a89f48a7cc2c32c1b702051e67a670295aa2ff094f5",
+      "step_sha256": "f264e4a46a18ab0eeaf6f8db3928d89e849f570dce6b6b1609c23f000f290088"
+    },
+    {
+      "file": "ElectronicsBox/esp32-current-logger/LK-Hall-simple-oled-front-panel.ipt",
+      "native_sha256": "34fe94eabc844c440417a34da22a084231194528a5bf734c6650591d33d57b18",
+      "step_sha256": "8603b3a675f0058352e09e9dd24287fd225ca645a183679b3d307482545bf521"
+    },
+    {
+      "file": "ElectronicsBox/esp32-current-logger/Hall-inward-rear-module.iam",
+      "native_sha256": "c0621d6661398ab7169e81d30222646afc71534cddb7e79efbadfe126440fd63",
+      "step_sha256": "c1b36917def4f518260e6320ccd0c7dc27c2cc893cacd828c4cc3c61b2eb7ae0"
+    },
+    {
+      "file": "ElectronicsBox/esp32-current-logger/Hall-inward-display-module.iam",
+      "native_sha256": "6a6ff7f7891c3c1b667387b8e945efcd01466c0a46ee9a7878051d75e9d9e062",
+      "step_sha256": "34f4a564b19938f0d192f7c306036f6cb06545f7eac2d16b7ed766536365a265"
+    },
+    {
+      "file": "ElectronicsBox/esp32-current-logger/Hall-simple-oled-display-module.iam",
+      "native_sha256": "ba7dc27729169492cb7c11a23dc1a6a382b1653133a6edf312d06abe2e7170f6",
+      "step_sha256": "544cdbed2dffa7f27726733ed1b3dfe38c892e15b5bd0916f3bfd598ceeb6166"
+    },
+    {
+      "file": "ElectronicsBox/esp32-current-logger/Hall-current-inward-trial.iam",
+      "native_sha256": "7bb648fc180528842873b44bf427b3bfeb1074bf101fc737fbcf4063d754800c",
+      "step_sha256": "b8141931a8b811ad84b6ce50d0d2b4f35db517cfd745382afe4f342d395a34d5"
+    },
+    {
+      "file": "ElectronicsBox/esp32-current-logger/Hall-current-simple-oled.iam",
+      "native_sha256": "4bb5ef44674348a3dde4f198002968a702ada7ba5671fbae39338bb1943f0c41",
+      "step_sha256": "9d9fc13b3f168321469668446a1331755a3191cdd87632fb2478c12240f64921"
+    }
+  ],
+  "doctor": {
+    "current": 991,
+    "stale": 147,
+    "missing": 1,
+    "blockers": [],
+    "baseline": {
+      "current": 985,
+      "stale": 149,
+      "missing": 1
+    },
+    "unrelated_baseline_missing": "BoronProbe_2026/parts/C25K22A4CU.iam"
+  },
+  "session": {
+    "initial_background_documents": 0,
+    "released_background_documents": 173,
+    "remaining_task_owned_background_documents": [],
+    "live_desktop_or_browser_access": false
+  },
+  "step_tessellation_note": "One valid curved face on the original OLED mount is skipped by Open Cascade meshing. Native geometry is healthy; the native Inventor STL translator produces a closed mesh matching native volume within 0.01%.",
+  "affected_STEP_mirrors_current": true
+}

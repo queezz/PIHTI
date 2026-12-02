@@ -1,0 +1,49 @@
+{
+  "assembly": "Hall-current-simple-oled.iam",
+  "front_module": "Hall-simple-oled-display-module.iam",
+  "front_panel": "LK-Hall-simple-oled-front-panel.ipt",
+  "original_mount": "ElectronicsBox/esp32-ambient-logger/oled-screen-mount.ipt",
+  "source_placement_assembly": "ElectronicsBox/modular-sensor-box/SensorBox-panel-fit.iam",
+  "placement_translation_mm": [
+    5.891061812211791,
+    -46.65,
+    -2.5
+  ],
+  "aperture_mm": [
+    30,
+    30
+  ],
+  "aperture_corner_radius_mm": 2,
+  "aperture_center_panel_xz_mm": [
+    0,
+    -2.5
+  ],
+  "rear_flange_clearance_mm": [
+    36.4,
+    36.4
+  ],
+  "rear_flange_pocket_depth_mm": 3.35,
+  "entry_chamfer_mm": 0.5,
+  "mount_and_OLED_unmodified": true,
+  "current_PCB_front_preserved": "Hall-current-inward-trial.iam",
+  "panel_bounds_mm": [
+    [
+      -36.7,
+      -8.0,
+      -34.69999999999999
+    ],
+    [
+      36.7,
+      6.35,
+      29.699999999999996
+    ]
+  ],
+  "printed_sleeve_sha256_unchanged": "48e1a3d86e640efe2bc342fa53ac46297545bfaaab2bf7c74601f30535a5426d",
+  "native_health": "pass",
+  "intermediate_shoulder_clearance_mm": [
+    32.4,
+    32.4
+  ],
+  "intermediate_shoulder_clearance_depth_mm": 1,
+  "remaining_30mm_guide_depth_mm": 2
+}
