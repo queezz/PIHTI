@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-03",
+  "purpose": "Owner-requested preservation of CAD automation source, including superseded design stages",
+  "files": [
+    {
+      "file": "history/panel/make-hall-simple-oled.py",
+      "original_task_stage": "panel",
+      "sha256": "738b288488a8eafbd9b6fa8ffa8e2494d2e81ef008b0c5fbbe4590be09b2e78c",
+      "status": "Historical task snapshot for inspection; not a supported batch entry point",
+      "original_raw_sha256": "738b288488a8eafbd9b6fa8ffa8e2494d2e81ef008b0c5fbbe4590be09b2e78c"
+    },
+    {
+      "file": "history/panel/finish-oled-shoulder.py",
+      "original_task_stage": "panel",
+      "sha256": "69560b12f8644a2748fb67e2286d0145ba73fdd584877247ca6eb50a2a0316ae",
+      "status": "Historical task snapshot for inspection; not a supported batch entry point",
+      "original_raw_sha256": "69560b12f8644a2748fb67e2286d0145ba73fdd584877247ca6eb50a2a0316ae"
+    },
+    {
+      "file": "history/panel/revise-hall-xt60.py",
+      "original_task_stage": "panel",
+      "sha256": "b0c048ed2ebba1d05f3b6e42ba419645dc61c6b8e80d38ae83ee2cefa057dcfd",
+      "status": "Historical task snapshot for inspection; not a supported batch entry point",
+      "original_raw_sha256": "b0c048ed2ebba1d05f3b6e42ba419645dc61c6b8e80d38ae83ee2cefa057dcfd"
+    },
+    {
+      "file": "history/panel/revise-hall-captive-keys.py",
+      "original_task_stage": "panel",
+      "sha256": "97ff8efb1fd459a5c0a791b4d7e9d738164b758c9b4fa94d26b9bd4fb96fde31",
+      "status": "Historical task snapshot for inspection; not a supported batch entry point",
+      "original_raw_sha256": "97ff8efb1fd459a5c0a791b4d7e9d738164b758c9b4fa94d26b9bd4fb96fde31"
+    },
+    {
+      "file": "history/panel/export-original-oled-native-stl.py",
+      "original_task_stage": "panel",
+      "sha256": "f5e161958b79efed211708e060e3ce1b85bc6f4e488f946de3a70062490d44b1",
+      "status": "Historical task snapshot for inspection; not a supported batch entry point",
+      "original_raw_sha256": "f5e161958b79efed211708e060e3ce1b85bc6f4e488f946de3a70062490d44b1"
+    },
+    {
+      "file": "history/panel/check-hall-panel-revision.py",
+      "original_task_stage": "panel",
+      "sha256": "d6c99aa980654adca109de25df3102be6430d0e4fdad3ed3415781a041b96cb9",
+      "status": "Historical task snapshot for inspection; not a supported batch entry point",
+      "original_raw_sha256": "d6c99aa980654adca109de25df3102be6430d0e4fdad3ed3415781a041b96cb9"
+    },
+    {
+      "file": "history/panel/oled-xt60-datums.json",
+      "original_task_stage": "panel",
+      "sha256": "cb0569d04e70330ab47ad07a1a073ef3ea13e8958e4edf1ded878ff272bb5d13",
+      "status": "Historical task snapshot for inspection; not a supported batch entry point",
+      "original_raw_sha256": "7a20ff5214a0257c7c065a5bf2f96530f95f7942f352674b1ed59cf337add9b7"
+    },
+    {
+      "file": "history/header-front/standardize-mating-headers.py",
+      "original_task_stage": "header-front",
+      "sha256": "7d134df19befe20e6af6ef16a0d0ccb7727f6c583db93456202947474f155f47",
+      "status": "Historical task snapshot for inspection; not a supported batch entry point",
+      "original_raw_sha256": "7d134df19befe20e6af6ef16a0d0ccb7727f6c583db93456202947474f155f47"
+    },
+    {
+      "file": "history/header-front/compact-nut-traps-and-tall-caps.py",
+      "original_task_stage": "header-front",
+      "sha256": "c40cae1556eb80e1864afb96db7d6387783d69e630e60224e720ca0e260b6470",
+      "status": "Historical task snapshot for inspection; not a supported batch entry point",
+      "original_raw_sha256": "c40cae1556eb80e1864afb96db7d6387783d69e630e60224e720ca0e260b6470"
+    },
+    {
+      "file": "history/header-front/verify-export-fronts.py",
+      "original_task_stage": "header-front",
+      "sha256": "b4c40c83f1e721463f413171da027a63d8762b7439dbc222e4b468521c0bbb27",
+      "status": "Historical task snapshot for inspection; not a supported batch entry point",
+      "original_raw_sha256": "b4c40c83f1e721463f413171da027a63d8762b7439dbc222e4b468521c0bbb27"
+    },
+    {
+      "file": "history/header-front/print-and-render-fronts.py",
+      "original_task_stage": "header-front",
+      "sha256": "5ef17d44c17a4c6745ee08e880a479280df8c50126ac4f86b654818e4c5fb2f1",
+      "status": "Historical task snapshot for inspection; not a supported batch entry point",
+      "original_raw_sha256": "5ef17d44c17a4c6745ee08e880a479280df8c50126ac4f86b654818e4c5fb2f1"
+    },
+    {
+      "file": "history/header-front/physical-oled.json",
+      "original_task_stage": "header-front",
+      "sha256": "398784b1e1e4353a0cdb952876c8f3050dc4b7afdc6d3224e7b6d1435d2869c6",
+      "status": "Historical task snapshot for inspection; not a supported batch entry point",
+      "original_raw_sha256": "a1b31b952a5e0d5272fc30ddca91160012ad31465ed5cb7aaff9bab9cbc1b70a"
+    },
+    {
+      "file": "history/selected-print/preflight.py",
+      "original_task_stage": "selected-print",
+      "sha256": "c1c36112db7481d75aaed69cc67dda9823469711a2bb0c9a589387fe8279b493",
+      "status": "Historical task snapshot for inspection; not a supported batch entry point",
+      "original_raw_sha256": "c1c36112db7481d75aaed69cc67dda9823469711a2bb0c9a589387fe8279b493"
+    },
+    {
+      "file": "history/selected-print/restore-original-insert.py",
+      "original_task_stage": "selected-print",
+      "sha256": "22eb1aa9873f9465f25014445364b1e5703c80fc1b40a0b710f21fdf8e2654ad",
+      "status": "Historical task snapshot for inspection; not a supported batch entry point",
+      "original_raw_sha256": "22eb1aa9873f9465f25014445364b1e5703c80fc1b40a0b710f21fdf8e2654ad"
+    },
+    {
+      "file": "history/selected-print/check-original-fit.py",
+      "original_task_stage": "selected-print",
+      "sha256": "d51e9303fe9bc35e1ae61261cc2db2ad3457069d7d4794ac56a1df494b939f82",
+      "status": "Historical task snapshot for inspection; not a supported batch entry point",
+      "original_raw_sha256": "d51e9303fe9bc35e1ae61261cc2db2ad3457069d7d4794ac56a1df494b939f82"
+    },
+    {
+      "file": "history/selected-print/check-and-export.py",
+      "original_task_stage": "selected-print",
+      "sha256": "635cd93e6555cee3e40501a58008a5c104bd6901a13effc4677f68ab52b153ae",
+      "status": "Historical task snapshot for inspection; not a supported batch entry point",
+      "original_raw_sha256": "635cd93e6555cee3e40501a58008a5c104bd6901a13effc4677f68ab52b153ae"
+    },
+    {
+      "file": "history/selected-print/finish-native-export.py",
+      "original_task_stage": "selected-print",
+      "sha256": "e6ce9422502fbd684b25c4da95dbdfc1793d1186237e3dd345a3067a7331c429",
+      "status": "Historical task snapshot for inspection; not a supported batch entry point",
+      "original_raw_sha256": "e6ce9422502fbd684b25c4da95dbdfc1793d1186237e3dd345a3067a7331c429"
+    },
+    {
+      "file": "history/selected-print/check-stl-references.py",
+      "original_task_stage": "selected-print",
+      "sha256": "3546cd8e8bd1800d4211d67cb431514933e9271d540a18d2bcaef47ba7977d11",
+      "status": "Historical task snapshot for inspection; not a supported batch entry point",
+      "original_raw_sha256": "3546cd8e8bd1800d4211d67cb431514933e9271d540a18d2bcaef47ba7977d11"
+    },
+    {
+      "file": "history/selected-print/publish-two-panels.py",
+      "original_task_stage": "selected-print",
+      "sha256": "a4a86bf69e8921b29c3bec0bf9c0555dd151c90000334d7901744738520c844e",
+      "status": "Historical task snapshot for inspection; not a supported batch entry point",
+      "original_raw_sha256": "a4a86bf69e8921b29c3bec0bf9c0555dd151c90000334d7901744738520c844e"
+    }
+  ],
+  "hash_method": "SHA-256 of source bytes after CRLF-to-LF normalization; no other normalization"
+}
