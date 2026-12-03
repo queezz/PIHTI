@@ -1,99 +1,85 @@
-# 65 mm Hall current logger print kit
+# 65 mm Hall logger — selected print files
 
-The original complete print set for the selected 65 mm Hall current logger.
-Use the [current panel kit](../hall-current-logger-oled-fronts/README.md)
-for either front option and the compact XT60 nut-trap rear. Its integral simple
-mount and socketed PCB stack supersede the older front instructions and short
-OLED spacer set below. Replace `hall65-rear-panel.stl` with the new nut-trap
-rear; use two M3 nuts and M3 × 10 screws.
+This is the single current print folder for the 65 mm Hall current logger.
+The selected front uses the owner's original, already printed OLED insert.
+The rear uses the Temperature Controller's short M3 × 8 countersunk screws.
+Older logger print folders were removed at the owner's request on 2026-12-03.
 
-For the PCB option, replace this kit's front, keys and four OLED spacers with
-the new panel, bezel, taller captive caps and socket spacers. For the simple
-OLED option, omit those front parts and print the single integral-mount front.
-Keep the already printed sleeve and remaining parts. The files below retain
-their original export snapshot.
+## Print these two panels now
 
-Print **26 pieces from 13 STL files** for the selected
-[65 mm inward Hall assembly](../../ElectronicsBox/esp32-current-logger/Hall-current-inward-trial.iam).
-Coordinates are **millimetres**, centered in XY with the bed at Z = 0.
-Each file already has its intended print orientation. Quantities are per box.
+| File | Qty | Description |
+| --- | ---: | --- |
+| [hall65-front-panel.stl](hall65-front-panel.stl) | 1 | Matching front for the exact original OLED insert and surround |
+| [hall65-rear-panel.stl](hall65-rear-panel.stl) | 1 | XT60 rear with open-top M3 nut seats; no unsupported pocket roofs |
 
-![Supplied print orientations](print-orientations.png)
+**Reload both files in the slicer** if the older panels are already loaded.
+The filenames were reused deliberately. Units are millimetres, with the exterior
+faces down at Z = 0 and the mounting ears upward. Keep your established material
+and fit settings. The already printed sleeve does not need replacing.
 
-| File | Qty | XYZ size, mm | Bed orientation |
-| --- | ---: | --- | --- |
-| [sleeve-with-grips.stl](hall65-sleeve-with-grips.stl) | 1 | 73.20 × 80.60 × 113.29 | Rear end down; keep both grip volumes with the sleeve for fuzzy skin. |
-| [retainer.stl](hall65-retainer.stl) | 1 | 67.35 × 76.35 × 3.52 | Broad flat bearing face down. |
-| [front-panel.stl](hall65-front-panel.stl) | 1 | 73.40 × 64.40 × 14.35 | Exterior face down, mounting ears upward. |
-| [rear-panel.stl](hall65-rear-panel.stl) | 1 | 74.00 × 65.00 × 19.00 | Exterior face down, mounting ears upward. |
-| [sensor-mounting-plate.stl](hall65-sensor-mounting-plate.stl) | 1 | 90.00 × 65.00 × 5.97 | Flat plate back down; tapered PCB bosses upward. |
-| [electronics-shelf.stl](hall65-electronics-shelf.stl) | 1 | 90.00 × 65.00 × 9.00 | Flat plate back down; bosses upward. |
-| [outer-frame.stl](hall65-outer-frame.stl) | 1 | 95.00 × 70.00 × 3.00 | Broad frame face down. |
-| [outer-post-17p49mm.stl](hall65-outer-post-17p49mm.stl) | 4 | 7.00 × 13.00 × 17.49 | Flat axial end down; rod bore vertical. |
-| [inner-post-29mm.stl](hall65-inner-post-29mm.stl) | 4 | 7.00 × 13.00 × 29.00 | Flat axial end down; rod bore vertical. |
-| [pcb-spacer-3mm.stl](hall65-pcb-spacer-3mm.stl) | 4 | 7.00 × 7.00 × 3.00 | Flat end down. Source filename is historical; actual spacer height is 3 mm. |
-| [key.stl](hall65-key.stl) | 3 | 12.00 × 12.00 × 3.00 | Closed finger face down, socket upward. |
-| [oled-spacer-2p54mm.stl](hall65-oled-spacer-2p54mm.stl) | 2 | 4.60 × 4.60 × 2.54 | Flat annular end down; bore vertical. |
-| [oled-spacer-2p52mm.stl](hall65-oled-spacer-2p52mm.stl) | 2 | 4.60 × 4.60 × 2.52 | Flat annular end down; bore vertical. |
+![Selected panels and original OLED parts](print-orientations.png)
 
-## Sleeve and grip regions
+The front's aperture, shoulder pockets and friction seat match the owner's
+original insert. Fasten the OLED to that insert with the original four M2 × 4
+screws, fit its original surround, then install it in the panel as before.
+There is no front carrier PCB, socket extension, added bezel or button set in
+this selected build. The original OLED pins retain their full length.
 
-The sleeve STL contains the case and its two separate grip volumes, in their
-original relative positions. Each constituent solid is closed and consistently
-wound. Their shared contact faces make a globally welded mesh nonmanifold;
-preserve them as parts of one object for the existing grip/fuzzy-skin workflow.
-The retainer is a separate print.
+For the XT60, drop **two ordinary M3 nuts** into the open hex seats from inside.
+The hex walls stop rotation while the two **M3 × 8 countersunk screws** tighten
+from outside. These are the exact fastener type and positions used by
+`TempController-v2.iam`; countersunk screw length includes the head.
+The holders project only **3.2 mm inside** the panel. The pockets are 6.0 mm
+across flats for the modeled 5.5 mm nuts, giving 0.25 mm clearance at each flat.
+They are 2.6 mm deep for 2.4 mm-thick nuts. There are no roof bridges or inserts.
 
-For explicit part names, use
-[hall65-sleeve-with-grips.3mf](hall65-sleeve-with-grips.3mf) instead of the sleeve
-STL. It contains `Sleeve case`, `Grip left` and `Grip right` as three closed
-parts of one build object. No slicer profile or fuzzy-skin settings are embedded.
-Print one sleeve from either container.
+![Open nut seats, viewed from inside](../../ElectronicsBox/esp32-current-logger/review-views/hall-open-top-xt60-rear.png)
 
-## Assembly and printing details
+## Original OLED parts, only if another copy is needed
 
-- The electronics shelf has the unused MAX sensor mounts removed. Its RTC
-  mounting pattern is turned 180 degrees and relocated with the module; keep
-  the modeled orientation. J1 LOGGER is the required Hall-head connector.
-  The mated plug and an initial 4 mm wire exit clear the RTC and other parts.
-- Solder the six-way XH header directly onto the SD board and clip the tails to
-  about **1 mm beyond the PCB underside**. The header pitch is 2.50 mm versus
-  2.54 mm on the SD board; centering the row needs about 0.10 mm adjustment at
-  each end. Check the actual leads and soldered joint before tightening the board.
-  The SD slot and USB access retain their existing positions.
-- Fit the two 2.54 mm OLED spacers at the upper holes and two 2.52 mm spacers at
-  the lower holes. The 3 mm PCB spacer comes from the historical
-  `shaft-10mm.ipt` source; the exported height is measured, not inferred from its name.
-- The four 29 mm and four 17.49 mm posts retain the owner's rounded rectangular
-  section and panel screw pilots. The Hall plate replaces the redundant frame
-  at its end; only the opposite outer frame is included.
-- Panels print with the exterior down and ears up. Check the panel screw-hole
-  bridges in the slicer with the chosen process. The sleeve prints rear end down;
-  the retainer prints on its broad flat bearing face. The keys print closed face
-  down with sockets up. Keep your established material and fit settings.
+| File | Qty | Source |
+| --- | ---: | --- |
+| [hall65-original-oled-insert.stl](hall65-original-oled-insert.stl) | 1 | Exact existing `oled-screen-mount.ipt` |
+| [hall65-original-oled-surround.stl](hall65-original-oled-surround.stl) | 1 | Exact existing `sensor-box-oled-sleeve-trial.ipt` |
 
-Native geometry checks and reserved connector spaces pass. The actual soldered
-SD header, crimp plugs, complete wire bends, Hall current loop and new printed
-parts still need a physical dry fit.
+Reuse the ones already printed. Their native files and mesh geometry were not
+redesigned. The panel was restored around their existing interface.
 
-## Export evidence and reproduction
+## Remaining unchanged case parts
 
-[export-manifest.json](export-manifest.json) records every native source, model
-state, source and STEP hashes, selected bodies, quantities, native-to-print
-matrix, STL hash, dimensions, volume comparison and bed contact area. It uses
-the saved working sources from 2026-12-01. The electronics changes are documented
-in the [design notes](../../ElectronicsBox/esp32-current-logger/README.md).
+| File | Qty |
+| --- | ---: |
+| [hall65-sleeve-with-grips.stl](hall65-sleeve-with-grips.stl) | 1 |
+| [hall65-retainer.stl](hall65-retainer.stl) | 1 |
+| [hall65-sensor-mounting-plate.stl](hall65-sensor-mounting-plate.stl) | 1 |
+| [hall65-electronics-shelf.stl](hall65-electronics-shelf.stl) | 1 |
+| [hall65-outer-frame.stl](hall65-outer-frame.stl) | 1 |
+| [hall65-outer-post-17p49mm.stl](hall65-outer-post-17p49mm.stl) | 4 |
+| [hall65-inner-post-29mm.stl](hall65-inner-post-29mm.stl) | 4 |
+| [hall65-pcb-spacer-3mm.stl](hall65-pcb-spacer-3mm.stl) | 4 |
 
-Re-export the named native files through the repository's STEP mirror after
-Doctor and native health checks. For the two OLED model states, use the installed
-solids from the full assembly mirror. Select the specified bodies without fusing
-the grip regions, apply each manifest transform in millimetres, and tessellate
-with Open Cascade BRepMesh: **0.025 mm absolute deflection, 5 degrees angular
-deflection**. Write binary STL. Reload independently and verify the listed
-bounds, volumes, closed constituent solids, winding and bed contact. No existing
-coarse STL is used as a geometry source.
+These files retain their original exports. In total the selected set contains
+21 printed pieces from 12 STL files. Do not reprint parts already made.
 
-The unused MAX mounting sketch was subsequently deleted from the native shelf.
-Native solid differences before/after are zero in both directions; all STL files
-remain unchanged. The manifest records the cleaned shelf's new source/STEP hashes
-and links the cleanup evidence.
+The sleeve has three separate closed solids, preserving the case and two grip
+regions for the established fuzzy-skin workflow. Use
+[hall65-sleeve-with-grips.3mf](hall65-sleeve-with-grips.3mf) for explicit part names;
+it contains no slicer profile. Do not print both the STL and 3MF sleeve.
+
+## Native assembly and evidence
+
+Open [Hall-current-simple-oled.iam](../../ElectronicsBox/esp32-current-logger/Hall-current-simple-oled.iam)
+for this selected build. The newer PCB-front designs remain native alternatives;
+they are not included in the current print folder. The separate breakout
+prototype holder is a different object and keeps its own print folder.
+
+[export-manifest.json](export-manifest.json) records quantities, source and mesh
+hashes, dimensions and print transforms. Common parts retain their export-time
+source hashes; the manifest also records their present source hashes. The new
+front has zero native solid difference from its original-insert revision. The
+rear uses fine 0.025 mm / 5 degree tessellation. Both panels reload closed and
+consistently wound. Native fit checks include both complete boxes and the nut
+drop-in path. Actual printed fit and hardware tolerances still need a dry fit.
+
+The [CAD script collection](../../scripts/inventor/hall_logger/README.md) preserves
+the automation and its inspection notes.

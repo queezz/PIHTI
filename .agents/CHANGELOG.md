@@ -6,6 +6,12 @@ remains authoritative for exact file changes.
 
 ## 2026-12-03
 
+- Selected the owner's original OLED insert front for the 65 mm Hall logger.
+  Matched the XT60's M3 × 8 countersunk screws to the Temperature Controller;
+  replaced bridged nut-pocket roofs with open-top 6 mm hex seats. Consolidated
+  selected prints in `stl/hall-current-logger-65mm/` and removed superseded print
+  variants at the owner's request. Preserved CAD automation sources for inspection.
+
 - Corrected both Hall OLED fronts: the simple panel now has four integral screw
   supports, and the PCB front models its female socket plus male header with a
   separate printed bezel, longer supports and screws. Preserved the printed

@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-03",
+  "panel": "LK-Hall-inward-rear-panel.ipt",
+  "panel_sha256": "fce56ae8f8032d6bff295f59ff1255043d9a7dfae8860f72c66ceb51fbdef78d",
+  "assemblies": [
+    {
+      "file": "Hall-current-simple-oled.iam",
+      "physical_solids": 838,
+      "candidates": 178,
+      "contacts": [],
+      "reference_and_relationship_health": "pass"
+    },
+    {
+      "file": "Hall-current-inward-trial.iam",
+      "physical_solids": 872,
+      "candidates": 178,
+      "contacts": [],
+      "reference_and_relationship_health": "pass"
+    }
+  ],
+  "remaining_task_background": []
+}

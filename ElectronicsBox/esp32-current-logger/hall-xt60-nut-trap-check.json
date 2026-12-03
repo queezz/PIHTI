@@ -78,5 +78,11 @@
         }
       ]
     }
+  ],
+  "status": "Historical revision; selected print updated 2026-12-03",
+  "current_selection_evidence": [
+    "hall-selected-simple-fit-check.json",
+    "hall-open-top-nut-seats-check.json",
+    "hall-selected-rear-full-check.json"
   ]
 }

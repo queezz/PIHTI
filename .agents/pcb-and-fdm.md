@@ -94,19 +94,27 @@ shared OLED's Primary and headerless states once applied different hole moves.
 Use the checked Hall-specific references rather than altering the shared source
 to make one assembly appear to fit.
 
-A simple front needs positive OLED fastening. The current Hall simple panel has
-four integral mounting posts and blind M2 pilots on the proven 21 × 23 mm
-pattern. A square opening or loose locating pocket alone is not a screen mount.
-For the taller socketed PCB option, a separate screwed-on bezel allows the main
-panel and bezel to print flat while retaining the already printed sleeve fit.
-Size the finger caps against the final bezel as well as the switch: the socketed
-Hall variant uses taller caps standing 0.8 mm above it, with the original rear
-flanges and travel. A mechanically captive cap still needs an accessible face.
+A simple front must actually mount the OLED. On 2026-12-03 the owner selected
+his exact original printed insert and surround while waiting for the front PCB.
+The selected Hall front restores that tested interface; do not replace it with
+the later integral-post redesign or extended socketed bezel. Both alternatives
+remain native history. Preserve the original M2 × 4 OLED attachment and fit.
+For future PCB options, size the finger caps against the final bezel as well as
+the switch: a mechanically captive cap still needs an accessible finger face.
 
-For the Hall XT60, the owner selected simple captured nuts over inserts. The
-current rear has side-loading M3 hex pockets, axial retaining roofs and 4 mm
-projection inside the panel. Inspect this interface and its nut insertion path
-before adapting it; do not bring back the superseded 16 mm insert posts.
+For the Hall XT60, use the actual Temperature Controller fastening as reference:
+two M3 × 8 countersunk screws, not long button screws. The current rear has
+open-top 6 mm AF seats for 5.5 mm M3 nuts and projects 3.2 mm inside. Nuts drop in
+from inside; hex walls stop rotation. The owner rejected the earlier roofs in
+the slicer because their circular perimeters would start unsupported. Do not
+bring back bridged nut-pocket roofs or the superseded 16 mm insert posts. Check
+both printed clearance and the nut insertion direction; a closed mesh and a
+native collision pass do not establish a printable pocket.
+
+`stl/hall-current-logger-65mm/` is the only selected logger print folder. The
+owner explicitly removed the superseded variants; use Git history rather than
+creating another confusing print-folder snapshot. Preserve useful automation
+source in `scripts/inventor/hall_logger/` and keep trial outputs outside Dropbox.
 
 Reuse unchanged files. Create a uniquely named variant only for geometry that
 must differ; expose meaningful lengths, thicknesses and pilots as named

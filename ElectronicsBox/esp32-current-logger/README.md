@@ -1,13 +1,15 @@
 # ESP32 current logger
 
-The selected Hall current logger is the 65 mm inward-sensor design, with a centered OLED/button panel and one rear XT60 current input (owner, 2026-12-01).
+The selected Hall current logger is the 65 mm inward-sensor design, with the owner's original OLED insert front and one rear XT60 current input (owner, 2026-12-03).
 
 ## Selected 65 mm Hall current logger
 
-Open [Hall-current-inward-trial.iam](Hall-current-inward-trial.iam) for the
-selected complete box. The owner chose this **65 mm** inward design on
-2026-12-01; its existing native filename is retained. The Hall sensor faces
-into the middle section.
+Open [Hall-current-simple-oled.iam](Hall-current-simple-oled.iam) for the
+selected complete box with the owner's original printed OLED insert. The
+owner chose the **65 mm** inward design on 2026-12-01 and this front on
+2026-12-03 while waiting for the front PCB. The Hall sensor faces into the
+middle section. `Hall-current-inward-trial.iam` remains a native PCB-front
+alternative, not the current print selection.
 Open [Hall-inward-sandwich.iam](Hall-inward-sandwich.iam) to inspect the inner
 assembly. The Hall mounting plate itself closes that end of the sandwich;
 the additional outer frame and four outer posts are unnecessary. Its separate
@@ -28,48 +30,39 @@ card-slot position are unchanged.
 The [print kit](../../stl/hall-current-logger-65mm/README.md) contains the
 complete 65 mm printed set, quantities and bed orientations.
 
-## Panel revision and front options
+## Current front and rear panels
 
-The [current panel kit](../../stl/hall-current-logger-oled-fronts/README.md)
-provides both front options and a compact XT60 nut-trap rear. The already
-printed 65 mm sleeve, retaining interface and complete sandwich are unchanged.
+Use only [stl/hall-current-logger-65mm](../../stl/hall-current-logger-65mm/README.md)
+for the selected prints. The superseded panel-revision and oled-fronts print
+folders were removed at the owner's request. The separate breakout prototype
+is a different object. The already printed sleeve and sandwich remain unchanged.
 
-- [Hall-current-simple-oled.iam](Hall-current-simple-oled.iam) uses the owner's
-  OLED on four integral mounting posts with M2 × 3 screws. It follows the proven
-  21 × 23 mm mounting pattern and centers the actual display window. The loose
-  friction-fit holder is gone; the new front PCB and buttons are omitted.
-- [Hall-current-inward-trial.iam](Hall-current-inward-trial.iam) retains the
-  front PCB option with the standard female socket, the OLED's male strip,
-  11.04/11.02 mm supports and longer screws. A separate screwed-on bezel covers
-  the raised OLED while the main panel remains flat. The three flanged caps
-  remain captive behind the original shoulders, with taller finger pads standing
-  0.8 mm above the bezel. The original short caps remain for the older flat front.
+The selected [original-insert front](LK-Hall-original-insert-front-panel.ipt)
+restores the exact aperture, shoulder pockets and friction seat around the
+owner's unchanged `oled-screen-mount.ipt` and screen surround. The OLED uses
+its original four M2 × 4 screws and full-length pins. The insert/surround retain
+their exact relative pose from `SensorBox-panel-fit.iam`; the front panel has
+zero native solid difference from the original-insert revision in `0616daa`.
+There is no carrier PCB, socket extension, added bezel or button set in this
+selected build. The newer designs remain native alternatives for inspection.
 
-Both use the revised rear module: a 1 mm shaped XT60 flange seat and two short,
-side-loading M3 nut holders projecting **4 mm inside** the panel. Use **two M3
-nuts and two M3 × 10 button-head screws**. Hex pockets stop the nuts turning;
-rear roofs capture them axially. Slide the nuts in and start both screws before
-closing the box. No inserts are used. The panel's outer dimensions and corner
-returns are unchanged. The 95 mm outward comparison keeps its earlier rear.
+The rear retains the shaped XT60 seat and original corner returns. Two
+**open-top hex nut seats** project 3.2 mm inside, with 6.0 mm across-flats pockets
+for standard 5.5 mm M3 nuts. Drop the nuts in from inside. The roofs and side
+loading slots are removed: there are no floating ring bridges. The two
+**M3 × 8 countersunk screws** use the exact connector-relative positions from
+`TempController-v2.iam`, replacing the longer button screws. No inserts are used.
 
-![Simple OLED full box](review-views/hall-simple-direct-box.png)
+![Open-top XT60 nut seats](review-views/hall-open-top-xt60-rear.png)
 
-[Four integral OLED posts](review-views/hall-simple-four-posts-inside.png),
-[exploded screen fixing](review-views/hall-simple-four-posts-exploded.png),
-[socketed PCB front](review-views/hall-socketed-front-box.png), and
-[inside XT60 nut holders](review-views/hall-xt60-compact-nut-traps.png) are rendered
-offline from saved native STEP exports.
-
-Native evidence: `hall-oled-fronts-fit-check.json`,
-`hall-simple-oled-direct-mount-check.json`, `hall-female-socket-stack-check.json`,
-`hall-socketed-bezel-check.json`, `hall-socketed-cap-check.json` and
-`hall-xt60-nut-trap-check.json`. Checks cover both complete boxes,
-references/relationships, cap travel, nut loading, mounting seats and unchanged
-sleeve fit.
-Clip the simple OLED's long male pins by about 1.4 mm to clear the shelf.
-The [current instructions](../../stl/hall-current-logger-oled-fronts/README.md)
-specify the hardware and physical dry-fit checks. Earlier panel records and
-STLs are retained as historical export snapshots.
+Native evidence: `hall-selected-simple-fit-check.json`,
+`hall-open-top-nut-seats-check.json` and `hall-selected-rear-full-check.json`.
+Checks cover the full box, unchanged owner interfaces, screw engagement,
+nut drop-in path and the rear against both full assemblies. Actual printed
+fit and wire bends remain physical checks. Earlier fit records describe their
+historical revisions; removed print variants remain available in Git history.
+The [saved CAD scripts](../../scripts/inventor/hall_logger/README.md) preserve
+the build and verification procedures for later inspection.
 
 ![Inward Hall sandwich, rendered offline from its saved STEP](hall-inward-sandwich.png)
 

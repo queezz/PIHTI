@@ -1,0 +1,352 @@
+{
+  "date": "2026-12-03",
+  "selected_assembly": "Hall-current-simple-oled.iam",
+  "selection": "Owner original printed OLED insert; TempController M3 x 8 countersunk XT60 screws",
+  "parts": [
+    {
+      "file": "LK-Hall-original-insert-front-panel.ipt",
+      "sha256": "5b5cdfcb10bb8ebeabaaf580979b5c6e972a73e3aac688cb69dae82ede92ddf1",
+      "volume_mm3": 23383.614309454282,
+      "bounds_mm": [
+        [
+          -36.7,
+          -8.0,
+          -34.69999999999999
+        ],
+        [
+          36.7,
+          6.35,
+          29.699999999999996
+        ]
+      ]
+    },
+    {
+      "file": "LK-Hall-original-insert-OLED.ipt",
+      "sha256": "6e5d8f59c531d936de8606e904860674ffd69baaab764854007aafb7adc42217",
+      "volume_mm3": 1434.8752159840967,
+      "bounds_mm": [
+        [
+          -39.2121199079261,
+          6.032913140623281,
+          -9.37299999999992
+        ],
+        [
+          -29.4585199079261,
+          8.369713140623261,
+          1.4728000000000807
+        ]
+      ]
+    }
+  ],
+  "assemblies": [
+    {
+      "file": "Hall-current-simple-oled.iam",
+      "physical_solids": 838,
+      "candidate_pairs": 245,
+      "contacts": [
+        {
+          "a": "Original printed insert OLED front/OLED with original full length pins [2]",
+          "afile": "ElectronicsBox/esp32-current-logger/LK-Hall-original-insert-OLED.ipt",
+          "b": "Original printed insert OLED front/SS ISO 4762 M2 x 4:1 [1]",
+          "bfile": "ContentCenter/Fastners/M2x4-SHCS.ipt",
+          "volume_mm3": 0.020387042568563406,
+          "classification": "Owner original nominal screw and PCB rim contact, measured previously in 2026-10-27 OLED alignment"
+        },
+        {
+          "a": "Original printed insert OLED front/OLED with original full length pins [2]",
+          "afile": "ElectronicsBox/esp32-current-logger/LK-Hall-original-insert-OLED.ipt",
+          "b": "Original printed insert OLED front/SS ISO 4762 M2 x 4:2 [1]",
+          "bfile": "ContentCenter/Fastners/M2x4-SHCS.ipt",
+          "volume_mm3": 0.028588597143909215,
+          "classification": "Owner original nominal screw and PCB rim contact, measured previously in 2026-10-27 OLED alignment"
+        },
+        {
+          "a": "Original printed insert OLED front/OLED with original full length pins [2]",
+          "afile": "ElectronicsBox/esp32-current-logger/LK-Hall-original-insert-OLED.ipt",
+          "b": "Original printed insert OLED front/SS ISO 4762 M2 x 4:3 [1]",
+          "bfile": "ContentCenter/Fastners/M2x4-SHCS.ipt",
+          "volume_mm3": 0.028588597143911904,
+          "classification": "Owner original nominal screw and PCB rim contact, measured previously in 2026-10-27 OLED alignment"
+        },
+        {
+          "a": "Original printed insert OLED front/OLED with original full length pins [2]",
+          "afile": "ElectronicsBox/esp32-current-logger/LK-Hall-original-insert-OLED.ipt",
+          "b": "Original printed insert OLED front/SS ISO 4762 M2 x 4:4 [1]",
+          "bfile": "ContentCenter/Fastners/M2x4-SHCS.ipt",
+          "volume_mm3": 0.020387042568532774,
+          "classification": "Owner original nominal screw and PCB rim contact, measured previously in 2026-10-27 OLED alignment"
+        },
+        {
+          "a": "Original printed insert OLED front/oled-screen-mount:1 [1]",
+          "afile": "ElectronicsBox/esp32-ambient-logger/oled-screen-mount.ipt",
+          "b": "Original printed insert OLED front/OLED sleeve trial [1]",
+          "bfile": "ElectronicsBox/modular-sensor-box/sensor-box-oled-sleeve-trial.ipt",
+          "volume_mm3": 57.25652830686903,
+          "classification": "Owner original holder grip contact; exact original relative pose and overlap"
+        },
+        {
+          "a": "Hall-inward-rear-module:1/Captured XT60 M3 nut -12.5 [1]",
+          "afile": "ContentCenter/Fastners/M3-nut.ipt",
+          "b": "Hall-inward-rear-module:1/XT60 M3 x 8 countersunk -12.5 [1]",
+          "bfile": "ContentCenter/Fastners/M3x8-countersunk.ipt",
+          "volume_mm3": 4.947446138069007,
+          "classification": "Intended cosmetic-thread engagement"
+        },
+        {
+          "a": "Hall-inward-rear-module:1/Captured XT60 M3 nut 12.5 [1]",
+          "afile": "ContentCenter/Fastners/M3-nut.ipt",
+          "b": "Hall-inward-rear-module:1/XT60 M3 x 8 countersunk 12.5 [1]",
+          "bfile": "ContentCenter/Fastners/M3x8-countersunk.ipt",
+          "volume_mm3": 4.947446138068869,
+          "classification": "Intended cosmetic-thread engagement"
+        }
+      ],
+      "references_features_relationships": "pass"
+    },
+    {
+      "file": "Hall-current-inward-trial.iam",
+      "physical_solids": 872,
+      "candidate_pairs": 184,
+      "contacts": [
+        {
+          "a": "Hall-inward-rear-module:1/Captured XT60 M3 nut -12.5 [1]",
+          "afile": "ContentCenter/Fastners/M3-nut.ipt",
+          "b": "Hall-inward-rear-module:1/XT60 M3 x 8 countersunk -12.5 [1]",
+          "bfile": "ContentCenter/Fastners/M3x8-countersunk.ipt",
+          "volume_mm3": 4.947446138069007,
+          "classification": "Intended cosmetic-thread engagement"
+        },
+        {
+          "a": "Hall-inward-rear-module:1/Captured XT60 M3 nut 12.5 [1]",
+          "afile": "ContentCenter/Fastners/M3-nut.ipt",
+          "b": "Hall-inward-rear-module:1/XT60 M3 x 8 countersunk 12.5 [1]",
+          "bfile": "ContentCenter/Fastners/M3x8-countersunk.ipt",
+          "volume_mm3": 4.947446138068869,
+          "classification": "Intended cosmetic-thread engagement"
+        }
+      ],
+      "references_features_relationships": "pass"
+    }
+  ],
+  "exports": [
+    {
+      "file": "ElectronicsBox/esp32-current-logger/LK-Hall-original-insert-front-panel.ipt",
+      "native_sha256": "5b5cdfcb10bb8ebeabaaf580979b5c6e972a73e3aac688cb69dae82ede92ddf1",
+      "step_sha256": "c6875209efc6ded6e0c179aca9eb23d4da4f41556678f5e192f1624babfa94fd"
+    },
+    {
+      "file": "ElectronicsBox/esp32-current-logger/LK-Hall-original-insert-OLED.ipt",
+      "native_sha256": "6e5d8f59c531d936de8606e904860674ffd69baaab764854007aafb7adc42217",
+      "step_sha256": "79379d35bd4190589d657147b121b819b7955c730bbd36d9c0c0315f8923e081"
+    },
+    {
+      "file": "ElectronicsBox/esp32-current-logger/Hall-original-insert-display-module.iam",
+      "native_sha256": "d03122c2d64d8ecdd6ea37e8b6cb2e846dec6b03972b5412e58ac0f87193f267",
+      "step_sha256": "5a40e6dc98693fe03f911c708ba197f8817dd56c538aca4ba1ea565bfcaf523a"
+    },
+    {
+      "file": "ElectronicsBox/esp32-current-logger/Hall-inward-rear-module.iam",
+      "native_sha256": "a967ee0ae24b9859f6613f9fc79b16c15d1a784b323ffc7efe9273f69b369449",
+      "step_sha256": "3cf534b15370de0f0221ed4c10dfb9f64b3ea0c0f94e36b65e1140aff47860f4"
+    },
+    {
+      "file": "ElectronicsBox/esp32-current-logger/Hall-current-simple-oled.iam",
+      "native_sha256": "f6be0d68ed8df8adc75e283cf3c1855e30e4283598ec38f194f14c979f109222",
+      "step_sha256": "84db947b2deb0dfbaa2be5de1ce8824f1155c0425bc567c5abd542bca188559b"
+    },
+    {
+      "file": "ElectronicsBox/esp32-current-logger/Hall-current-inward-trial.iam",
+      "native_sha256": "8e33b883b46a2db011ef02d31a1076c255fd140bace702a698b0d91d8bd38c88",
+      "step_sha256": "088a11baa53f1f7fead752a226e8411cbfd0d3dda2c88c53d20594d9797d8a49"
+    }
+  ],
+  "restored_panel_geometry_difference_mm3": [
+    0,
+    0
+  ],
+  "XT60_hardware": {
+    "screws": "2 x M3 x 8 countersunk, same as TempController-v2",
+    "reference_occurrences": [
+      "UNI 5933 M3 x 8:1",
+      "UNI 5933 M3 x 8:4"
+    ],
+    "nuts": [
+      {
+        "name": "Captured XT60 M3 nut -12.5",
+        "bounds_mm": [
+          [
+            -15.250000000000004,
+            -3.0,
+            -22.67542648054294
+          ],
+          [
+            -9.749999999999998,
+            -0.6,
+            -16.32457351945706
+          ]
+        ]
+      },
+      {
+        "name": "Captured XT60 M3 nut 12.5",
+        "bounds_mm": [
+          [
+            9.749999999999996,
+            -3.0,
+            -22.67542648054294
+          ],
+          [
+            15.250000000000004,
+            -0.6,
+            -16.32457351945706
+          ]
+        ]
+      }
+    ],
+    "screw_bounds": [
+      {
+        "name": "XT60 M3 x 8 countersunk -12.5",
+        "bounds_mm": [
+          [
+            -15.350000000000001,
+            -3.0000000000000564,
+            -22.35000000000001
+          ],
+          [
+            -9.649999999999983,
+            4.99999999999995,
+            -16.64999999999999
+          ]
+        ],
+        "nut_engagement_mm": 2.4,
+        "tip_past_nut_mm": 5.639932965095795e-14
+      },
+      {
+        "name": "XT60 M3 x 8 countersunk 12.5",
+        "bounds_mm": [
+          [
+            9.649999999999993,
+            -2.9999999999999827,
+            -22.35000000000001
+          ],
+          [
+            15.35000000000001,
+            5.000000000000025,
+            -16.64999999999999
+          ]
+        ],
+        "nut_engagement_mm": 2.3999999999999826,
+        "tip_past_nut_mm": -1.7319479184152442e-14
+      }
+    ],
+    "nut_holder_projection_inside_mm": 4,
+    "inserts": 0
+  },
+  "protected_sources_unchanged": {
+    "ElectronicsBox/esp32-ambient-logger/oled-screen-mount.ipt": "0e0f96d9e60bca410820181a2ce3bd6b8ea4b3f2bcd90b0e0d100c02caeb90ef",
+    "ElectronicsBox/modular-sensor-box/sensor-box-oled-sleeve-trial.ipt": "ffa4b8aadfc6cb7338cd99689202840a56942503309065099fe928226034dae7",
+    "ElectronicsBox/esp32-current-logger/LK-Hall-inward-sleeve.ipt": "48e1a3d86e640efe2bc342fa53ac46297545bfaaab2bf7c74601f30535a5426d"
+  },
+  "old_geometry_commit": "0616daa",
+  "original_OLED_mount_and_surround_unchanged": true,
+  "OLED_full_length_pins": true,
+  "unexpected_contacts": [],
+  "remaining_task_background": [],
+  "original_holder_fit": {
+    "owner_fixture": {
+      "relative_matrix_cm": [
+        [
+          0.9999999999999976,
+          2.6569469642707623e-16,
+          -1.1165787344726727e-16,
+          0.10500000000000273
+        ],
+        [
+          -1.4802973661668709e-16,
+          0.9999999999999957,
+          2.775557561562893e-17,
+          0.029999999999993587
+        ],
+        [
+          8.246471716544348e-32,
+          -5.828670879282055e-16,
+          0.9999999999999973,
+          -0.014999999999983693
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "overlap_mm3": 57.25623710835479,
+      "overlap_bounds_mm": [
+        [
+          -20.891061812211788,
+          53.15000000000001,
+          -15.000000000000115
+        ],
+        [
+          9.108938187788205,
+          64.63083067213846,
+          14.99999999999989
+        ]
+      ]
+    },
+    "Hall_front": {
+      "relative_matrix_cm": [
+        [
+          0.9999999999999976,
+          2.6569469642707623e-16,
+          -1.1165787344726727e-16,
+          0.10500000000000276
+        ],
+        [
+          -1.4802973661668709e-16,
+          0.9999999999999957,
+          2.775557561562893e-17,
+          0.029999999999993587
+        ],
+        [
+          8.246471716544348e-32,
+          -5.828670879282055e-16,
+          0.9999999999999973,
+          -0.014999999999983693
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "overlap_mm3": 57.256236905610606,
+      "overlap_bounds_mm": [
+        [
+          -14.999999999999998,
+          6.500000000000014,
+          -17.500000000000114
+        ],
+        [
+          14.999999999999993,
+          17.98083067213846,
+          12.49999999999989
+        ]
+      ]
+    },
+    "relative_pose_difference": 2.7755575615628914e-17
+  },
+  "Doctor": {
+    "current": 1005,
+    "stale": 147,
+    "missing": 1,
+    "blockers": [],
+    "baseline": [
+      1002,
+      147,
+      1
+    ]
+  },
+  "affected_STEP_mirrors_current": true,
+  "rear_geometry_update": "Initial selected-front full-box check preceded the open-top seat edit; final rear checks are in hall-open-top-nut-seats-check.json and hall-selected-rear-full-check.json"
+}

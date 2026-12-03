@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-03",
+  "nut_flats_mm": 5.5,
+  "pocket_flats_mm": 6.0,
+  "clearance_per_flat_mm": 0.25,
+  "nut_thickness_mm": 2.4,
+  "pocket_depth_mm": 2.6,
+  "holder_height_inside_mm": 3.2,
+  "roof": false,
+  "loading": "Drop nuts into open hex seats from inside, then fit screws",
+  "screws": "TempController M3 x 8 countersunk",
+  "loading_check": [
+    {
+      "nut": "Captured XT60 M3 nut -12.5",
+      "samples": [
+        {
+          "lift_inside_mm": 0,
+          "panel_overlap_mm3": 0
+        },
+        {
+          "lift_inside_mm": 0.5,
+          "panel_overlap_mm3": 0
+        },
+        {
+          "lift_inside_mm": 1,
+          "panel_overlap_mm3": 0
+        },
+        {
+          "lift_inside_mm": 2,
+          "panel_overlap_mm3": 0
+        },
+        {
+          "lift_inside_mm": 4,
+          "panel_overlap_mm3": 0
+        },
+        {
+          "lift_inside_mm": 6,
+          "panel_overlap_mm3": 0
+        }
+      ]
+    },
+    {
+      "nut": "Captured XT60 M3 nut 12.5",
+      "samples": [
+        {
+          "lift_inside_mm": 0,
+          "panel_overlap_mm3": 0
+        },
+        {
+          "lift_inside_mm": 0.5,
+          "panel_overlap_mm3": 0
+        },
+        {
+          "lift_inside_mm": 1,
+          "panel_overlap_mm3": 0
+        },
+        {
+          "lift_inside_mm": 2,
+          "panel_overlap_mm3": 0
+        },
+        {
+          "lift_inside_mm": 4,
+          "panel_overlap_mm3": 0
+        },
+        {
+          "lift_inside_mm": 6,
+          "panel_overlap_mm3": 0
+        }
+      ]
+    }
+  ],
+  "panel_sha256": "fce56ae8f8032d6bff295f59ff1255043d9a7dfae8860f72c66ceb51fbdef78d",
+  "exports": [
+    {
+      "source": "ElectronicsBox/esp32-current-logger/LK-Hall-inward-rear-panel.ipt",
+      "native_sha256": "fce56ae8f8032d6bff295f59ff1255043d9a7dfae8860f72c66ceb51fbdef78d",
+      "step_sha256": "95297467f96788cf76b3db8d0026b4d840da53009eddc405443a124ff6e02433"
+    },
+    {
+      "source": "ElectronicsBox/esp32-current-logger/Hall-inward-rear-module.iam",
+      "native_sha256": "a967ee0ae24b9859f6613f9fc79b16c15d1a784b323ffc7efe9273f69b369449",
+      "step_sha256": "65d2f108c2e7eca5210f638e57f82c43204132368e2377d0f0cd9eafca080841"
+    },
+    {
+      "source": "ElectronicsBox/esp32-current-logger/Hall-current-simple-oled.iam",
+      "native_sha256": "f6be0d68ed8df8adc75e283cf3c1855e30e4283598ec38f194f14c979f109222",
+      "step_sha256": "f57feba579f3fc8ad4d6a41fc20bdce8894b2901be616b66f79495f2cb10157a"
+    },
+    {
+      "source": "ElectronicsBox/esp32-current-logger/Hall-current-inward-trial.iam",
+      "native_sha256": "8e33b883b46a2db011ef02d31a1076c255fd140bace702a698b0d91d8bd38c88",
+      "step_sha256": "5d2cabe40b15a2ab28f46ef550842f9de237729a6c2edce1603ef0872f85529f"
+    }
+  ],
+  "print": {
+    "file": "stl/hall-current-logger-65mm/hall65-rear-panel.stl",
+    "stl_sha256": "be030dbcf4776cd3b9d0fcc7fd481a4da9f1a5d2214b03588578997f1de71030",
+    "watertight": true,
+    "dimensions_mm": [
+      74.0,
+      65.0,
+      19.0
+    ],
+    "native_volume_mm3": 14969.390638418596,
+    "mesh_volume_mm3": 14969.33900563135,
+    "native_to_print_matrix_mm": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        2.5
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0,
+        3.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  "Doctor": {
+    "current": 1005,
+    "stale": 147,
+    "missing": 1,
+    "blockers": []
+  },
+  "remaining_task_background": []
+}

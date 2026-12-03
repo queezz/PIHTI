@@ -673,5 +673,11 @@
     "maximum_relative_volume_error": 0.00032846838210139393
   },
   "XT60_nut_loading_and_seating": "hall-xt60-nut-trap-check.json",
-  "socketed_button_face_and_capture": "hall-socketed-cap-check.json"
+  "socketed_button_face_and_capture": "hall-socketed-cap-check.json",
+  "status": "Historical revision; selected print updated 2026-12-03",
+  "current_selection_evidence": [
+    "hall-selected-simple-fit-check.json",
+    "hall-open-top-nut-seats-check.json",
+    "hall-selected-rear-full-check.json"
+  ]
 }
