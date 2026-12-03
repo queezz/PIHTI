@@ -1,0 +1,131 @@
+{
+  "candidate_sha256": "b6f4932cab2326924c75f70441490802a1b6dd394165bf40c96861dee2501c9e",
+  "native_sha256": "7db5831257be131e6586b70f42e08f2e8642dcaf6d45f1e56d20767c40bfe9a1",
+  "source_STEP_sha256": "4af3dc99eb07438a4c6fbb8985ba1c688b4a36d24fc52fd56531a04e97470fed",
+  "donor_sha256": "6f2ff3be79ba23c78b2596aaf58c271ca695804ed65a8fecb3524c0e3411eab1",
+  "print_transform_mm": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      2.5
+    ],
+    [
+      0.0,
+      -1.0,
+      0.0,
+      3.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "watertight": true,
+  "consistent_winding": true,
+  "dimensions_mm": [
+    74.0,
+    65.0,
+    19.0
+  ],
+  "volume_mm3": 14837.493660682097,
+  "absolute_deflection_mm": 0.015,
+  "angular_deflection_degrees": 3,
+  "layer_comparison": [
+    {
+      "print_height_mm": 0.15,
+      "copied_vs_donor_symmetric_area_mm2": 6.220157135439779e-05,
+      "failed_flat_floor_vs_donor_area_mm2": 20.36115881518674,
+      "expected_material_area_mm2": 192.98032147322272
+    },
+    {
+      "print_height_mm": 0.45,
+      "copied_vs_donor_symmetric_area_mm2": 6.248514304608136e-05,
+      "failed_flat_floor_vs_donor_area_mm2": 20.361158334100253,
+      "expected_material_area_mm2": 192.9803219543079
+    },
+    {
+      "print_height_mm": 0.9,
+      "copied_vs_donor_symmetric_area_mm2": 6.265359441795389e-05,
+      "failed_flat_floor_vs_donor_area_mm2": 20.36115813514897,
+      "expected_material_area_mm2": 192.98032215325964
+    },
+    {
+      "print_height_mm": 0.99,
+      "copied_vs_donor_symmetric_area_mm2": 6.261362314139847e-05,
+      "failed_flat_floor_vs_donor_area_mm2": 20.36115817062324,
+      "expected_material_area_mm2": 192.9803221177857
+    },
+    {
+      "print_height_mm": 1.01,
+      "copied_vs_donor_symmetric_area_mm2": 7.296664113232143e-05,
+      "failed_flat_floor_vs_donor_area_mm2": 249.36831420003278,
+      "expected_material_area_mm2": 238.84688747336247
+    },
+    {
+      "print_height_mm": 1.2,
+      "copied_vs_donor_symmetric_area_mm2": 7.286589908988387e-05,
+      "failed_flat_floor_vs_donor_area_mm2": 249.36805729444984,
+      "expected_material_area_mm2": 238.84688735500936
+    },
+    {
+      "print_height_mm": 1.29,
+      "copied_vs_donor_symmetric_area_mm2": 7.28550964252955e-05,
+      "failed_flat_floor_vs_donor_area_mm2": 249.36795360335282,
+      "expected_material_area_mm2": 238.84688729194022
+    },
+    {
+      "print_height_mm": 1.31,
+      "copied_vs_donor_symmetric_area_mm2": 8.414268287752157e-05,
+      "failed_flat_floor_vs_donor_area_mm2": 122.34328163696519,
+      "expected_material_area_mm2": 365.8715377727525
+    },
+    {
+      "print_height_mm": 1.5,
+      "copied_vs_donor_symmetric_area_mm2": 8.414268284177239e-05,
+      "failed_flat_floor_vs_donor_area_mm2": 122.3431060145218,
+      "expected_material_area_mm2": 365.8715377727525
+    },
+    {
+      "print_height_mm": 1.59,
+      "copied_vs_donor_symmetric_area_mm2": 8.414268284621328e-05,
+      "failed_flat_floor_vs_donor_area_mm2": 122.34304081895726,
+      "expected_material_area_mm2": 365.8715377727525
+    },
+    {
+      "print_height_mm": 1.61,
+      "copied_vs_donor_symmetric_area_mm2": 4.7927401429469964e-05,
+      "failed_flat_floor_vs_donor_area_mm2": 0.006996924243498046,
+      "expected_material_area_mm2": 488.20816567900647
+    },
+    {
+      "print_height_mm": 1.8,
+      "copied_vs_donor_symmetric_area_mm2": 0.0002334292367005595,
+      "failed_flat_floor_vs_donor_area_mm2": 0.006871551956583911,
+      "expected_material_area_mm2": 488.20816567900613
+    },
+    {
+      "print_height_mm": 2.1,
+      "copied_vs_donor_symmetric_area_mm2": 0.0005255552232113697,
+      "failed_flat_floor_vs_donor_area_mm2": 0.006818623277529612,
+      "expected_material_area_mm2": 488.20816567900636
+    },
+    {
+      "print_height_mm": 2.7,
+      "copied_vs_donor_symmetric_area_mm2": 0.0010878586305185837,
+      "failed_flat_floor_vs_donor_area_mm2": 0.00715911652991383,
+      "expected_material_area_mm2": 488.20816567900647
+    }
+  ],
+  "maximum_donor_area_difference_mm2": 0.0010878586305185837,
+  "layer_height_for_slicer_mm": 0.3,
+  "nozzle_diameter_for_slicer_mm": 0.6
+}

@@ -1,7 +1,7 @@
 {
   "date": "2026-12-03",
   "panel": "LK-Hall-inward-rear-panel.ipt",
-  "panel_sha256": "fce56ae8f8032d6bff295f59ff1255043d9a7dfae8860f72c66ceb51fbdef78d",
+  "panel_sha256": "7db5831257be131e6586b70f42e08f2e8642dcaf6d45f1e56d20767c40bfe9a1",
   "assemblies": [
     {
       "file": "Hall-current-simple-oled.iam",

@@ -33,6 +33,17 @@ The holders project only **3.2 mm inside** the panel. The pockets are 6.0 mm
 across flats for the modeled 5.5 mm nuts, giving 0.25 mm clearance at each flat.
 They are 2.6 mm deep for 2.4 mm-thick nuts. There are no roof bridges or inserts.
 
+The XT60 flange recess now includes the owner's actual **0.6 mm and 0.3 mm bridge
+stages** from the Temperature Controller. Reload the rear STL: the former flat
+closure failed a print. The [CAD/FDM guide](../../docs/contributor/cad-fdm.md)
+shows the source features and section/toolpath comparisons.
+
+The owner deferred the actual Orca and physical trial for later. Physical test
+printing is final operator validation after agentic CAD and digital checks.
+Its result can provide an additional data point for a later revision. The
+auxiliary Prusa diagnostic retains a bridge-anchor warning; this file is not
+presented as physically print-validated.
+
 ![Open nut seats, viewed from inside](../../ElectronicsBox/esp32-current-logger/review-views/hall-open-top-xt60-rear.png)
 
 ## Original OLED parts, only if another copy is needed

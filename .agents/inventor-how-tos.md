@@ -272,6 +272,49 @@ triangle counts to enforce on unrelated parts.
 
 Evidence: [JIS80 retainer and mesh refinement](log/2026-11-19-jis80-glass-retainer.md).
 
+## FDM bridge steps and digital verification
+
+Read the dedicated [CAD and FDM guide](../docs/contributor/cad-fdm.md) for
+print-oriented work. OrcaSlicer is the owner's normal slicer. Agentic design
+covers CAD, digital geometry checks and slice/toolpath review. Physical test
+printing is the final owner/operator validation stage, not a required agent
+step. Results supplied later are additional data points for a subsequent
+revision. Another slicer is an auxiliary diagnostic, not the owner's Orca profile.
+
+The Hall rear's failed print on 2026-12-03 exposed a missing manufacturing feature:
+the final opening was copied, but the donor's stepped bridge landings were not.
+Healthy features and a closed STL did not detect it.
+
+The tested `TempController-v2/tc-back-panel-150W.ipt` uses **join** operations
+`Extrusion19` (0.6 mm) and `Extrusion20` (0.3 mm), sharing `Sketch25`. Their lower
+faces lie at source Z = 2.4 and 2.7 mm; closure completes at 3 mm. The earlier
+Boolean crop of Z = 3–6 mm excluded these steps. Read feature operations and
+sections, not just names or the final contour.
+
+Align the copied seat through the actual shared connector's installed frames:
+
+```python
+donor_connector_to_panel = inverse(donor_panel_pose) @ donor_connector_pose
+donor_to_target = target_connector_pose @ inverse(donor_connector_to_panel)
+```
+
+Native matrices use centimetres. Convert their translation column to millimetres
+before combining with a millimetre STEP/print transform. The Hall repair copies
+the donor's complete negative over source Z = 1.4–4.4 mm, preserving both bridge
+stages in the unchanged 3 mm panel. Profiles are unscaled; connector and M3 × 8
+countersunk screw poses stay fixed. These coordinates are measured examples,
+not defaults for another part or remembered face indices to reuse blindly.
+
+The source inspection, copy, layer and path scripts are preserved under
+`scripts/inventor/hall_logger/`. `verify_bridge_layers.py` checks 14 mesh sections
+against the donor (maximum checked area difference about 0.0011 mm²).
+`review_bridge_gcode.py` finds five unsupported nearly closed perimeter paths
+before and zero after at the first closure, allowing a seam gap up to a line
+width. The auxiliary Prusa check retains a bridge-anchor warning; it is not
+reported as a clean slicer or physical-print pass. See the dedicated guide for
+the failed print and diagrams. The owner deferred the actual Orca and physical
+trial for later; record that pending work separately from CAD/mesh checks.
+
 ## Workspace fasteners and independent copies
 
 Check `occurrence.Definition.Document.FullFileName`, not the browser label.

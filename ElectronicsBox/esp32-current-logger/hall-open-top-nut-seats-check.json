@@ -136,5 +136,6 @@
     "missing": 1,
     "blockers": []
   },
-  "remaining_task_background": []
+  "remaining_task_background": [],
+  "bridge_region_status": "Bridge region superseded by hall-tested-bridge-steps-check.json; open nut-seat geometry and loading direction retained"
 }

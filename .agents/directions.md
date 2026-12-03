@@ -6,15 +6,20 @@ session evidence in `log/`.
 ## Hall current logger
 
 - Continue from the selected **65 mm inward** design:
-  `ElectronicsBox/esp32-current-logger/Hall-current-inward-trial.iam`
-  (owner, 2026-12-01). Its native filename is retained; the 95 mm outward box
-  is an alternative. The completed geometry and checks are in the folder README.
+  `ElectronicsBox/esp32-current-logger/Hall-current-simple-oled.iam`
+  with the owner's original OLED insert (selection updated 2026-12-03).
+  The native PCB-front and 95 mm outward boxes are alternatives. Completed CAD
+  and digital checks are in the folder README.
 - Dry-fit the new printed parts against the actual boards, display and XT60
   loop. Selection is recorded; physical print/assembly fit remains to verify.
-  Use `stl/hall-current-logger-65mm/` for the complete 26-piece print set.
+  Use `stl/hall-current-logger-65mm/` for the selected 21-piece print set.
   Keep the revised RTC orientation; normal operation uses J1 LOGGER. The SD
   reference now has a directly soldered XH header with 1 mm clipped tails;
   check its 2.50/2.54 mm lead/pad fit and actual cable bends physically.
+- The repaired rear includes the donor's real 0.6/0.3 mm bridge stages. The owner
+  deferred the actual Orca/physical trial for later. Test printing is final
+  owner/operator validation, not a required agentic design step. A later print
+  result is an additional data point for a subsequent revision.
 
 ## Dedup viewer — next review slice
 

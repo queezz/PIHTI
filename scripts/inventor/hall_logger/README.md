@@ -13,6 +13,12 @@ in `ElectronicsBox/esp32-current-logger/`; the selected fabrication files are in
 | `check_selected_rear.py` | Reads both complete Hall assemblies and checks the rear against every physical solid; writes native fit evidence |
 | `hall_panel_ops.py` | Geometry helpers for sketches, rounded profiles, native copies, body comparisons and exact-document saves |
 | `hall_helpers.py` | Background COM connection and the earlier Hall assembly helpers; these remain task-specific candidates for refactoring |
+| `inspect_bridge_steps.py` | Reads the owner's actual feature operations, sketches and face stations |
+| `measure_xt60_bridge_source.py` | Measures the donor connector frame and exports a scratch seat section |
+| `copy_xt60_bridge_steps.py` | **Edits** the rear using the complete tested donor negative, including both bridge stages; refuses an already repaired feature tree |
+| `verify_bridge_layers.py` | Offline fine tessellation and 14 section comparisons against the donor; writes a scratch candidate STL and diagram |
+| `review_bridge_gcode.py` | Offline before/after path review, including whether nearly closed perimeter paths touch the previous layer |
+| `render_selected_prints.py` | Regenerates selected print views from STL files whose hashes match the current export manifest |
 
 Run current scripts from the PIHTI workspace with the external
 `~/.venvs/pihti-dedup` environment and the `inventor`, `preview` and `step` extras.
@@ -31,6 +37,27 @@ step. The exported panels are already ready. Inspect target paths, current
 features and hardware before reuse. They are not general enclosure generators.
 In particular, the modifying script addresses named features in this Hall rear;
 do not run it against another part by substituting only its filename.
+
+The bridge analysis scripts additionally need the small declared analysis set:
+
+```powershell
+& "$HOME\.venvs\pihti-dedup\Scripts\python.exe" -m pip install -r scripts/inventor/hall_logger/requirements-analysis.txt
+```
+
+The bridge copy is a one-time repair of the pre-edit feature tree, not a general
+generator. Its source/target component frames are measured, not hardcoded as a
+guessed rotation. The offline comparison uses `fc72050` as the failed-mesh
+baseline and the clipped donor section from the measurement script. The initial
+native-copy stage and subsequent offline evidence are separate so a failed
+verification does not silently publish a print STL.
+
+**OrcaSlicer remains the primary printing workflow.** The stored Prusa console
+paths are an independent diagnostic and retain their bridge-anchor warning.
+Complete agentic work with CAD and digital checks. Physical test printing is
+final owner/operator validation; later results are additional data points for
+subsequent revisions, not a required agent step. The owner deferred that trial.
+See the dedicated
+[CAD and FDM guide](../../../docs/contributor/cad-fdm.md).
 
 Native lengths are centimetres; mesh/export coordinates and the recorded print
 transforms are millimetres. The scripts preserve initial owner documents and

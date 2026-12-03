@@ -3,6 +3,13 @@
 Start electronics packaging from its real design source and the owner's proven
 printed hardware. This is required reading for PCB imports and enclosure edits.
 
+Also read the dedicated [CAD and FDM guide](../docs/contributor/cad-fdm.md).
+OrcaSlicer is the owner's normal slicer. Agentic design covers CAD and digital
+verification. Test printing is final owner/operator validation, not a required
+agent step. A later physical result is an additional data point for a subsequent
+revision. Keep that boundary explicit in handoffs. The owner deferred the repaired
+Hall rear's actual Orca/physical trial for later on 2026-12-03.
+
 ## Find the source and tools first
 
 Read Fleet's current `MAP.md`, then the owning repository's `AGENTS.md`, board

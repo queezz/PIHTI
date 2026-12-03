@@ -73,6 +73,10 @@ Its part-specific dimensions and face indices are examples to remeasure,
 not defaults to apply to an edited model.
 
 Before PCB imports or enclosure changes, read `.agents/pcb-and-fdm.md`.
+For printed parts also read `docs/contributor/cad-fdm.md`. Preserve the owner's
+manufacturing features and verify the digital layer transitions. OrcaSlicer is
+the owner's normal slicer. Physical test printing is final validation, outside
+agentic design; later print results are additional data for a subsequent revision.
 Find the owning Fleet repository and its existing export tools before making
 geometry. Preserve KiCad colors, solder mask, silkscreen and separate component
 bodies. Start FDM variants from the owner's manually drawn, print-tested parts:

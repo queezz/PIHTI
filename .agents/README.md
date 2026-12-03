@@ -24,6 +24,8 @@ This is kept separate from `docs/`:
   rigid joints, flexible assemblies, safe copies, workspace fasteners and checks.
 - [pcb-and-fdm.md](pcb-and-fdm.md) - required PCB source/export discovery,
   appearance-preserving imports and the owner's print-tested enclosure patterns.
+- [CAD and FDM design](../docs/contributor/cad-fdm.md) - bridge stages, print
+  orientation, OrcaSlicer checks and separate final physical validation.
 - `duplicate-inventory-direction.md` - safe duplicate review workflow.
 - `dedup-viewer-design.md` - local duplicate-review viewer architecture.
 - `visual-pass.md` - how a narrated browsing session becomes folder notes,

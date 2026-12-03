@@ -53,6 +53,13 @@ loading slots are removed: there are no floating ring bridges. The two
 **M3 × 8 countersunk screws** use the exact connector-relative positions from
 `TempController-v2.iam`, replacing the longer button screws. No inserts are used.
 
+The donor's two stepped bridge features are now copied too. The earlier flat
+flange-recess closure omitted them and failed in the owner's physical print.
+The corrected 0.6/0.3 mm stages preserve connector and screw positions. See the
+[CAD and FDM guide](../../docs/contributor/cad-fdm.md) for the source and digital
+checks. The owner deferred the actual Orca/physical trial for later. Test prints
+are final validation outside agentic design; later results are additional data.
+
 ![Open-top XT60 nut seats](review-views/hall-open-top-xt60-rear.png)
 
 Native evidence: `hall-selected-simple-fit-check.json`,

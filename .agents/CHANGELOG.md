@@ -6,6 +6,12 @@ remains authoritative for exact file changes.
 
 ## 2026-12-03
 
+- Copied the Hall rear's omitted 0.6/0.3 mm bridge stages from the tested
+  TempController seat and verified its exported layer geometry and paths.
+  Added a dedicated CAD/FDM guide and updated Inventor how-tos. Recorded Orca
+  as the normal slicer and physical test printing as separate final validation,
+  with later print results providing additional data for subsequent revisions.
+
 - Selected the owner's original OLED insert front for the 65 mm Hall logger.
   Matched the XT60's M3 × 8 countersunk screws to the Temperature Controller;
   replaced bridged nut-pocket roofs with open-top 6 mm hex seats. Consolidated

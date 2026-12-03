@@ -1,0 +1,370 @@
+{
+  "slicer": "PrusaSlicer 2.9.4 console",
+  "profile": "Isolated verification profile; not a reproduction of every Orca setting",
+  "layer_height_mm": 0.3,
+  "first_layer_mm": 0.3,
+  "nozzle_mm": 0.6,
+  "perimeters": 4,
+  "bridge_speed_mm_s": 25,
+  "bridge_flow_ratio": 0.95,
+  "support_generation": false,
+  "summary": [
+    {
+      "version": "Failed flat seat",
+      "height_mm": 1.2,
+      "extrusion_segment_counts": {
+        "Perimeter": 22,
+        "Overhang perimeter": 348,
+        "Internal infill": 19,
+        "Bridge infill": 185,
+        "Solid infill": 33
+      }
+    },
+    {
+      "version": "Failed flat seat",
+      "height_mm": 1.5,
+      "extrusion_segment_counts": {
+        "Perimeter": 267,
+        "External perimeter": 109,
+        "Internal infill": 19,
+        "Solid infill": 296
+      }
+    },
+    {
+      "version": "Failed flat seat",
+      "height_mm": 1.8,
+      "extrusion_segment_counts": {
+        "Perimeter": 265,
+        "External perimeter": 106,
+        "Internal infill": 44,
+        "Solid infill": 253
+      }
+    },
+    {
+      "version": "Copied donor steps",
+      "height_mm": 1.2,
+      "extrusion_segment_counts": {
+        "External perimeter": 73,
+        "Overhang perimeter": 4,
+        "Perimeter": 228,
+        "Internal infill": 10,
+        "Solid infill": 8
+      }
+    },
+    {
+      "version": "Copied donor steps",
+      "height_mm": 1.5,
+      "extrusion_segment_counts": {
+        "External perimeter": 61,
+        "Overhang perimeter": 20,
+        "Perimeter": 189,
+        "Internal infill": 14,
+        "Bridge infill": 100
+      }
+    },
+    {
+      "version": "Copied donor steps",
+      "height_mm": 1.8,
+      "extrusion_segment_counts": {
+        "Perimeter": 219,
+        "External perimeter": 80,
+        "Overhang perimeter": 98,
+        "Internal infill": 9,
+        "Bridge infill": 139,
+        "Solid infill": 200
+      }
+    }
+  ],
+  "slicer_warning": "Floating bridge anchors; reported for both full models and the corrected coupon. Not treated as a clean slicer pass.",
+  "purpose": "Review actual stage paths together with exact donor section comparisons; no G-code is published for printing.",
+  "closed_perimeter_anchor_checks": [
+    {
+      "version": "old",
+      "height_mm": 1.2,
+      "closed_perimeter_paths": [
+        {
+          "path": 95,
+          "kind": "Overhang perimeter",
+          "length_mm": 12.390447274755187,
+          "touches_previous_material_mm": 0.0,
+          "fully_unsupported": true
+        },
+        {
+          "path": 97,
+          "kind": "Overhang perimeter",
+          "length_mm": 84.13095098347264,
+          "touches_previous_material_mm": 35.57765497515918,
+          "fully_unsupported": false
+        },
+        {
+          "path": 98,
+          "kind": "Overhang perimeter",
+          "length_mm": 82.30409182877922,
+          "touches_previous_material_mm": 0.0,
+          "fully_unsupported": true
+        },
+        {
+          "path": 99,
+          "kind": "Overhang perimeter",
+          "length_mm": 83.5056612542815,
+          "touches_previous_material_mm": 0.0,
+          "fully_unsupported": true
+        },
+        {
+          "path": 100,
+          "kind": "Overhang perimeter",
+          "length_mm": 59.63628194275624,
+          "touches_previous_material_mm": 0.0,
+          "fully_unsupported": true
+        },
+        {
+          "path": 102,
+          "kind": "Overhang perimeter",
+          "length_mm": 12.392775410136009,
+          "touches_previous_material_mm": 0.0,
+          "fully_unsupported": true
+        }
+      ],
+      "fully_unsupported_count": 5
+    },
+    {
+      "version": "old",
+      "height_mm": 1.5,
+      "closed_perimeter_paths": [
+        {
+          "path": 130,
+          "kind": "External perimeter",
+          "length_mm": 12.391936279221726,
+          "touches_previous_material_mm": 12.391936279221726,
+          "fully_unsupported": false
+        },
+        {
+          "path": 132,
+          "kind": "Perimeter",
+          "length_mm": 84.13297947421808,
+          "touches_previous_material_mm": 84.13297947421808,
+          "fully_unsupported": false
+        },
+        {
+          "path": 133,
+          "kind": "Perimeter",
+          "length_mm": 82.3030985902511,
+          "touches_previous_material_mm": 82.3030985902511,
+          "fully_unsupported": false
+        },
+        {
+          "path": 134,
+          "kind": "Perimeter",
+          "length_mm": 83.48069099518261,
+          "touches_previous_material_mm": 83.48069099518261,
+          "fully_unsupported": false
+        },
+        {
+          "path": 135,
+          "kind": "External perimeter",
+          "length_mm": 59.63744794191708,
+          "touches_previous_material_mm": 59.63744794191708,
+          "fully_unsupported": false
+        },
+        {
+          "path": 137,
+          "kind": "External perimeter",
+          "length_mm": 12.393037759417036,
+          "touches_previous_material_mm": 12.393037759417036,
+          "fully_unsupported": false
+        }
+      ],
+      "fully_unsupported_count": 0
+    },
+    {
+      "version": "old",
+      "height_mm": 1.8,
+      "closed_perimeter_paths": [
+        {
+          "path": 176,
+          "kind": "External perimeter",
+          "length_mm": 12.391773309136422,
+          "touches_previous_material_mm": 12.391773309136422,
+          "fully_unsupported": false
+        },
+        {
+          "path": 178,
+          "kind": "Perimeter",
+          "length_mm": 84.1312922449198,
+          "touches_previous_material_mm": 84.1312922449198,
+          "fully_unsupported": false
+        },
+        {
+          "path": 179,
+          "kind": "Perimeter",
+          "length_mm": 82.30039498963865,
+          "touches_previous_material_mm": 82.30039498963865,
+          "fully_unsupported": false
+        },
+        {
+          "path": 180,
+          "kind": "Perimeter",
+          "length_mm": 83.49003906935562,
+          "touches_previous_material_mm": 83.49003906935562,
+          "fully_unsupported": false
+        },
+        {
+          "path": 181,
+          "kind": "External perimeter",
+          "length_mm": 59.63752879436783,
+          "touches_previous_material_mm": 59.63752879436783,
+          "fully_unsupported": false
+        },
+        {
+          "path": 183,
+          "kind": "External perimeter",
+          "length_mm": 12.392351745666955,
+          "touches_previous_material_mm": 12.392351745666955,
+          "fully_unsupported": false
+        }
+      ],
+      "fully_unsupported_count": 0
+    },
+    {
+      "version": "new",
+      "height_mm": 1.2,
+      "closed_perimeter_paths": [
+        {
+          "path": 89,
+          "kind": "External perimeter",
+          "length_mm": 44.37501850410799,
+          "touches_previous_material_mm": 28.655033370274058,
+          "fully_unsupported": false
+        },
+        {
+          "path": 93,
+          "kind": "Perimeter",
+          "length_mm": 117.90159347785985,
+          "touches_previous_material_mm": 117.90159347785986,
+          "fully_unsupported": false
+        },
+        {
+          "path": 94,
+          "kind": "Perimeter",
+          "length_mm": 103.15640537853294,
+          "touches_previous_material_mm": 103.15640537853294,
+          "fully_unsupported": false
+        },
+        {
+          "path": 95,
+          "kind": "External perimeter",
+          "length_mm": 72.6918942605616,
+          "touches_previous_material_mm": 41.25189598448511,
+          "fully_unsupported": false
+        },
+        {
+          "path": 97,
+          "kind": "External perimeter",
+          "length_mm": 44.844142764477716,
+          "touches_previous_material_mm": 29.174154943240158,
+          "fully_unsupported": false
+        }
+      ],
+      "fully_unsupported_count": 0
+    },
+    {
+      "version": "new",
+      "height_mm": 1.5,
+      "closed_perimeter_paths": [
+        {
+          "path": 116,
+          "kind": "External perimeter",
+          "length_mm": 21.884040286636665,
+          "touches_previous_material_mm": 10.044034261476993,
+          "fully_unsupported": false
+        },
+        {
+          "path": 118,
+          "kind": "Perimeter",
+          "length_mm": 123.42781945212364,
+          "touches_previous_material_mm": 89.33914868370857,
+          "fully_unsupported": false
+        },
+        {
+          "path": 120,
+          "kind": "Perimeter",
+          "length_mm": 121.79240192992862,
+          "touches_previous_material_mm": 97.91239523359047,
+          "fully_unsupported": false
+        },
+        {
+          "path": 121,
+          "kind": "Perimeter",
+          "length_mm": 107.74973796676905,
+          "touches_previous_material_mm": 83.8697365326485,
+          "fully_unsupported": false
+        },
+        {
+          "path": 122,
+          "kind": "External perimeter",
+          "length_mm": 72.66014935224288,
+          "touches_previous_material_mm": 72.66014935224288,
+          "fully_unsupported": false
+        },
+        {
+          "path": 124,
+          "kind": "External perimeter",
+          "length_mm": 22.086043013531977,
+          "touches_previous_material_mm": 10.046045302350334,
+          "fully_unsupported": false
+        }
+      ],
+      "fully_unsupported_count": 0
+    },
+    {
+      "version": "new",
+      "height_mm": 1.8,
+      "closed_perimeter_paths": [
+        {
+          "path": 149,
+          "kind": "External perimeter",
+          "length_mm": 12.38698168516786,
+          "touches_previous_material_mm": 9.515602805232437,
+          "fully_unsupported": false
+        },
+        {
+          "path": 151,
+          "kind": "Perimeter",
+          "length_mm": 84.0957719712561,
+          "touches_previous_material_mm": 74.4221873992827,
+          "fully_unsupported": false
+        },
+        {
+          "path": 152,
+          "kind": "Perimeter",
+          "length_mm": 82.339625883004,
+          "touches_previous_material_mm": 40.02831817969754,
+          "fully_unsupported": false
+        },
+        {
+          "path": 153,
+          "kind": "Perimeter",
+          "length_mm": 83.41883494393997,
+          "touches_previous_material_mm": 40.82457530168581,
+          "fully_unsupported": false
+        },
+        {
+          "path": 154,
+          "kind": "External perimeter",
+          "length_mm": 59.62466869189418,
+          "touches_previous_material_mm": 22.117905991446285,
+          "fully_unsupported": false
+        },
+        {
+          "path": 156,
+          "kind": "External perimeter",
+          "length_mm": 12.39087595674873,
+          "touches_previous_material_mm": 9.519285771310729,
+          "fully_unsupported": false
+        }
+      ],
+      "fully_unsupported_count": 0
+    }
+  ],
+  "anchor_check_scope": "Checks whether each closed path touches previous-layer material within half the 0.68 mm nominal line width; not a strength or sag prediction."
+}

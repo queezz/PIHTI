@@ -73,8 +73,10 @@ nav:
       - Contributing Assemblies: contributor/contributing-assemblies.md
       - Git and Pull Requests: contributor/git-and-pr-workflow.md
       - Local CAD Viewer and Submission Checks: contributor/cad-viewer.md
-    - Fabrication Notes: fabrication-notes.md
-    - Drawings & PDFs: drawings.md
+    - CAD and FDM:
+      - FDM Design and Validation: contributor/cad-fdm.md
+      - Fabrication Notes: fabrication-notes.md
+      - Drawings & PDFs: drawings.md
 
 markdown_extensions:
   - admonition

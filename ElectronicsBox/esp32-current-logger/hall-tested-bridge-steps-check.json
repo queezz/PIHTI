@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-03",
+  "donor": "ElectronicsBox/TempController-v2/tc-back-panel-150W.ipt",
+  "panel": "ElectronicsBox/esp32-current-logger/LK-Hall-inward-rear-panel.ipt",
+  "copied_features": [
+    "XT60",
+    "Hole7",
+    "Extrusion17",
+    "Extrusion19",
+    "Extrusion20"
+  ],
+  "bridge_stage_depths_mm": [
+    0.6,
+    0.3
+  ],
+  "scaled": false,
+  "donor_sha256": "6f2ff3be79ba23c78b2596aaf58c271ca695804ed65a8fecb3524c0e3411eab1",
+  "donor_to_Hall_matrix_cm": [
+    [
+      -1.2688263138571435e-16,
+      1.0,
+      1.2246467991473532e-16,
+      -0.29500000000000376
+    ],
+    [
+      3.3765165736897254e-32,
+      1.2246467991473453e-16,
+      -1.0,
+      0.44
+    ],
+    [
+      -1.0,
+      -1.2688263138573214e-16,
+      2.802596928649634e-45,
+      -6.325546278499245
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "connector_pose_cm_unchanged": [
+    [
+      1.0,
+      0.0,
+      -1.2246467991473532e-16,
+      -7.47034547479886e-17
+    ],
+    [
+      1.2246467991473532e-16,
+      0.0,
+      1.0,
+      0.5100000000000003
+    ],
+    [
+      0.0,
+      -1.0,
+      0.0,
+      -1.95
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "donor_axial_crop_mm": [
+    1.4000000000000008,
+    4.4
+  ],
+  "bridge_start_heights_above_bed_mm": [
+    0.9999999999999992,
+    1.2999999999999994,
+    1.5999999999999992
+  ],
+  "copied_negative_volume_mm3": 1101.2835060900757,
+  "added_material_mm3": 0,
+  "removed_material_mm3": 131.86715913108765,
+  "rear_hardware_contacts": [],
+  "panel_sha256": "7db5831257be131e6586b70f42e08f2e8642dcaf6d45f1e56d20767c40bfe9a1",
+  "native_volume_mm3": 14837.52347928749,
+  "exports": [
+    {
+      "file": "ElectronicsBox/esp32-current-logger/LK-Hall-inward-rear-panel.ipt",
+      "native_sha256": "7db5831257be131e6586b70f42e08f2e8642dcaf6d45f1e56d20767c40bfe9a1",
+      "step_sha256": "4af3dc99eb07438a4c6fbb8985ba1c688b4a36d24fc52fd56531a04e97470fed"
+    },
+    {
+      "file": "ElectronicsBox/esp32-current-logger/Hall-inward-rear-module.iam",
+      "native_sha256": "a967ee0ae24b9859f6613f9fc79b16c15d1a784b323ffc7efe9273f69b369449",
+      "step_sha256": "eed397d1e69b0167b237d40028b3852c9ad1b806a51715241ae41f1b54f8b3ec"
+    },
+    {
+      "file": "ElectronicsBox/esp32-current-logger/Hall-current-simple-oled.iam",
+      "native_sha256": "f6be0d68ed8df8adc75e283cf3c1855e30e4283598ec38f194f14c979f109222",
+      "step_sha256": "d714bfc4764acb9f8850754a1c9d4fc4e9acc735589f1c228f979da0628fd234"
+    },
+    {
+      "file": "ElectronicsBox/esp32-current-logger/Hall-current-inward-trial.iam",
+      "native_sha256": "8e33b883b46a2db011ef02d31a1076c255fd140bace702a698b0d91d8bd38c88",
+      "step_sha256": "afa88386f6098d8907bfa8e3987e26c0e8347408f1a7aa6d6f51dae66abe9b7a"
+    }
+  ],
+  "Doctor": {
+    "current": 1005,
+    "stale": 147,
+    "missing": 1,
+    "blockers": []
+  },
+  "remaining_task_background": []
+}
