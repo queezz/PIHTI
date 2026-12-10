@@ -24,6 +24,7 @@ The parent session asked for queezz's rule of 10 December: one named assembly pe
 
 - `thesis-configurations/` — `PIHTI-Suzuki-B4-2026.iam`, `PIHTI-Kawabata-M2-2026.iam`, `icf70-viewport-assumed.ipt`, their sidecars, `README.md` and the two checks files
 - `hbn-target-mount/README.md` and the station and mount sidecars — room compass
+- `thesis-configurations/PIHTI-Mizuno-M2-2026.iam`, its sidecar and checks file
 - `INDEX.md`, `README.md`, `README_SHORT.md`, `.agents/REPOSITORY_MAP.md` — inventory entries
 - `.agents/CHANGELOG.md`, `.agents/directions.md`, this log
 - STEP mirror (outside git): `thesis-configurations/PIHTI-Suzuki-B4-2026.iam.step`, `…iam.step-positional/PDP.step`, `PLD.step`, `icf70-viewport-assumed.ipt.step`
@@ -58,7 +59,17 @@ The owner answered the open points through the Dochi-Suzuki session, and then di
 
 Composition notes: the GV70 keeps its installed 1.6° roll through a measured angle constraint, and the adapter-to-GV70 joint is deleted before the shift (setting the adapter transform otherwise re-solved the joint and tilted the valve). Checks: Suzuki 71 constraints, Kawabata 53, all healthy apart from the suppressed hinge; no new interference. PDP +23.31, PLD −188.59, 63.10 in hand (deepest −251.69); O-ring 391.56 onto the pipe at PDP.
 
+## Mizuno M2 (same day)
+
+Mizuno asked for the photographed rig: no CF150 valve, the 114 nipple, and the stage with the probe-side `ICF70_to_KF40`. `PIHTI-Mizuno-M2-2026.iam` is a fresh copy of the installed assembly with the stage kept. The stage is grounded at the top level, so it moves +49 with the GV70, adapter and clamp onto the 114 nipple. Toggling the stage occurrence's Flexible off and on re-solves its stale stored pose to the stage file's own Extended pose.
+
+- Representations: Retracted, from the stage's Extended representation, and Full insertion, from the stage's Retracted representation, with the probe gate at 90°. Measured at full insertion: coupon −329.94 and head front −344.74. Both confirm Mizuno's estimates from the 6 November STEP shifted by 49: the head is 69.30 past the cross's West face and the coupon 114.80 past the centre.
+- Growth and Measurement need stage representations that `bellows-probe/sliding-assembly-monotaro.iam` lacks (coupon = bellows sum − 581.94). That file has the owner's uncommitted edits and was not touched. Inventor also held those edits unsaved during the build.
+- Head Ø35.09 (STEP mesh) against the GV70 bore Ø35.00: in CAD the head cannot pass the valve.
+- Inventor's STEP writer keeps a flexible sub-assembly in its own pose, so the Full insertion STEP came out retracted. It is exported flat instead: the visible leaf parts at their world poses, through a scratch assembly outside Dropbox.
+- Doctor read the iProperty comment "…that sliding-assembly-monotaro.iam does…" as a missing reference named by the whole sentence. The scanner accepts spaces in names, so prose that ends on a bare filename is taken as one name. The comment now gives the folder path, as Suzuki's does, which resolves. Scanner false positive left for the dedup tool.
+
 ## Next steps
 
-- Mizuno's M2 assembly on the same base. The peer confirmed the name.
-- Owner: the probe-window plates, the tee position, the spacer, a real viewport, and gasket IDs against the Ø33 head.
+- Owner: a real ICF70 viewport, what closes the vessel's North port, whether the CF150 valve returns, and the stage representations for Mizuno's Growth and Measurement.
+- Measure the boron head and the GV70 bore.

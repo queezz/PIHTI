@@ -1,0 +1,349 @@
+{
+ "about": "PIHTI-Mizuno-M2-2026.iam checks, 2026-12-10, through Inventor COM in both positional representations. Lengths in mm. 'min_distance' is the Inventor minimum distance from each top-level component outside the stage to the probe head and to the pipe with the head.",
+ "layout": {
+  "frame": "vessel frame: +x East (probe side), +y up, +z South",
+  "east": "CF_152-70 135.00-154.84 | CF70 nipple 114 154.84-268.84 | GV70 to 320.84 | ICF70_to_KF40 320.84-366.05 + NW40 clamp | MonotaRO stage (+49 from the installed line)",
+  "west": "CF_152-70 -135.00..-154.84 | ICF70 cross -154.84..-275.44, centre -215.14, ports open"
+ },
+ "coupon_vs_bellows": "coupon x = (sum of the two bellows lengths) - 581.94; sum 252 (full insertion) .. 952 (retracted)",
+ "full_insertion": {
+  "head_front_exact": -344.739,
+  "past_cross_west_face": 69.3,
+  "coupon": -329.939,
+  "coupon_west_of_cross_centre": 114.8,
+  "with_CF150_valve": {
+   "cross_centre": -297.74,
+   "west_face": -358.04,
+   "head_front_inside_cross": 13.3,
+   "measurement_stop_short_of_full_insertion": 32.2
+  }
+ },
+ "growth": {
+  "coupon": 0.0,
+  "bellows_sum": 581.94
+ },
+ "measurement": {
+  "coupon": -215.14,
+  "bellows_sum": 366.8,
+  "stop_short_of_full_insertion": 114.8,
+  "bellows_sum_with_CF150_valve": 284.2
+ },
+ "head_max_diameter": {
+  "value": 35.086,
+  "at_x_full_insertion": -302.24,
+  "source": "STEP mesh of step-positional/Full insertion.step",
+  "GV70_bore": 35.0
+ },
+ "file": "thesis-configurations/PIHTI-Mizuno-M2-2026.iam",
+ "poses": {
+  "Retracted": {
+   "unhealthy": [],
+   "coupon_x": 370.061,
+   "shield_face_x": 355.261,
+   "head_x": [
+    350.937,
+    408.261
+   ],
+   "pipe_and_head_x": [
+    350.937,
+    1709.43
+   ],
+   "leaves": {
+    "pipe_and_head": 31,
+    "others": 605
+   },
+   "interference_pipe_and_head_vs_rest": [
+    [
+     "MonotaRO bellows stage / pipe-for-mizuno-probe:1",
+     "MonotaRO bellows stage / Oring:1",
+     81.725,
+     [
+      1646.4,
+      0.0,
+      0.0
+     ]
+    ]
+   ],
+   "interference_line_vs_stage": [],
+   "cross_x": [
+    -275.437,
+    -154.837
+   ],
+   "min_distance": {
+    "ICF70_to_KF40:1": {
+     "head": 2.5,
+     "pipe_and_head": 2.5
+    },
+    "NW40_clamp:1": {
+     "head": 7.03,
+     "pipe_and_head": 7.03
+    },
+    "Gatevalve_70_pneumatic:1": {
+     "head": 35.255,
+     "pipe_and_head": 35.255
+    },
+    "CF70 nipple 114 mm - probe side (as in Permeation)": {
+     "head": 86.761,
+     "pipe_and_head": 86.761
+    },
+    "CF_152-70:1": {
+     "head": 200.57,
+     "pipe_and_head": 200.57
+    },
+    "probe-port-mesh-welded:1": {
+     "head": 223.108,
+     "pipe_and_head": 223.108
+    },
+    "Plasma-vacuum-vessel-152IC-cross:1": {
+     "head": 224.367,
+     "pipe_and_head": 224.367
+    },
+    "entrance-mesh-assembly:1": {
+     "head": 240.312,
+     "pipe_and_head": 240.312
+    },
+    "Short-Cage:1": {
+     "head": 267.231,
+     "pipe_and_head": 267.231
+    },
+    "CathodeCage:1": {
+     "head": 273.654,
+     "pipe_and_head": 273.654
+    },
+    "cathode-box-on-a-flange:1": {
+     "head": 309.246,
+     "pipe_and_head": 309.246
+    },
+    "Plasma-box-hayashi-aka-upgrade:1": {
+     "head": 315.264,
+     "pipe_and_head": 315.264
+    },
+    "anode-on-flange:1": {
+     "head": 321.493,
+     "pipe_and_head": 321.493
+    },
+    "SS ISO 4762 M3 x 8:6": {
+     "head": 322.018,
+     "pipe_and_head": 322.018
+    },
+    "SS ISO 4762 M3 x 8:3": {
+     "head": 331.199,
+     "pipe_and_head": 331.199
+    },
+    "Cathode-Anode-70IC-flange-with-feeds:1": {
+     "head": 341.466,
+     "pipe_and_head": 341.466
+    },
+    "SS ISO 4762 M3 x 8:2": {
+     "head": 354.584,
+     "pipe_and_head": 354.584
+    },
+    "SS ISO 4762 M3 x 8:8": {
+     "head": 354.822,
+     "pipe_and_head": 354.822
+    },
+    "SS ISO 4762 M3 x 8:5": {
+     "head": 354.891,
+     "pipe_and_head": 354.891
+    },
+    "cf70_spacer:1": {
+     "head": 354.901,
+     "pipe_and_head": 354.901
+    },
+    "SS ISO 4762 M3 x 8:1": {
+     "head": 355.402,
+     "pipe_and_head": 355.402
+    },
+    "SS ISO 4762 M3 x 8:4": {
+     "head": 378.395,
+     "pipe_and_head": 378.395
+    },
+    "probe-gate-with-spindel:1": {
+     "head": 385.086,
+     "pipe_and_head": 385.086
+    },
+    "SS ISO 4762 M3 x 8:7": {
+     "head": 385.768,
+     "pipe_and_head": 385.768
+    },
+    "CF_152-70 reducer - far side": {
+     "head": 491.434,
+     "pipe_and_head": 491.434
+    },
+    "ICF70 cross (Hayashi mini-vessel)": {
+     "head": 510.156,
+     "pipe_and_head": 510.156
+    }
+   },
+   "head_x_note": "Inventor range boxes; the exact head front is the shield face (shield_face_x)"
+  },
+  "Full insertion": {
+   "unhealthy": [],
+   "coupon_x": -329.939,
+   "shield_face_x": -344.739,
+   "head_x": [
+    -349.063,
+    -291.739
+   ],
+   "pipe_and_head_x": [
+    -349.063,
+    1009.43
+   ],
+   "leaves": {
+    "pipe_and_head": 31,
+    "others": 605
+   },
+   "interference_pipe_and_head_vs_rest": [
+    [
+     "MonotaRO bellows stage / pipe-for-mizuno-probe:1",
+     "entrance-mesh-assembly:1 / plasma-box-probe-window-mesh-holder:2",
+     1372.248,
+     [
+      112.5,
+      0.0,
+      0.0
+     ]
+    ],
+    [
+     "MonotaRO bellows stage / pipe-for-mizuno-probe:1",
+     "MonotaRO bellows stage / Oring:1",
+     81.725,
+     [
+      946.4,
+      0.0,
+      0.0
+     ]
+    ],
+    [
+     "MonotaRO bellows stage / pipe-for-mizuno-probe:1",
+     "entrance-mesh-assembly:1 / plasma-box-probe-window-mesh-holder:1",
+     1372.248,
+     [
+      37.5,
+      0.0,
+      0.0
+     ]
+    ]
+   ],
+   "interference_line_vs_stage": [],
+   "cross_x": [
+    -275.437,
+    -154.837
+   ],
+   "min_distance": {
+    "Gatevalve_70_pneumatic:1": {
+     "head": 560.122,
+     "pipe_and_head": 0.5
+    },
+    "ICF70 cross (Hayashi mini-vessel)": {
+     "head": 17.728,
+     "pipe_and_head": 1.0
+    },
+    "Plasma-box-hayashi-aka-upgrade:1": {
+     "head": 251.79,
+     "pipe_and_head": 1.962
+    },
+    "CF_152-70:1": {
+     "head": 427.919,
+     "pipe_and_head": 2.05
+    },
+    "CF_152-70 reducer - far side": {
+     "head": 137.187,
+     "pipe_and_head": 2.05
+    },
+    "ICF70_to_KF40:1": {
+     "head": 612.64,
+     "pipe_and_head": 2.5
+    },
+    "CF70 nipple 114 mm - probe side (as in Permeation)": {
+     "head": 446.664,
+     "pipe_and_head": 2.5
+    },
+    "anode-on-flange:1": {
+     "head": 258.406,
+     "pipe_and_head": 3.91
+    },
+    "entrance-mesh-assembly:1": {
+     "head": 326.788,
+     "pipe_and_head": 5.076
+    },
+    "NW40_clamp:1": {
+     "head": 651.495,
+     "pipe_and_head": 7.03
+    },
+    "probe-gate-with-spindel:1": {
+     "head": 199.34,
+     "pipe_and_head": 15.253
+    },
+    "probe-port-mesh-welded:1": {
+     "head": 344.826,
+     "pipe_and_head": 15.319
+    },
+    "SS ISO 4762 M3 x 8:6": {
+     "head": 322.611,
+     "pipe_and_head": 23.11
+    },
+    "SS ISO 4762 M3 x 8:7": {
+     "head": 259.012,
+     "pipe_and_head": 23.11
+    },
+    "SS ISO 4762 M3 x 8:3": {
+     "head": 313.767,
+     "pipe_and_head": 23.89
+    },
+    "SS ISO 4762 M3 x 8:4": {
+     "head": 266.45,
+     "pipe_and_head": 23.89
+    },
+    "Cathode-Anode-70IC-flange-with-feeds:1": {
+     "head": 276.557,
+     "pipe_and_head": 26.537
+    },
+    "SS ISO 4762 M3 x 8:1": {
+     "head": 290.747,
+     "pipe_and_head": 29.072
+    },
+    "SS ISO 4762 M3 x 8:2": {
+     "head": 290.696,
+     "pipe_and_head": 29.072
+    },
+    "cathode-box-on-a-flange:1": {
+     "head": 246.842,
+     "pipe_and_head": 30.89
+    },
+    "Plasma-vacuum-vessel-152IC-cross:1": {
+     "head": 162.302,
+     "pipe_and_head": 32.5
+    },
+    "SS ISO 4762 M3 x 8:5": {
+     "head": 291.979,
+     "pipe_and_head": 33.575
+    },
+    "SS ISO 4762 M3 x 8:8": {
+     "head": 292.047,
+     "pipe_and_head": 33.575
+    },
+    "Short-Cage:1": {
+     "head": 212.895,
+     "pipe_and_head": 117.005
+    },
+    "CathodeCage:1": {
+     "head": 213.526,
+     "pipe_and_head": 118.508
+    },
+    "cf70_spacer:1": {
+     "head": 292.439,
+     "pipe_and_head": 137.837
+    }
+   },
+   "head_x_note": "Inventor range boxes; the exact head front is the shield face (shield_face_x)"
+  }
+ },
+ "missing_refs": [],
+ "positional_reps": [
+  "[Primary]",
+  "Retracted",
+  "Full insertion"
+ ],
+ "opened_dirty": false
+}

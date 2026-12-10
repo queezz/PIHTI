@@ -13,6 +13,8 @@ remains authoritative for exact file changes.
   on the West reducer with mount (e) and the beam window on its side ports.
   Positional representations PDP and PLD; STEP copies per representation in
   the mirror. The h-BN station notes now use the room compass.
+  `PIHTI-Mizuno-M2-2026.iam` keeps the MonotaRO bellows stage on the same rig,
+  with Retracted and Full insertion representations.
 
 - Modelled the removable h-BN target mount (e) for the ICF70 diagnostic cross
   in `hbn-target-mount/`: native parts, assembly, a fit check in the cross with

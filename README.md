@@ -37,8 +37,8 @@ ICF-114 flanges.
 
 `thesis-configurations/` — one named assembly per student thesis, composed from the
 installed line: `PIHTI-Suzuki-B4-2026.iam` (PALP at PDP and PLD, ICF70 cross with h-BN
-target mount (e)), `PIHTI-Kawabata-M2-2026.iam` (Ni screen-membrane head at PDP);
-Mizuno's M2 assembly follows. Its README lists
+target mount (e)), `PIHTI-Kawabata-M2-2026.iam` (Ni screen-membrane head at PDP),
+`PIHTI-Mizuno-M2-2026.iam` (MonotaRO bellows stage, retracted and fully inserted). Its README lists
 each assembly, its positional representations, checks, open points and parts.
 
 ### Probes and diagnostics

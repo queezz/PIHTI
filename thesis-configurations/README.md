@@ -6,7 +6,7 @@ One named Inventor assembly per student thesis: the PIHTI line as that thesis us
 |---|---|---|
 | `PIHTI-Suzuki-B4-2026.iam` | Suzuki, B4: PALP probe at the plasma box and at the ICF70 cross, h-BN target mount (e) | rig of 10 December 2026; positional representations PDP and PLD |
 | `PIHTI-Kawabata-M2-2026.iam` | Kawabata, M2: PALP with the Ni screen-membrane head | rig of 10 December 2026; positional representation PDP |
-| `PIHTI-Mizuno-M2-2026.iam` | Mizuno, M2: MonotaRO bellows stage with the 1300 mm pipe | requested 2026-12-10 |
+| `PIHTI-Mizuno-M2-2026.iam` | Mizuno, M2: MonotaRO bellows stage with the 1300 mm pipe and the boron probe head | rig of 10 December 2026 with the stage; positional representations Retracted and Full insertion |
 
 The STEP mirror (the `pihti-cad-step` folder beside the workspace) holds `thesis-configurations/<name>.iam.step` for the saved state and, for assemblies with positional representations, one file per representation in `thesis-configurations/<name>.iam.step-positional/<rep>.step`. The exports leave out components hidden in the active design view; for the assemblies composed from the installed line, that is the "No-Cage" view, without the cathode cage, the short cage or `anode-on-flange`.
 
@@ -90,3 +90,30 @@ The same current rig, without mount (e) and the viewports: the cross's other fiv
 Checks, in `PIHTI-Kawabata-M2-2026-checks.json`: 53 constraints, the stale `Hinge Angle` suppressed, all others healthy; no missing references. In PDP the head clears the plasma box by 2.92 and the hidden `anode-on-flange` by 3.91. The probe touches only the O-ring (seal squeeze) and the hidden `probe-window` bodies; the added parts touch nothing else. Fully inserted, the membrane would reach −251.54, 36.4 past the cross centre. The O-ring sits 391.71 from the pipe front at PDP.
 
 Parts on the line: Suzuki's list without mount (e) and its adapter, ring and clamp, without the viewports, and with `kawabata-screen-membrane` (1) instead of the assumed membrane clamp flange. CF70 gaskets: 6.
+
+## PIHTI-Mizuno-M2-2026
+
+The current rig with the installed MonotaRO bellows stage (`bellows-probe/sliding-assembly-monotaro.iam`) in place of the seal and PALP. The stage carries Mizuno's 1300 mm pipe and boron probe head and keeps its own bypass tee, turned as installed. Vessel side and far side are as in Suzuki's: `CF_152-70` and the ICF70 cross on the vessel's West port, no CF150 gate valve, no spacer. The cross's ports other than the vessel side are open: the TMP, ion gauge and the Raman and Nd:YAG viewports are not decided. Probe side: `CF_152-70`, the 114 mm nipple, the GV70 (268.84–320.84), `ICF70_to_KF40` (320.84–366.05) and its NW40 clamp, then the stage. The GV70, adapter, clamp and stage sit 49.0 further East than on the installed 65 mm line.
+
+| Representation | Stage representation | Coupon x | Head front x | Probe gate |
+|---|---|---|---|---|
+| [Primary], Retracted | Extended (both bellows at 476) | +370.06 | +355.26, 34.42 behind the GV70 | 39.12° |
+| Full insertion | Retracted (both bellows at 126) | −329.94 | −344.74 | 90° |
+
+The head front is the plasma-side face of `B_shield_face_5`; Inventor's range box for `B_holder_up_5` overstates it by 4.3.
+
+**Overrun at full insertion.** The head front is 69.30 past the cross's West face (−275.44), so whatever closes the West port must leave that much free length, or the stage needs a stop. The coupon is 114.80 West of the cross centre, so the Measurement position needs the lead screw stopped 114.80 short of full insertion. With the CF150 valve in (cross centre −297.74, West face −358.04), the head front stops 13.30 inside the cross at full insertion; Measurement is then 32.20 short of it.
+
+**Pending — Growth and Measurement poses.** The stage has only its Retracted and Extended representations. The coupon x equals the sum of the two bellows lengths minus 581.94; the sum runs from 252 to 952. Growth, with the coupon at the plasma-box centre (x 0), needs a sum of 581.94 (290.97 each). Measurement, with the coupon at the cross centre (−215.14), needs 366.80 (183.40 each), or 284.20 with the CF150 valve. Two positional representations with these values in the stage assembly would let this assembly carry the poses. That file belongs to the bellows-probe work and has uncommitted edits, so it was not changed.
+
+**Pending — head through the GV70.** The head's largest diameter is Ø35.09 at x −302.2 in Full insertion: the probe-head body and the pipe cylinder, measured on the STEP mesh. The probe-side GV70 bore is Ø35.00, so in CAD the head cannot pass the valve, by 0.04 per side. Measure the head and the valve bore. The other bores on the way in are the cross's East port (Ø36, 0.46 per side), the plasma box (Ø37.9), `CF_152-70` (Ø38.1) and the nipple and adapters (Ø39).
+
+Checks, in `PIHTI-Mizuno-M2-2026-checks.json`:
+
+- 28 constraints: the stale `Hinge Angle` suppressed, all others healthy. No missing references.
+- Full insertion, the pipe's minimum distances: GV70 0.50, cross East port 1.0, plasma box 1.96, both `CF_152-70` 2.05, nipple 2.5, probe gate at 90° 15.25. The probe touches only the stage's O-ring (81.7 mm³) and the hidden `probe-window` bodies. The probe-side line parts do not touch the stage.
+- Inventor held unsaved edits to the stage assembly while this was built, so the stage pose comes from that session. Recheck the two poses once those edits are saved.
+
+STEP: `PIHTI-Mizuno-M2-2026.iam.step` and `step-positional/Retracted.step` keep the assembly structure. Inventor's STEP writer keeps a flexible sub-assembly in its own pose, so `step-positional/Full insertion.step` is flat: the 530 visible leaf parts at their world positions, without assembly-level colour overrides.
+
+Parts on the line: the stage as listed in `bellows-probe/` (`monotaro-basket.md`); `CF_152-70` (2), the 114 mm CF70 nipple, `Gatevalve_70_pneumatic`, `ICF70_to_KF40` and its NW40 clamp on the probe line, and the ICF70 cross. Gaskets not modelled: CF152 (2); CF70 (4: reducer to nipple, nipple to GV70, GV70 to adapter, reducer to cross).

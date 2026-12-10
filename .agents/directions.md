@@ -5,8 +5,10 @@ session evidence in `log/`.
 
 ## Thesis configurations
 
-- Build `PIHTI-Mizuno-M2-2026.iam` (bellows stage with the 1300 mm pipe;
-  Growth, Measurement and Retracted poses) on the same base as Suzuki's.
+- Mizuno's Growth and Measurement poses need two positional representations
+  in `bellows-probe/sliding-assembly-monotaro.iam` (bellows sums 581.94 and
+  366.80); owner's file, owner's call. Measure the boron head (Ø35.09 in CAD)
+  against the GV70 bore (Ø35.00).
 - Open for the owner: a real ICF70 viewport model, what closes the vessel's
   North port, and whether the CF150 gate valve returns (then a 65 mm nipple or
   a CF34 extension of at least 39.5 mm). Details in
