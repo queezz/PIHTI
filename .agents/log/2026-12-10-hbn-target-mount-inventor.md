@@ -88,7 +88,7 @@ Dochi-Suzuki relayed queezz on sheets 01 and 02: "Machine shop drawing needs QC.
 - Sheet 01 subtitle: クロス側面ポート (was 西ポート, wrong: the West port carries the viewport).
 - Materials are "SUS" with no grade or finish. The angle block is SUS too: `hbn-mount-angle-block.ipt` is now Stainless Steel, 83.3 g.
 - The parts table has no Stock column and no standard numbers. The existing NW40 ring, clamp and adapter rows are gone.
-- The weld note states the requirement: welded to a bought SUS KF40 blank, ⊥0.2 B, no closed space, vacuum cleaned.
+- The weld note states the requirement: three TIG tacks into a bought SUS KF40 blank, no full-circumference weld, ⊥0.2 B, ultrasonic cleaning without pickling. Dochi-Suzuki corrected a first "weld, no closed space" version from queezz's earlier rule; only the tack sequence and the pocket-bottom placement went.
 - Lab steps are marked 研究室： instead of Kuzmin：, since queezz is leaving. 工作室 buys all stock; the slab is cut from the lab's 10 mm BN plate.
 - Dropped as method or over-specification:
   - the blank's reference dimensions, ISO 2861, the MKS number, the runout setup and 隅 R0.2;

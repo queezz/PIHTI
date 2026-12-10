@@ -23,7 +23,7 @@ Still open, kept as drawn: pocket depth 2.5; stud M4 × 30 (or × 35).
 | --- | --- |
 | `hbn-mount.iam` | 01 target mount assembly: blank, pipe, stud and two thin nuts, angle block, two retainers, two straps, slab and eight button screws |
 | `hbn-mount-kf40-blank.ipt` | 02 bought ISO-KF NW40 blank with the Ø6 locating pocket, derived from `ContentCenter/NW/NW40-blank.ipt` |
-| `hbn-mount-pipe.ipt` | 03 SUS pipe Ø6 × 1.5, 64.3 long, welded into the pocket |
+| `hbn-mount-pipe.ipt` | 03 SUS pipe Ø6 × 1.5, 64.3 long, three TIG tacks in the pocket |
 | `hbn-mount-angle-block.ipt` | 04 SUS angle block, 18 thick, outline from DXF 04 |
 | `hbn-mount-strap.ipt` | 05 strap, SUS t1.0, two off |
 | `hbn-mount-retainer.ipt` | 06 retainer, SUS t1.0, two off: one on each block face, above and below the slab |
