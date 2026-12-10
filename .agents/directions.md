@@ -5,11 +5,6 @@ session evidence in `log/`.
 
 ## h-BN target mount (e)
 
-- **FAILURE, owner decision:** the east strap-screw heads limit the clean
-  beam to u 6.2 (domed head) / 5.05 (pihti-cad head) at z ±5.5; the scan runs
-  to u 6.5. Recommended fix: strap t1.0. Then update `hbn-mount-strap.ipt`,
-  the strap pose in `hbn-target-mount/hbn-mount.iam`, sheets 01/05 and the
-  strap DXF. Details: [log](log/2026-12-10-hbn-target-mount-inventor.md).
 - Measure the narrowest bore (reducer, gasket, cross arm) and a received
   M3 button screw head; record them in `hbn-target-mount/README.md`.
 - Still open as drawn: pocket depth 2.5, stud M4 × 30 or × 35.

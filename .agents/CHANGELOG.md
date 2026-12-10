@@ -12,7 +12,8 @@ remains authoritative for exact file changes.
   (`Drawings-PDFs/HBN-mount-A4-JIS.pdf`) and wire-cut DXFs written from the
   part faces. Added a shared NW40 blank, an M4 × 30 stud and an M4 thin nut
   to `ContentCenter/`. The beam check found the strap-screw heads clipping the
-  end of the scan; the strap thickness is left to the owner.
+  end of the scan at t1.5; strap 05 and retainer 06 are now t1.0, which clears
+  it with both head models.
 
 ## 2026-12-03
 

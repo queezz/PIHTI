@@ -4,13 +4,12 @@ Removable holder for a 30 × 18 × 5 h-BN slab in the ICF70 diagnostic cross. It
 
 ## Read first
 
-**FAILURE — the east strap-screw heads clip the end of the scan.** At the head rows (z ±5.5) the beam is clean only to u 6.2 (domed ISO 7380 head) or u 5.05 (the pihti-cad `M3x6-BHCS` head). The scan runs to u 6.5. At z = 0 the beam is clean to u 6.55. The drawings still show strap t1.5. Kuzmin decides the fix; the recommended one is strap t1.0, clean to u 8.05 / 6.9 at the head rows.
+**Resolved — the beam now clears the scan end.** Strap 05 and retainer 06 are t1.0 (were t1.5; decided 10 December from the beam table). With the strap resting on the slab corner and the block shoulder, the beam is clean to u 8.05 (domed ISO 7380 head) or u 6.9 (the pihti-cad `M3x6-BHCS` head) at the head rows z ±5.5, and to u 8.4 at z = 0. The scan needs u 6.5. At t1.5 these were 6.2 / 5.05 and 6.55.
 
-**Pending — bore.** The narrowest real opening (reducer, gasket, cross arm) is not measured. The mount needs r 15.75 about the port axis, which leaves 2.25 per side in the Ø36 CAD cross bore.
+**Pending — bore.** The narrowest real opening (reducer, gasket, cross arm) is not measured. The mount needs r 15.38 about the port axis, set by the east retainer-screw head. That leaves 2.62 per side in the Ø36 CAD cross bore and 4.12 in the Ø39 adapter bore.
 
 | Check | View | Datum | Result |
 | --- | --- | --- | --- |
-| Strap t1.5 or t1.0 | sheet 01 section A-A, sheet 05 | strap face on the block shoulder | |
 | Narrowest bore, reducer → gasket → cross arm | sheet 01 section A-A | port axis | Ø |
 | Received M3 button screw head: dk, k | — | head seat | dk  / k |
 
@@ -24,8 +23,8 @@ Still open, kept as drawn: pocket depth 2.5; stud M4 × 30 (or × 35); slab 30 �
 | `hbn-mount-kf40-blank.ipt` | 02 bought ISO-KF NW40 blank with the Ø6 locating pocket, derived from `ContentCenter/NW/NW40-blank.ipt` |
 | `hbn-mount-pipe.ipt` | 03 pipe Ø6 × 1.5, 64.3 long, tacked into the pocket |
 | `hbn-mount-angle-block.ipt` | 04 wire-cut A6061-T6 angle block, 18 thick |
-| `hbn-mount-strap.ipt` | 05 strap, SUS304 t1.5, two off |
-| `hbn-mount-retainer.ipt` | 06 retainer under the slab, SUS304 t1.5 |
+| `hbn-mount-strap.ipt` | 05 strap, SUS304 t1.0, two off |
+| `hbn-mount-retainer.ipt` | 06 retainer under the slab, SUS304 t1.0 |
 | `hbn-slab-30x18x5.ipt` | the slab, cut from an As One BN-□30-5 plate |
 | `hbn-mount-icf70-station.iam` | fit check: cross, ICF70–KF40 adapter, centring ring, clamp, mount, PALP probe and an assumed membrane clamp flange |
 | `hbn-mount-checks.json` | interference, clearance and beam results of the fit check |
