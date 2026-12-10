@@ -96,7 +96,7 @@ Dochi-Suzuki relayed queezz on sheets 01 and 02: "Machine shop drawing needs QC.
   - the pipe's vendor example, h8 and Ra 1.6;
   - 15° 同一段取り, ±0.1° on the 15°, C0.3 and Ra 3.2 on the block;
   - the wire-cut stacking, スタート穴可 and 平面度 0.1 on 05 and 06.
-  Tolerances remain on 73.8, 30.4, 12, 18.69, ⊥0.2 and the pocket concentricity.
+  Tolerances remain on 73.8, 30.4, 12, 18.69 and ⊥0.2. Sheet 02's ◎Ø0.05 F and datum F went on 11 December (Dochi-Suzuki): F had lost its feature when the reference diameters went, and the plume calculation puts membrane evenness at 0.01–0.02 per mm of sideways target shift, so the general tolerance is enough.
 - Collisions fixed:
   - the leaders on 01 are spread and ordered;
   - the dimension rows on 01 and 04 are spaced;
