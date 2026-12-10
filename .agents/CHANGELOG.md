@@ -15,6 +15,9 @@ remains authoritative for exact file changes.
   the mirror. The h-BN station notes now use the room compass.
   `PIHTI-Mizuno-M2-2026.iam` keeps the MonotaRO bellows stage on the same rig,
   with Retracted and Full insertion representations.
+- h-BN mount shop drawing QC: collisions cleared, materials stated as SUS (the
+  angle block is now SUS), stock, standards and methods left to the shop, and
+  the mount placed on a cross side port.
 
 - Modelled the removable h-BN target mount (e) for the ICF70 diagnostic cross
   in `hbn-target-mount/`: native parts, assembly, a fit check in the cross with

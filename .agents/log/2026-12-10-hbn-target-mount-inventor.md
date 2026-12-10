@@ -81,6 +81,33 @@ strap-screw labels. Moving the t1.0 retainer side back 0.5 reproduces
   bottom retainer, slab, top retainer, then the straps. Sheet 04 retainer
   holes "有効ねじ深さ 6（両側から）". Sheet 06 製作数量 2個 and its note.
 
+## Shop QC pass (same day)
+
+Dochi-Suzuki relayed queezz on sheets 01 and 02: "Machine shop drawing needs QC. A lot of collisions. Also check that we don't over-speck the details. Metal is SUS, whatever. Ah, the pipe should weld to standard KF SUS. The shop can buy stock, we don't teach them that!"
+
+- Sheet 01 subtitle: クロス側面ポート (was 西ポート, wrong: the West port carries the viewport).
+- Materials are "SUS" with no grade or finish. The angle block is SUS too: `hbn-mount-angle-block.ipt` is now Stainless Steel, 83.3 g.
+- The parts table has no Stock column and no standard numbers. The existing NW40 ring, clamp and adapter rows are gone.
+- The weld note states the requirement: welded to a bought SUS KF40 blank, ⊥0.2 B, no closed space, vacuum cleaned.
+- Lab steps are marked 研究室： instead of Kuzmin：, since queezz is leaving. 工作室 buys all stock; the slab is cut from the lab's 10 mm BN plate.
+- Dropped as method or over-specification:
+  - the blank's reference dimensions, ISO 2861, the MKS number, the runout setup and 隅 R0.2;
+  - the pocket and pipe fit numbers, now "Pipe 03 がすきまばめで入ること";
+  - the pipe's vendor example, h8 and Ra 1.6;
+  - 15° 同一段取り, ±0.1° on the 15°, C0.3 and Ra 3.2 on the block;
+  - the wire-cut stacking, スタート穴可 and 平面度 0.1 on 05 and 06.
+  Tolerances remain on 73.8, 30.4, 12, 18.69, ⊥0.2 and the pocket concentricity.
+- Collisions fixed:
+  - the leaders on 01 are spread and ordered;
+  - the dimension rows on 01 and 04 are spaced;
+  - the section letters on 01 sit beside the cutting-plane arrows;
+  - the detail letter C on 02 sits outside the part;
+  - 4.7 on 04 moved outside the block and 15° to the open seat;
+  - the corner dimensions on 06 are spread.
+  Sheet 04's code unpacked the view origin as `yb, xb` (x into y), which put its bottom dimensions on the outline and floated the origin O.
+- `ViewAnnotation.TextPosition` maps its input affinely, (input + view centre) × scale. `annot.py` measures the map before setting a letter.
+- DXFs re-exported byte-identical; no geometry changed.
+
 ## Goal
 
 Model the removable h-BN target mount (e) from the 9–10 December sketch

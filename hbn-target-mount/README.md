@@ -23,15 +23,15 @@ Still open, kept as drawn: pocket depth 2.5; stud M4 × 30 (or × 35).
 | --- | --- |
 | `hbn-mount.iam` | 01 target mount assembly: blank, pipe, stud and two thin nuts, angle block, two retainers, two straps, slab and eight button screws |
 | `hbn-mount-kf40-blank.ipt` | 02 bought ISO-KF NW40 blank with the Ø6 locating pocket, derived from `ContentCenter/NW/NW40-blank.ipt` |
-| `hbn-mount-pipe.ipt` | 03 pipe Ø6 × 1.5, 64.3 long, tacked into the pocket |
-| `hbn-mount-angle-block.ipt` | 04 wire-cut A6061-T6 angle block, 18 thick |
-| `hbn-mount-strap.ipt` | 05 strap, SUS304 t1.0, two off |
-| `hbn-mount-retainer.ipt` | 06 retainer, SUS304 t1.0, two off: one on each block face, above and below the slab |
+| `hbn-mount-pipe.ipt` | 03 SUS pipe Ø6 × 1.5, 64.3 long, welded into the pocket |
+| `hbn-mount-angle-block.ipt` | 04 SUS angle block, 18 thick, outline from DXF 04 |
+| `hbn-mount-strap.ipt` | 05 strap, SUS t1.0, two off |
+| `hbn-mount-retainer.ipt` | 06 retainer, SUS t1.0, two off: one on each block face, above and below the slab |
 | `hbn-slab-30x17.5x5.ipt` | the slab, 30 × 17.5 × 5, cut from an As One BN-□30-5 plate |
 | `hbn-mount-icf70-station.iam` | fit check: cross, ICF70–KF40 adapter, centring ring, clamp, mount, PALP probe and an assumed membrane clamp flange |
 | `hbn-mount-checks.json` | interference, clearance and beam results of the fit check |
 | `HBN-mount-A4-JIS.idw` | shop drawing, sheets 01–06; PDF in `Drawings-PDFs/HBN-mount-A4-JIS.pdf` |
-| `HBN-mount-04-angle-block-profile.dxf`, `HBN-mount-05-strap.dxf`, `HBN-mount-06-retainer.dxf` | wire-cut profiles written from the native part faces; layers `VISIBLE` and `HOLES` |
+| `HBN-mount-04-angle-block-profile.dxf`, `HBN-mount-05-strap.dxf`, `HBN-mount-06-retainer.dxf` | outline profiles written from the native part faces; layers `VISIBLE` and `HOLES` |
 
 Bought hardware comes from `ContentCenter/Fastners/` (`M4x30-threaded-stud.ipt`, `M4-thin-nut.ipt`, `M3x6-BHCS.ipt`) and `ContentCenter/NW/` (blank, ring, clamp).
 
