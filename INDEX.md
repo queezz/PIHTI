@@ -49,3 +49,4 @@
 | [SampleHolder](SampleHolder/README.md) | `Box-with-snaps.iam` |
 | [Scaffolding](Scaffolding/README.md) | `Plasma-flange-on-support.iam` |
 | [TMP-PT-50](TMP-PT-50/README.md) | `VF65-ICF114-adapter.iam` |
+| [thesis-configurations](thesis-configurations/README.md) | `PIHTI-Suzuki-B4-2026.iam` |

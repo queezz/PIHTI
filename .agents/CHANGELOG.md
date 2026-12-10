@@ -6,6 +6,12 @@ remains authoritative for exact file changes.
 
 ## 2026-12-10
 
+- Started `thesis-configurations/`: one named assembly per student thesis.
+  `PIHTI-Suzuki-B4-2026.iam` composes the installed line without the bellows
+  stage, with the PALP probe in the O-ring seal behind the bypass tee, and the
+  ICF70 cross with mount (e) behind the CF150 gate valve. Positional
+  representations PDP and PLD; STEP copies per representation in the mirror.
+
 - Modelled the removable h-BN target mount (e) for the ICF70 diagnostic cross
   in `hbn-target-mount/`: native parts, assembly, a fit check in the cross with
   the PALP probe, a six-sheet JIS A4 shop drawing

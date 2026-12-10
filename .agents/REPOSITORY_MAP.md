@@ -22,6 +22,13 @@ PIHTI is a single Autodesk Inventor project. The repository root—not the paren
 - `SampleHolder/`, `Scaffolding/`, `Desks/`, `TMP-PT-50/`, `PLD/` — fixtures,
   supports, adapters, and experimental hardware.
 
+## Thesis configurations
+
+- `thesis-configurations/` — one named assembly per student thesis
+  (`PIHTI-<Name>-<degree>-<year>.iam`), composed from the installed line, with
+  positional representations for the probe poses and STEP copies per
+  representation in the mirror. Start from its README.
+
 ## Recent submission trees
 
 - `Kawabata Probe Mods/screen-membrane/` — Kawabata's screen-membrane assembly

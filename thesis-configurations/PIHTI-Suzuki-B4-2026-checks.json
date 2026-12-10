@@ -1,0 +1,855 @@
+{
+ "about": "PIHTI-Suzuki-B4-2026.iam checks, 2026-12-10, through Inventor COM in both positional representations. Lengths in mm along the vessel frame: origin at the plasma-vessel centre, +x toward the probe, +y up. 'interference_*' lists Inventor interference volumes (mm^3) with centroids; 'min_distance_to_probe' is the Inventor minimum distance from each top-level component to the PALP probe and its assumed clamp flange.",
+ "layout": {
+  "probe_side": "CF_152-70 | CF70-nipple-65mm | Gatevalve_70_pneumatic | CF-70-Tee (bypass, 271.84-396.81) | ICF70_to_KF40 (KF face 442.02) | NW40 ring + clamp | O-ring seal (KF face 445.83, O-ring 500.02, rear end 521.92) | PALP-prototype",
+  "tee_side_port": {
+   "axis_x": 334.33,
+   "direction": [
+    0.0,
+    0.866,
+    0.5
+   ],
+   "flange_face_from_probe_axis": 62.48,
+   "bypass_adapter_kf_face_from_axis": 107.7
+  },
+  "far_side": "CF150 GV (far face -217.60) | CF_152-70 (-217.60..-237.44) | cf70_hole_nipple 12.7 (-237.44..-250.14) | ICF70 cross 120.6 (centre -310.44); mount (e) on the -z port, assumed viewport on the +z port"
+ },
+ "membrane": {
+  "PDP": 23.31,
+  "PLD": -283.89,
+  "travel_PDP_to_PLD": 307.2,
+  "PLD_from_cross_centre": 26.55
+ },
+ "seal_stroke": {
+  "deepest_membrane_before_rear_flange_meets_seal": -300.69,
+  "margin_past_PLD": 16.8,
+  "oring_on_pipe_from_pipe_front": {
+   "PDP": 342.56,
+   "PLD": 649.76,
+   "pipe_O34_length_before_rear_flange": 688.47
+  },
+  "park_head_behind_GV70": "head front at +271.84 needs 254.88 retraction from PDP; the O-ring is then still 87.7 onto the pipe",
+  "alternatives": {
+   "no_tee_seal_on_GV70_adapter": "margin past PLD 141.77 (first build)",
+   "tee_behind_GV70_adapter_and_KF40-CF70_adapter": "deepest membrane -206.46: PLD not reachable (77.4 short)"
+  }
+ },
+ "probe_gate": "the installed 'Hinge Angle' (45 deg) solves stale at 39.12 deg and does not drive the gate; it is suppressed here and replaced by 'Probe gate opening' (reference-vector angle): 39.12 deg in [Primary] and PDP (installed pose), 90 deg in PLD (leaf parallel to the axis above the probe, 15.25 from it)",
+ "preexisting_in_owner_models": {
+  "permeation_palp_vs_entrance_mesh": [
+   [
+    "Ceramic-tube-two-holes-phi3x0.5:3",
+    "plasma-box-probe-window-mesh-holder:1",
+    32.52
+   ],
+   [
+    "LP-screen-sheet-metal:1",
+    "plasma-box-probe-window-mesh-holder:1",
+    123.7
+   ],
+   [
+    "Ceramic-tube-two-holes-phi3x0.5:3",
+    "plasma-box-probe-window-mesh-holder:1",
+    32.52
+   ],
+   [
+    "LP-screen-sheet-metal:1",
+    "plasma-box-probe-window-mesh-holder:1",
+    123.7
+   ],
+   [
+    "Prototype-PALP-pipe-neck-straight:1",
+    "plasma-box-probe-window-mesh-holder:2",
+    156.1
+   ],
+   [
+    "ICF34_70mmNipplePipe:1",
+    "plasma-box-probe-window-mesh-holder:1",
+    240.96
+   ]
+  ],
+  "permeation_seal_clamp_vs_kf_flanges": [
+   [
+    "NW40_clamp:1",
+    "KF40_welding_part:1",
+    124.46
+   ],
+   [
+    "NW40_clamp:1",
+    "ICF70_to_KF40:1",
+    112.97
+   ]
+  ],
+  "permeation_seal_nut_vs_ring_wrenches": [
+   [
+    "OringNut:1",
+    "OringM5Wrench:6",
+    3.17
+   ],
+   [
+    "OringNut:1",
+    "OringM5Wrench:5",
+    3.17
+   ],
+   [
+    "OringNut:1",
+    "OringM5Wrench:4",
+    3.16
+   ],
+   [
+    "OringNut:1",
+    "OringPressingRing:1",
+    626.96
+   ]
+  ],
+  "installed_clamp_vs_adapter": [
+   [
+    "NW40_clamp:1",
+    "ICF70_to_KF40:1",
+    53.81
+   ]
+  ],
+  "installed_gate_vs_plasma_box": [
+   [
+    "Broached Hexagon Socket Button Head Cap Screw - Metric M3 x 0.5 x 4:2",
+    "UNI 5931 M 3 x  30:1",
+    11.91
+   ],
+   [
+    "Broached Hexagon Socket Button Head Cap Screw - Metric M3 x 0.5 x 4:1",
+    "UNI 5931 M 3 x  30:1",
+    11.91
+   ]
+  ],
+  "installed_doc_dirty_after": false,
+  "installed_stage_tee_vs_bypass_adapter": "Inventor interference analysis raises an error for this pair in PIHT-Bellows-probe-monotaro.iam too; minimum distance 0 (faces in contact)"
+ },
+ "file": "thesis-configurations/PIHTI-Suzuki-B4-2026.iam",
+ "reps": {
+  "PDP": {
+   "unhealthy": [],
+   "palp_origin_x": 157.46,
+   "membrane_x": 23.31,
+   "leaves": {
+    "probe": 29,
+    "others": 340,
+    "new_static": 49
+   },
+   "interference_probe_vs_rest": [
+    [
+     "PALP probe / Ceramic-tube-two-holes-phi3x0.5:3",
+     "entrance-mesh-assembly:1 / plasma-box-probe-window-mesh-holder:1",
+     32.516,
+     [
+      37.5,
+      -13.0,
+      -0.0
+     ]
+    ],
+    [
+     "PALP probe / LP-screen-sheet-metal:1",
+     "entrance-mesh-assembly:1 / plasma-box-probe-window-mesh-holder:1",
+     123.7,
+     [
+      37.5,
+      -10.0,
+      -0.0
+     ]
+    ],
+    [
+     "PALP probe / Ceramic-tube-two-holes-phi3x0.5:3",
+     "entrance-mesh-assembly:1 / plasma-box-probe-window-mesh-holder:1",
+     32.516,
+     [
+      37.5,
+      13.0,
+      0.0
+     ]
+    ],
+    [
+     "PALP probe / LP-screen-sheet-metal:1",
+     "entrance-mesh-assembly:1 / plasma-box-probe-window-mesh-holder:1",
+     123.7,
+     [
+      37.5,
+      10.0,
+      0.0
+     ]
+    ],
+    [
+     "PALP probe / Prototype-PALP-34mm-main-pipe:1",
+     "O-ring seal (OringFixture) / Oring:1",
+     81.725,
+     [
+      500.0,
+      -0.0,
+      0.0
+     ]
+    ],
+    [
+     "PALP probe / Prototype-PALP-pipe-neck-straight:1",
+     "entrance-mesh-assembly:1 / plasma-box-probe-window-mesh-holder:2",
+     156.098,
+     [
+      112.5,
+      -0.0,
+      -0.0
+     ]
+    ],
+    [
+     "PALP probe / ICF34_70mmNipplePipe:1",
+     "entrance-mesh-assembly:1 / plasma-box-probe-window-mesh-holder:1",
+     240.96,
+     [
+      37.5,
+      0.0,
+      0.0
+     ]
+    ]
+   ],
+   "interference_new_static_vs_rest": [],
+   "interference_new_static_among_themselves": [
+    [
+     "CF-70-Tee - bypass",
+     "ICF70-KF40 adapter - bypass branch",
+     "error",
+     "(-2147352567, 'Exception occurred.', (None, None, None, 0, N"
+    ],
+    [
+     "Clamp NW40 - bypass branch / Clamp NW40 - bypass branch",
+     "ICF70-KF40 adapter - bypass branch / ICF70-KF40 adapter - bypass branch",
+     112.966,
+     [
+      334.3,
+      90.3,
+      52.2
+     ]
+    ],
+    [
+     "Clamp NW40 - west port / Clamp NW40 - west port",
+     "ICF70-KF40 adapter - west port / ICF70-KF40 adapter - west port",
+     112.966,
+     [
+      -310.4,
+      -0.0,
+      -102.1
+     ]
+    ],
+    [
+     "Clamp NW40 - west port / Clamp NW40 - west port",
+     "h-BN target mount (e) / 02 KF40 blank",
+     74.84,
+     [
+      -310.4,
+      -0.0,
+      -112.6
+     ]
+    ],
+    [
+     "ICF70_to_KF40:1 / ICF70_to_KF40:1",
+     "NW40_clamp:1 / NW40_clamp:1",
+     112.966,
+     [
+      438.6,
+      0.0,
+      -0.0
+     ]
+    ],
+    [
+     "NW40_clamp:1 / NW40_clamp:1",
+     "O-ring seal (OringFixture) / KF40_welding_part:1",
+     124.455,
+     [
+      449.2,
+      0.0,
+      -0.1
+     ]
+    ],
+    [
+     "O-ring seal (OringFixture) / OringNut:1",
+     "O-ring seal (OringFixture) / OringM5Wrench:6",
+     3.167,
+     [
+      483.3,
+      0.0,
+      -21.2
+     ]
+    ],
+    [
+     "O-ring seal (OringFixture) / OringNut:1",
+     "O-ring seal (OringFixture) / OringM5Wrench:5",
+     3.163,
+     [
+      483.3,
+      -18.3,
+      10.6
+     ]
+    ],
+    [
+     "O-ring seal (OringFixture) / OringNut:1",
+     "O-ring seal (OringFixture) / OringM5Wrench:4",
+     3.163,
+     [
+      483.3,
+      18.3,
+      10.6
+     ]
+    ],
+    [
+     "O-ring seal (OringFixture) / OringNut:1",
+     "O-ring seal (OringFixture) / OringPressingRing:1",
+     626.961,
+     [
+      507.2,
+      -0.0,
+      -0.0
+     ]
+    ],
+    [
+     "h-BN target mount (e) / Threaded stud M4x30",
+     "h-BN target mount (e) / Thin nut M4 - block",
+     8.575,
+     [
+      -310.4,
+      -0.0,
+      -36.6
+     ]
+    ],
+    [
+     "h-BN target mount (e) / Threaded stud M4x30",
+     "h-BN target mount (e) / Thin nut M4 - pipe end",
+     8.575,
+     [
+      -310.4,
+      -0.0,
+      -46.4
+     ]
+    ],
+    [
+     "h-BN target mount (e) / 04 Angle block",
+     "h-BN target mount (e) / Button screw M3x6 - top retainer 2",
+     11.19,
+     [
+      -318.5,
+      6.6,
+      -1.0
+     ]
+    ],
+    [
+     "h-BN target mount (e) / 04 Angle block",
+     "h-BN target mount (e) / Button screw M3x6 - top retainer 1",
+     11.19,
+     [
+      -314.4,
+      6.6,
+      -16.5
+     ]
+    ],
+    [
+     "h-BN target mount (e) / 04 Angle block",
+     "h-BN target mount (e) / Button screw M3x6 - strap east upper",
+     10.6,
+     [
+      -315.5,
+      5.5,
+      11.2
+     ]
+    ],
+    [
+     "h-BN target mount (e) / 04 Angle block",
+     "h-BN target mount (e) / Button screw M3x6 - strap east lower",
+     10.6,
+     [
+      -315.5,
+      -5.5,
+      11.2
+     ]
+    ],
+    [
+     "h-BN target mount (e) / 04 Angle block",
+     "h-BN target mount (e) / Button screw M3x6 - strap west upper",
+     10.6,
+     [
+      -305.6,
+      5.5,
+      -25.5
+     ]
+    ],
+    [
+     "h-BN target mount (e) / 04 Angle block",
+     "h-BN target mount (e) / Button screw M3x6 - strap west lower",
+     10.6,
+     [
+      -305.6,
+      -5.5,
+      -25.5
+     ]
+    ],
+    [
+     "h-BN target mount (e) / 04 Angle block",
+     "h-BN target mount (e) / Button screw M3x6 - bottom retainer 2",
+     11.19,
+     [
+      -318.5,
+      -6.6,
+      -1.0
+     ]
+    ],
+    [
+     "h-BN target mount (e) / 04 Angle block",
+     "h-BN target mount (e) / Button screw M3x6 - bottom retainer 1",
+     11.19,
+     [
+      -314.4,
+      -6.6,
+      -16.5
+     ]
+    ],
+    [
+     "h-BN target mount (e) / 04 Angle block",
+     "h-BN target mount (e) / Threaded stud M4x30",
+     37.31,
+     [
+      -310.4,
+      -0.0,
+      -31.1
+     ]
+    ],
+    [
+     "h-BN target mount (e) / 03 Pipe",
+     "h-BN target mount (e) / Threaded stud M4x30",
+     37.482,
+     [
+      -310.4,
+      -0.0,
+      -52.0
+     ]
+    ]
+   ],
+   "interference_probe_gate_vs_rest": [
+    [
+     "probe-gate-with-spindel:1 / Broached Hexagon Socket Button Head Cap Screw - Metric M3 x 0.5 x 4:2",
+     "Plasma-box-hayashi-aka-upgrade:1 / UNI 5931 M 3 x  30:1",
+     11.912,
+     [
+      -33.1,
+      36.1,
+      3.9
+     ]
+    ],
+    [
+     "probe-gate-with-spindel:1 / Broached Hexagon Socket Button Head Cap Screw - Metric M3 x 0.5 x 4:1",
+     "Plasma-box-hayashi-aka-upgrade:1 / UNI 5931 M 3 x  30:1",
+     11.913,
+     [
+      -33.1,
+      36.1,
+      -4.1
+     ]
+    ]
+   ],
+   "min_distance_to_probe": {
+    "O-ring seal (OringFixture)": 0.0,
+    "CF-70-Tee - bypass": 0.45,
+    "Gatevalve_70_pneumatic:1": 0.5,
+    "CF70-nipple-65mm:1": 2.5,
+    "ICF70_to_KF40:1": 2.5,
+    "Centring ring NW40 - O-ring seal": 3.0,
+    "Plasma-box-hayashi-aka-upgrade:1": 3.385,
+    "CF_152-70:1": 4.399,
+    "entrance-mesh-assembly:1": 6.157,
+    "NW40_clamp:1": 7.03,
+    "anode-on-flange:1": 7.61,
+    "probe-port-mesh-welded:1": 16.374,
+    "SS ISO 4762 M3 x 8:6": 23.61,
+    "SS ISO 4762 M3 x 8:3": 24.39,
+    "Cathode-Anode-70IC-flange-with-feeds:1": 27.919,
+    "cathode-box-on-a-flange:1": 31.39,
+    "Plasma-vacuum-vessel-152IC-cross:1": 33.0,
+    "SS ISO 4762 M3 x 8:1": 33.515,
+    "SS ISO 4762 M3 x 8:2": 33.538,
+    "SS ISO 4762 M3 x 8:8": 37.866,
+    "SS ISO 4762 M3 x 8:5": 37.895,
+    "SS ISO 4762 M3 x 8:4": 45.235,
+    "ICF70-KF40 adapter - bypass branch": 45.502,
+    "probe-gate-with-spindel:1": 49.902,
+    "SS ISO 4762 M3 x 8:7": 53.145,
+    "Clamp NW40 - bypass branch": 84.611,
+    "Short-Cage:1": 117.505,
+    "CathodeCage:1": 119.008,
+    "cf70_spacer:1": 138.337,
+    "CF150-gatevalve-assembly:1": 157.485,
+    "CF_152-70 reducer - far side": 235.742,
+    "cf70_hole_nipple spacer - far side": 254.415,
+    "ICF70 cross (Hayashi mini-vessel)": 267.222,
+    "ASSUMED ICF70 viewport - east port (beam window)": 295.734,
+    "ICF70-KF40 adapter - west port": 296.09,
+    "Clamp NW40 - west port": 304.665,
+    "Centring ring NW40 - west port": 312.96,
+    "h-BN target mount (e)": 313.934
+   },
+   "oring_x": 500.015,
+   "main_pipe_x": [
+    157.46,
+    857.46
+   ],
+   "oring_on_pipe_local": 342.555,
+   "hole_flange_to_seal_min_distance": 324.004,
+   "hole_flange_x": [
+    845.928,
+    858.628
+   ],
+   "seal_x": [
+    445.827,
+    521.924
+   ],
+   "probe_front_x": 16.96
+  },
+  "PLD": {
+   "unhealthy": [],
+   "palp_origin_x": -149.742,
+   "membrane_x": -283.892,
+   "leaves": {
+    "probe": 29,
+    "others": 340,
+    "new_static": 49
+   },
+   "interference_probe_vs_rest": [
+    [
+     "PALP probe / Prototype-PALP-34mm-main-pipe:1",
+     "O-ring seal (OringFixture) / Oring:1",
+     81.725,
+     [
+      500.0,
+      -0.0,
+      0.0
+     ]
+    ],
+    [
+     "PALP probe / Prototype-PALP-34mm-main-pipe:1",
+     "entrance-mesh-assembly:1 / plasma-box-probe-window-mesh-holder:2",
+     1005.31,
+     [
+      112.5,
+      -0.0,
+      -0.0
+     ]
+    ],
+    [
+     "PALP probe / Prototype-PALP-34mm-main-pipe:1",
+     "entrance-mesh-assembly:1 / plasma-box-probe-window-mesh-holder:1",
+     1005.31,
+     [
+      37.5,
+      -0.0,
+      -0.0
+     ]
+    ]
+   ],
+   "interference_new_static_vs_rest": [],
+   "interference_new_static_among_themselves": [
+    [
+     "CF-70-Tee - bypass",
+     "ICF70-KF40 adapter - bypass branch",
+     "error",
+     "(-2147352567, 'Exception occurred.', (None, None, None, 0, N"
+    ],
+    [
+     "Clamp NW40 - bypass branch / Clamp NW40 - bypass branch",
+     "ICF70-KF40 adapter - bypass branch / ICF70-KF40 adapter - bypass branch",
+     112.966,
+     [
+      334.3,
+      90.3,
+      52.2
+     ]
+    ],
+    [
+     "Clamp NW40 - west port / Clamp NW40 - west port",
+     "ICF70-KF40 adapter - west port / ICF70-KF40 adapter - west port",
+     112.966,
+     [
+      -310.4,
+      -0.0,
+      -102.1
+     ]
+    ],
+    [
+     "Clamp NW40 - west port / Clamp NW40 - west port",
+     "h-BN target mount (e) / 02 KF40 blank",
+     74.84,
+     [
+      -310.4,
+      -0.0,
+      -112.6
+     ]
+    ],
+    [
+     "ICF70_to_KF40:1 / ICF70_to_KF40:1",
+     "NW40_clamp:1 / NW40_clamp:1",
+     112.966,
+     [
+      438.6,
+      0.0,
+      -0.0
+     ]
+    ],
+    [
+     "NW40_clamp:1 / NW40_clamp:1",
+     "O-ring seal (OringFixture) / KF40_welding_part:1",
+     124.455,
+     [
+      449.2,
+      0.0,
+      -0.1
+     ]
+    ],
+    [
+     "O-ring seal (OringFixture) / OringNut:1",
+     "O-ring seal (OringFixture) / OringM5Wrench:6",
+     3.167,
+     [
+      483.3,
+      0.0,
+      -21.2
+     ]
+    ],
+    [
+     "O-ring seal (OringFixture) / OringNut:1",
+     "O-ring seal (OringFixture) / OringM5Wrench:5",
+     3.163,
+     [
+      483.3,
+      -18.3,
+      10.6
+     ]
+    ],
+    [
+     "O-ring seal (OringFixture) / OringNut:1",
+     "O-ring seal (OringFixture) / OringM5Wrench:4",
+     3.163,
+     [
+      483.3,
+      18.3,
+      10.6
+     ]
+    ],
+    [
+     "O-ring seal (OringFixture) / OringNut:1",
+     "O-ring seal (OringFixture) / OringPressingRing:1",
+     626.961,
+     [
+      507.2,
+      -0.0,
+      -0.0
+     ]
+    ],
+    [
+     "h-BN target mount (e) / Threaded stud M4x30",
+     "h-BN target mount (e) / Thin nut M4 - block",
+     8.575,
+     [
+      -310.4,
+      -0.0,
+      -36.6
+     ]
+    ],
+    [
+     "h-BN target mount (e) / Threaded stud M4x30",
+     "h-BN target mount (e) / Thin nut M4 - pipe end",
+     8.575,
+     [
+      -310.4,
+      -0.0,
+      -46.4
+     ]
+    ],
+    [
+     "h-BN target mount (e) / 04 Angle block",
+     "h-BN target mount (e) / Button screw M3x6 - top retainer 2",
+     11.19,
+     [
+      -318.5,
+      6.6,
+      -1.0
+     ]
+    ],
+    [
+     "h-BN target mount (e) / 04 Angle block",
+     "h-BN target mount (e) / Button screw M3x6 - top retainer 1",
+     11.19,
+     [
+      -314.4,
+      6.6,
+      -16.5
+     ]
+    ],
+    [
+     "h-BN target mount (e) / 04 Angle block",
+     "h-BN target mount (e) / Button screw M3x6 - strap east upper",
+     10.6,
+     [
+      -315.5,
+      5.5,
+      11.2
+     ]
+    ],
+    [
+     "h-BN target mount (e) / 04 Angle block",
+     "h-BN target mount (e) / Button screw M3x6 - strap east lower",
+     10.6,
+     [
+      -315.5,
+      -5.5,
+      11.2
+     ]
+    ],
+    [
+     "h-BN target mount (e) / 04 Angle block",
+     "h-BN target mount (e) / Button screw M3x6 - strap west upper",
+     10.6,
+     [
+      -305.6,
+      5.5,
+      -25.5
+     ]
+    ],
+    [
+     "h-BN target mount (e) / 04 Angle block",
+     "h-BN target mount (e) / Button screw M3x6 - strap west lower",
+     10.6,
+     [
+      -305.6,
+      -5.5,
+      -25.5
+     ]
+    ],
+    [
+     "h-BN target mount (e) / 04 Angle block",
+     "h-BN target mount (e) / Button screw M3x6 - bottom retainer 2",
+     11.19,
+     [
+      -318.5,
+      -6.6,
+      -1.0
+     ]
+    ],
+    [
+     "h-BN target mount (e) / 04 Angle block",
+     "h-BN target mount (e) / Button screw M3x6 - bottom retainer 1",
+     11.19,
+     [
+      -314.4,
+      -6.6,
+      -16.5
+     ]
+    ],
+    [
+     "h-BN target mount (e) / 04 Angle block",
+     "h-BN target mount (e) / Threaded stud M4x30",
+     37.31,
+     [
+      -310.4,
+      -0.0,
+      -31.1
+     ]
+    ],
+    [
+     "h-BN target mount (e) / 03 Pipe",
+     "h-BN target mount (e) / Threaded stud M4x30",
+     37.482,
+     [
+      -310.4,
+      -0.0,
+      -52.0
+     ]
+    ]
+   ],
+   "interference_probe_gate_vs_rest": [
+    [
+     "probe-gate-with-spindel:1 / Broached Hexagon Socket Button Head Cap Screw - Metric M3 x 0.5 x 4:2",
+     "Plasma-box-hayashi-aka-upgrade:1 / UNI 5931 M 3 x  30:1",
+     11.899,
+     [
+      -32.7,
+      36.2,
+      3.9
+     ]
+    ],
+    [
+     "probe-gate-with-spindel:1 / Broached Hexagon Socket Button Head Cap Screw - Metric M3 x 0.5 x 4:1",
+     "Plasma-box-hayashi-aka-upgrade:1 / UNI 5931 M 3 x  30:1",
+     11.899,
+     [
+      -32.7,
+      36.2,
+      -4.1
+     ]
+    ]
+   ],
+   "min_distance_to_probe": {
+    "O-ring seal (OringFixture)": 0.0,
+    "CF-70-Tee - bypass": 0.45,
+    "Gatevalve_70_pneumatic:1": 0.5,
+    "ICF70 cross (Hayashi mini-vessel)": 1.5,
+    "Plasma-box-hayashi-aka-upgrade:1": 1.962,
+    "CF_152-70:1": 2.05,
+    "CF70-nipple-65mm:1": 2.5,
+    "ICF70_to_KF40:1": 2.5,
+    "Centring ring NW40 - O-ring seal": 3.0,
+    "CF_152-70 reducer - far side": 3.05,
+    "cf70_hole_nipple spacer - far side": 3.5,
+    "anode-on-flange:1": 3.91,
+    "entrance-mesh-assembly:1": 5.076,
+    "NW40_clamp:1": 7.03,
+    "h-BN target mount (e)": 12.674,
+    "probe-gate-with-spindel:1": 15.253,
+    "probe-port-mesh-welded:1": 15.319,
+    "SS ISO 4762 M3 x 8:6": 23.11,
+    "SS ISO 4762 M3 x 8:7": 23.11,
+    "SS ISO 4762 M3 x 8:3": 23.89,
+    "SS ISO 4762 M3 x 8:4": 23.89,
+    "Cathode-Anode-70IC-flange-with-feeds:1": 26.537,
+    "SS ISO 4762 M3 x 8:1": 29.072,
+    "SS ISO 4762 M3 x 8:2": 29.072,
+    "cathode-box-on-a-flange:1": 30.89,
+    "Plasma-vacuum-vessel-152IC-cross:1": 32.5,
+    "CF150-gatevalve-assembly:1": 33.0,
+    "SS ISO 4762 M3 x 8:5": 33.575,
+    "SS ISO 4762 M3 x 8:8": 33.575,
+    "ASSUMED ICF70 viewport - east port (beam window)": 43.8,
+    "ICF70-KF40 adapter - west port": 43.819,
+    "ICF70-KF40 adapter - bypass branch": 45.502,
+    "Clamp NW40 - west port": 82.917,
+    "Clamp NW40 - bypass branch": 84.611,
+    "Centring ring NW40 - west port": 86.917,
+    "Short-Cage:1": 117.005,
+    "CathodeCage:1": 118.508,
+    "cf70_spacer:1": 137.837
+   },
+   "oring_x": 500.015,
+   "main_pipe_x": [
+    -149.742,
+    550.258
+   ],
+   "oring_on_pipe_local": 649.757,
+   "hole_flange_to_seal_min_distance": 16.802,
+   "hole_flange_x": [
+    538.726,
+    551.426
+   ],
+   "seal_x": [
+    445.827,
+    521.924
+   ],
+   "probe_front_x": -290.242
+  }
+ },
+ "missing_refs": [],
+ "opened_dirty": false,
+ "positional_reps": [
+  "[Primary]",
+  "PDP",
+  "PLD"
+ ]
+}

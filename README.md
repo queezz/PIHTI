@@ -33,6 +33,13 @@ seals. Includes test geometries for overhang/cone printability checks.
 `TMP-PT-50/` — adapter hardware between a turbomolecular pump (VF65 port) and
 ICF-114 flanges.
 
+### Thesis configurations
+
+`thesis-configurations/` — one named assembly per student thesis, composed from the
+installed line: `PIHTI-Suzuki-B4-2026.iam` (PALP at PDP and PLD, ICF70 cross with h-BN
+target mount (e)); Kawabata's and Mizuno's M2 assemblies follow. Its README lists
+each assembly, its positional representations, checks, open points and parts.
+
 ### Probes and diagnostics
 
 `Kawabata Probe Mods/screen-membrane/` — Kawabata's received screen-membrane
