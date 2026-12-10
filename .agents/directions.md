@@ -7,9 +7,10 @@ session evidence in `log/`.
 
 - Build `PIHTI-Mizuno-M2-2026.iam` (bellows stage with the 1300 mm pipe;
   Growth, Measurement and Retracted poses) on the same base as Suzuki's.
-- Open for the owner: the probe-window plates the PALP crosses, the bypass tee
-  position on a bellows-free line, the 12.7 spacer before the ICF70 cross,
-  and a real viewport model. Details in `thesis-configurations/README.md`.
+- Open for the owner: a real ICF70 viewport model, what closes the vessel's
+  North port, and whether the CF150 gate valve returns (then a 65 mm nipple or
+  a CF34 extension of at least 39.5 mm). Details in
+  `thesis-configurations/README.md`.
 
 ## h-BN target mount (e)
 

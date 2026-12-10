@@ -1,10 +1,8 @@
 # Suzuki B4 thesis assembly
 
-**Pending — probe window plates.** The PALP crosses the solid `probe-window` bodies of both `plasma-box-probe-window-mesh-holder` parts in PDP and PLD, with the same volumes as in the owner's Permeation model state. Is there a real mesh across the window?
+**Pending — viewports and vessel ports.** No ICF70 viewport model exists; `icf70-viewport-assumed.ipt` stands in on the cross's South side port and West port. In CAD the vessel's North and top ports are open.
 
-**Pending — bypass tee.** On the installed line the CF-70 bypass tee rides on the bellows stage. In the bellows-free assembly it sits straight on the GV70, the only order found that still reaches PLD (16.80 to spare). The owner should confirm.
-
-**Pending — far side.** The ICF70 cross comes from git-ignored staging and the 12.7 spacer from Hayashi's build (unconfirmed). The east viewport is an assumed envelope and the gaskets are not modelled.
+**Pending — ICF70 cross.** The cross is Hayashi's `mini-vessel.iam` from git-ignored staging. CF gaskets are not modelled.
 
 ## Goal
 
@@ -24,7 +22,8 @@ The parent session asked for queezz's rule of 10 December: one named assembly pe
 
 ## Changed paths
 
-- `thesis-configurations/` — `PIHTI-Suzuki-B4-2026.iam`, `icf70-viewport-assumed.ipt`, their sidecars, `README.md`, `PIHTI-Suzuki-B4-2026-checks.json`
+- `thesis-configurations/` — `PIHTI-Suzuki-B4-2026.iam`, `PIHTI-Kawabata-M2-2026.iam`, `icf70-viewport-assumed.ipt`, their sidecars, `README.md` and the two checks files
+- `hbn-target-mount/README.md` and the station and mount sidecars — room compass
 - `INDEX.md`, `README.md`, `README_SHORT.md`, `.agents/REPOSITORY_MAP.md` — inventory entries
 - `.agents/CHANGELOG.md`, `.agents/directions.md`, this log
 - STEP mirror (outside git): `thesis-configurations/PIHTI-Suzuki-B4-2026.iam.step`, `…iam.step-positional/PDP.step`, `PLD.step`, `icf70-viewport-assumed.ipt.step`
@@ -45,6 +44,19 @@ The parent session asked for queezz's rule of 10 December: one named assembly pe
 `PIHTI-Kawabata-M2-2026.iam` is built by the same composition on a fresh copy of the installed assembly. Kawabata asked for the probe side without the tee. I kept the tee so the two bellows-free assemblies describe the same line, and told the Kawabata session; `compose(tee=False)` gives the variant without it. Mount (e) and the viewport are left out. The head `kawabata-screen-membrane.iam` sits on the PALP tip flange with its membrane against the flange face. It is located by the membrane face, its cylinder axis, and an angle constraint for roll; a flush constraint for roll over-constrained the head's 57.7206 axis height. The membrane plane is the foil's plasma-side face, 1.0 in front of the tip flange, at +23.31 in PDP.
 
 Checks: 51 constraints, the stale hinge suppressed, all others healthy. No new interference. The head clears the plasma box by 2.92 and the hidden anode by 3.91. Fully inserted, the membrane would reach −300.54. STEP copies: `PIHTI-Kawabata-M2-2026.iam.step` and `.step-positional/PDP.step`.
+
+## Rebuild to the current rig (same day)
+
+The owner answered the open points through the Dochi-Suzuki session, and then directly:
+
+- Bypass tee: "Yes, on the GV70". It stays straight on the GV70.
+- Spacer: "What spacer???", "Now we have a single proper part". The 12.7 part was a loose `cf70_hole_nipple:1` in Hayashi's `experimental_setup.iam`, a second flange in front of the cross's own port flange. It is out of the thesis assemblies. Hayashi's model is left as it is ("there might've been one. Not anymore.").
+- Mesh: "Mesh gate? Yes." The solid `probe-window` bodies in the mesh-holder part are hidden construction bodies; the visible rings clear the PALP by 6.16 (PDP) and 5.08 (PLD). Inventor's interference analysis counts hidden bodies, its minimum distance does not.
+- Orientation: queezz in this session: the room is C cluster, building 24, B wing, North at the top of the Top view. So +x East, −z North, +z South. The side ports are interchangeable ("Either side works"); mount (e) stays North, the beam window South. Station and thesis notes relabelled; the old station compass ("north" probe, "east" beam) was turned 90°.
+- Rig: photographs of 10 December show no CF150 gate valve (the cross bolted to `CF_152-70` on the vessel's West port) and the 114 mm nipple on the East. Both assemblies were rebuilt from fresh copies of the installed assembly to that rig. The owner wants the CF150 valve back eventually; numbers for it are in the folder README.
+- Figure review (Dochi-Suzuki): the assumed viewport had stray lumps in its bore. `p2()` takes millimetres; the bolt circle was entered in centimetres, so the six circles landed 2.9 mm from the axis as extra regions. The part was regenerated with a separate hole cut (33,840 mm³ flange, two STEP solids). A centring ring now sits in the bypass KF40 joint, with its roll left free; a roll flush over-constrained it and stalled the solve.
+
+Composition notes: the GV70 keeps its installed 1.6° roll through a measured angle constraint, and the adapter-to-GV70 joint is deleted before the shift (setting the adapter transform otherwise re-solved the joint and tilted the valve). Checks: Suzuki 71 constraints, Kawabata 53, all healthy apart from the suppressed hinge; no new interference. PDP +23.31, PLD −188.59, 63.10 in hand (deepest −251.69); O-ring 391.56 onto the pipe at PDP.
 
 ## Next steps
 

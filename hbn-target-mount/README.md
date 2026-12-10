@@ -1,6 +1,6 @@
 # h-BN target mount (e)
 
-Removable holder for a 30 × 17.5 × 5 h-BN slab in the ICF70 diagnostic cross. It enters through the west port on a KF40 blank and sets the slab face at 15° to the beam.
+Removable holder for a 30 × 17.5 × 5 h-BN slab in the ICF70 diagnostic cross. It enters through one side port of the cross on a KF40 blank, with the beam window on the opposite side port, and sets the slab face at 15° to the beam. In the room the probe comes from East and the in-line far port faces West. The thesis assemblies put the mount on the North side port and the beam window on the South; the students may swap the two.
 
 ## Read first
 
@@ -8,7 +8,7 @@ Removable holder for a 30 × 17.5 × 5 h-BN slab in the ICF70 diagnostic cross. 
 
 **Two retainers (owner, 10 December).** Retainer 06 is now two off, the same part on the block's bottom and top faces, caging the slab in z. The slab is cut to 30 × 17.5 ±0.1 × 5 and stands on the bottom retainer with 0.5 nominal play under the top one (0.2–0.8 with the block at 18 ±0.2). The straps hold the face, so the play does not move T. The block's retainer holes are threaded M3 × 6 from both faces of the Ø2.5 through drill.
 
-**Pending — bore.** The narrowest real opening (reducer, gasket, cross arm) is not measured. The mount needs r 15.38 about the port axis, set by the east retainer-screw heads (top and bottom alike). That leaves 2.62 per side in the Ø36 CAD cross bore and 4.12 in the Ø39 adapter bore.
+**Pending — bore.** The narrowest real opening (reducer, gasket, cross arm) is not measured. The mount needs r 15.38 about the port axis, set by the beam-side retainer-screw heads (top and bottom alike). That leaves 2.62 per side in the Ø36 CAD cross bore and 4.12 in the Ø39 adapter bore.
 
 | Check | View | Datum | Result |
 | --- | --- | --- | --- |
@@ -37,8 +37,8 @@ Bought hardware comes from `ContentCenter/Fastners/` (`M4x30-threaded-stud.ipt`,
 
 ## Pose
 
-- Station frame: origin at the cross centre, +x east to the beam window, +y north to the PALP probe, +z up.
-- The mount frame starts at the blank's sealing face and is parallel to the station frame. The sealing face is 109.32 west of the cross centre: cross 60.3, adapter 45.21, ring 3.81.
+- Station frame: origin at the cross centre, +x toward the beam window, +y toward the PALP probe (East in the room), +z up. These axes replace the earlier compass names ("east" beam, "north" probe, "west" mount), which were turned 90° from the room.
+- The mount frame starts at the blank's sealing face and is parallel to the station frame. The sealing face is 109.32 from the cross centre on the mount side: cross 60.3, adapter 45.21, ring 3.81.
 - T, the slab face centre, is 102.85 from the sealing face, at station (−6.47, 2.4, 0). The beam line runs at y 2.4, z 0. T is 25 from the membrane along the face normal; the membrane plane is y 26.55.
 - Depth is set to 73.8 ±0.4 from the sealing face to the block's back face. Roll is set by eye through the window at installation.
 

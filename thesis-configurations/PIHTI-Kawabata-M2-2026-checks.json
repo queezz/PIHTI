@@ -1,31 +1,32 @@
 {
- "about": "PIHTI-Kawabata-M2-2026.iam checks, 2026-12-10, through Inventor COM in the PDP representation. Lengths in mm in the vessel frame: origin plasma-vessel centre, +x toward the probe, +y up. Same line as PIHTI-Suzuki-B4-2026 (see its checks file for the layout and the pre-existing overlaps).",
- "membrane": {
-  "convention": "plasma-side face of kawabata-membrane.ipt (modelled 1.0 thick), 1.0 in front of the PALP tip-flange face; the screen carrier, ceramics and screws reach 28.67 further, to x -4.36 at PDP",
-  "PDP": 23.31,
-  "deepest_before_rear_flange_meets_seal": -300.54,
-  "cross_centre": -310.44
+ "about": "PIHTI-Kawabata-M2-2026.iam checks, 2026-12-10, through Inventor COM in the PDP representation. Lengths in mm; same rig as PIHTI-Suzuki-B4-2026 (see its checks file for the pre-existing overlaps).",
+ "layout": {
+  "frame": "vessel frame of the installed line: origin plasma-vessel centre, +x East (probe side), +y up, +z South, -z North",
+  "east": "CF_152-70 135.00-154.84 | CF70 nipple 114 154.84-268.84 | GV70 to 320.84 | CF-70-Tee 320.84-445.81 (side port axis x 383.33, direction (0, 0.866, 0.5), KF face of the bypass adapter 107.70 from the axis) | ICF70_to_KF40 KF face 491.02 | NW40 ring + clamp | O-ring seal KF face 494.83, O-ring 549.02, rear end 570.92",
+  "west": "vessel West port -135.00 | CF_152-70 -135.00..-154.84 | ICF70 cross -154.84..-275.44, centre -215.14 (no CF150 gate valve, no spacer)",
+  "hidden_probe_window_bodies": "each plasma-box-probe-window-mesh-holder has a hidden construction body 'probe-window' (44 x 54 x 5) that the interference analysis counts; the visible rings clear the PALP by 6.16 (PDP) and 5.08 (PLD)",
+  "cross_ports": "all open except the East (vessel) port"
  },
- "seal": {
-  "oring_x": 500.02,
-  "oring_on_pipe_from_pipe_front_PDP": 342.71,
-  "seal_rear_end": 521.92
+ "membrane": {
+  "convention": "plasma-side face of kawabata-membrane.ipt (modelled 1.0 thick), 1.0 in front of the PALP tip-flange face; 'membrane_x' in reps below uses the PALP tip + 1.15 convention",
+  "PDP": 23.31,
+  "deepest": -251.54,
+  "head_front_PDP": -4.36
  },
  "head_clearance_PDP": {
   "plasma_box": 2.92,
-  "anode_on_flange_hidden": 3.91,
-  "interference": "none"
+  "anode_on_flange_hidden": 3.91
  },
  "file": "thesis-configurations/PIHTI-Kawabata-M2-2026.iam",
  "reps": {
   "PDP": {
    "unhealthy": [],
    "palp_origin_x": 157.31,
-   "membrane_x": 23.31,
+   "membrane_x": 23.16,
    "leaves": {
     "probe": 40,
-    "others": 317,
-    "new_static": 26
+    "others": 314,
+    "new_static": 32
    },
    "interference_probe_vs_rest": [
     [
@@ -73,7 +74,7 @@
      "O-ring seal (OringFixture) / Oring:1",
      81.725,
      [
-      500.0,
+      549.0,
       -0.0,
       0.0
      ]
@@ -112,7 +113,7 @@
      "ICF70-KF40 adapter - bypass branch / ICF70-KF40 adapter - bypass branch",
      112.966,
      [
-      334.3,
+      383.3,
       90.3,
       52.2
      ]
@@ -122,7 +123,7 @@
      "NW40_clamp:1 / NW40_clamp:1",
      112.966,
      [
-      438.6,
+      487.6,
       0.0,
       -0.0
      ]
@@ -132,9 +133,49 @@
      "O-ring seal (OringFixture) / KF40_welding_part:1",
      124.455,
      [
-      449.2,
+      498.2,
       0.0,
       -0.1
+     ]
+    ],
+    [
+     "CF70 nipple 114 mm - probe side (as in Permeation) / CF70_nipple_Membrane:1",
+     "CF70 nipple 114 mm - probe side (as in Permeation) / cf70_hole_nipple:2",
+     2970.662,
+     [
+      261.9,
+      -0.0,
+      -0.0
+     ]
+    ],
+    [
+     "CF70 nipple 114 mm - probe side (as in Permeation) / CF70_nipple_Membrane:1",
+     "CF70 nipple 114 mm - probe side (as in Permeation) / cf70_hole_nipple:1",
+     2970.662,
+     [
+      161.8,
+      -0.0,
+      -0.0
+     ]
+    ],
+    [
+     "Gatevalve_70_pneumatic:1 / CF70-gate-valve-pneumatic:1",
+     "Gatevalve_70_pneumatic:1 / CF70-gate-valve-flange:1",
+     165.556,
+     [
+      310.6,
+      -0.0,
+      0.0
+     ]
+    ],
+    [
+     "Gatevalve_70_pneumatic:1 / CF70-gate-valve-flange:2",
+     "Gatevalve_70_pneumatic:1 / CF70-gate-valve-pneumatic:1",
+     165.556,
+     [
+      279.1,
+      0.0,
+      0.0
      ]
     ],
     [
@@ -142,7 +183,7 @@
      "O-ring seal (OringFixture) / OringM5Wrench:6",
      3.167,
      [
-      483.3,
+      532.3,
       0.0,
       -21.2
      ]
@@ -152,7 +193,7 @@
      "O-ring seal (OringFixture) / OringM5Wrench:5",
      3.163,
      [
-      483.3,
+      532.3,
       -18.3,
       10.6
      ]
@@ -162,7 +203,7 @@
      "O-ring seal (OringFixture) / OringM5Wrench:4",
      3.163,
      [
-      483.3,
+      532.3,
       18.3,
       10.6
      ]
@@ -172,8 +213,8 @@
      "O-ring seal (OringFixture) / OringPressingRing:1",
      626.961,
      [
-      507.2,
-      -0.0,
+      556.2,
+      0.0,
       -0.0
      ]
     ]
@@ -204,8 +245,8 @@
     "O-ring seal (OringFixture)": 0.0,
     "CF-70-Tee - bypass": 0.45,
     "Gatevalve_70_pneumatic:1": 0.5,
-    "CF70-nipple-65mm:1": 2.5,
     "ICF70_to_KF40:1": 2.5,
+    "CF70 nipple 114 mm - probe side (as in Permeation)": 2.5,
     "Plasma-box-hayashi-aka-upgrade:1": 2.923,
     "Centring ring NW40 - O-ring seal": 3.0,
     "anode-on-flange:1": 3.91,
@@ -227,28 +268,27 @@
     "SS ISO 4762 M3 x 8:7": 38.033,
     "ICF70-KF40 adapter - bypass branch": 45.502,
     "Clamp NW40 - bypass branch": 84.611,
+    "Centring ring NW40 - bypass branch": 88.601,
     "Short-Cage:1": 117.505,
     "CathodeCage:1": 119.008,
-    "CF150-gatevalve-assembly:1": 136.895,
+    "CF_152-70 reducer - far side": 131.847,
     "cf70_spacer:1": 137.837,
-    "CF_152-70 reducer - far side": 214.433,
-    "cf70_hole_nipple spacer - far side": 233.107,
-    "ICF70 cross (Hayashi mini-vessel)": 245.934
+    "ICF70 cross (Hayashi mini-vessel)": 150.731
    },
-   "oring_x": 500.015,
+   "oring_x": 549.015,
    "main_pipe_x": [
     157.31,
     857.31
    ],
-   "oring_on_pipe_local": 342.705,
-   "hole_flange_to_seal_min_distance": 323.854,
+   "oring_on_pipe_local": 391.705,
+   "hole_flange_to_seal_min_distance": 274.854,
    "hole_flange_x": [
     845.778,
     858.478
    ],
    "seal_x": [
-    445.827,
-    521.924
+    494.827,
+    570.924
    ],
    "probe_front_x": -4.358
   }
