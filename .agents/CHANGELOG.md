@@ -13,7 +13,8 @@ remains authoritative for exact file changes.
   part faces. Added a shared NW40 blank, an M4 × 30 stud and an M4 thin nut
   to `ContentCenter/`. The beam check found the strap-screw heads clipping the
   end of the scan at t1.5; strap 05 and retainer 06 are now t1.0, which clears
-  it with both head models.
+  it with both head models. Retainer 06 is two off, on both block faces, and
+  the slab is 30 × 17.5 × 5 (renamed `hbn-slab-30x17.5x5.ipt`).
 
 ## 2026-12-03
 

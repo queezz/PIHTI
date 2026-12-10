@@ -1,31 +1,33 @@
 # h-BN target mount (e)
 
-Removable holder for a 30 × 18 × 5 h-BN slab in the ICF70 diagnostic cross. It enters through the west port on a KF40 blank and sets the slab face at 15° to the beam.
+Removable holder for a 30 × 17.5 × 5 h-BN slab in the ICF70 diagnostic cross. It enters through the west port on a KF40 blank and sets the slab face at 15° to the beam.
 
 ## Read first
 
 **Resolved — the beam now clears the scan end.** Strap 05 and retainer 06 are t1.0 (were t1.5; decided 10 December from the beam table). With the strap resting on the slab corner and the block shoulder, the beam is clean to u 8.05 (domed ISO 7380 head) or u 6.9 (the pihti-cad `M3x6-BHCS` head) at the head rows z ±5.5, and to u 8.4 at z = 0. The scan needs u 6.5. At t1.5 these were 6.2 / 5.05 and 6.55.
 
-**Pending — bore.** The narrowest real opening (reducer, gasket, cross arm) is not measured. The mount needs r 15.38 about the port axis, set by the east retainer-screw head. That leaves 2.62 per side in the Ø36 CAD cross bore and 4.12 in the Ø39 adapter bore.
+**Two retainers (owner, 10 December).** Retainer 06 is now two off, the same part on the block's bottom and top faces, caging the slab in z. The slab is cut to 30 × 17.5 ±0.1 × 5 and stands on the bottom retainer with 0.5 nominal play under the top one (0.2–0.8 with the block at 18 ±0.2). The straps hold the face, so the play does not move T. The block's retainer holes are threaded M3 × 6 from both faces of the Ø2.5 through drill.
+
+**Pending — bore.** The narrowest real opening (reducer, gasket, cross arm) is not measured. The mount needs r 15.38 about the port axis, set by the east retainer-screw heads (top and bottom alike). That leaves 2.62 per side in the Ø36 CAD cross bore and 4.12 in the Ø39 adapter bore.
 
 | Check | View | Datum | Result |
 | --- | --- | --- | --- |
 | Narrowest bore, reducer → gasket → cross arm | sheet 01 section A-A | port axis | Ø |
 | Received M3 button screw head: dk, k | — | head seat | dk  / k |
 
-Still open, kept as drawn: pocket depth 2.5; stud M4 × 30 (or × 35); slab 30 × 18.
+Still open, kept as drawn: pocket depth 2.5; stud M4 × 30 (or × 35).
 
 ## Files
 
 | File | Content |
 | --- | --- |
-| `hbn-mount.iam` | 01 target mount assembly: blank, pipe, stud and two thin nuts, angle block, retainer, two straps, slab and six button screws |
+| `hbn-mount.iam` | 01 target mount assembly: blank, pipe, stud and two thin nuts, angle block, two retainers, two straps, slab and eight button screws |
 | `hbn-mount-kf40-blank.ipt` | 02 bought ISO-KF NW40 blank with the Ø6 locating pocket, derived from `ContentCenter/NW/NW40-blank.ipt` |
 | `hbn-mount-pipe.ipt` | 03 pipe Ø6 × 1.5, 64.3 long, tacked into the pocket |
 | `hbn-mount-angle-block.ipt` | 04 wire-cut A6061-T6 angle block, 18 thick |
 | `hbn-mount-strap.ipt` | 05 strap, SUS304 t1.0, two off |
-| `hbn-mount-retainer.ipt` | 06 retainer under the slab, SUS304 t1.0 |
-| `hbn-slab-30x18x5.ipt` | the slab, cut from an As One BN-□30-5 plate |
+| `hbn-mount-retainer.ipt` | 06 retainer, SUS304 t1.0, two off: one on each block face, above and below the slab |
+| `hbn-slab-30x17.5x5.ipt` | the slab, 30 × 17.5 × 5, cut from an As One BN-□30-5 plate |
 | `hbn-mount-icf70-station.iam` | fit check: cross, ICF70–KF40 adapter, centring ring, clamp, mount, PALP probe and an assumed membrane clamp flange |
 | `hbn-mount-checks.json` | interference, clearance and beam results of the fit check |
 | `HBN-mount-A4-JIS.idw` | shop drawing, sheets 01–06; PDF in `Drawings-PDFs/HBN-mount-A4-JIS.pdf` |

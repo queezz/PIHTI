@@ -15,9 +15,17 @@ at z = 0. Rejected alternatives: screws at u 20 (a 0.67 ligament outside the
 Ø3.4 hole on the 9.4 strap), shoulder step −0.8 and M2.5 heads (neither
 clears 6.5 with the pihti-cad head).
 
+**Two retainers (owner, same day).** Retainer 06 is two off, the same part
+on the block's bottom and top faces, caging the slab in z. The slab is
+30 × 17.5 ±0.1 × 5 and stands on the bottom retainer with 0.5 nominal play
+under the top one (0.2–0.8 for the block at 18 ±0.2). The beam numbers do
+not change. 0 of 700 rays from scan spots to the Ø15 membrane aperture touch
+any mount part. The top retainer and its screws come 5.42 and 5.03 from the
+cross, the same as the bottom pair.
+
 **Pending — bore.** The real narrowest opening (reducer, gasket, cross arm)
 is not measured. The mount envelope is r 15.38 about the port axis, set by
-the east retainer-screw head: 2.62 per side in the CAD cross bore Ø36, 4.12
+the east retainer-screw heads (top and bottom alike): 2.62 per side in the CAD cross bore Ø36, 4.12
 in the Ø39 adapter bore. The first report gave r 15.75 and blamed a strap
 screw. The radius was right for t1.5 but came from the same retainer screw:
 the check script had misfiled the retainer, its screws and the slab under
@@ -25,7 +33,7 @@ strap-screw labels. Moving the t1.0 retainer side back 0.5 reproduces
 15.752 exactly.
 
 **Pending — open values kept as drawn:** pocket depth 2.5; stud M4 × 30
-(× 35 open); slab 30 × 18.
+(× 35 open).
 
 ## Check for Kuzmin
 
@@ -50,6 +58,28 @@ strap-screw labels. Moving the t1.0 retainer side back 0.5 reproduces
   thickness and re-export byte-identical.
 - Screw engagement: strap screws M3 × 6 through t1.0 about 4.75 of 6 thread
   (was 4.25); retainer screws 5.0 (was 4.5).
+
+## Revision to two retainers (same day)
+
+- `hbn-slab-30x18x5.ipt`: the extrude 18 → 17.5, symmetric about the
+  front-face centre; part number and description updated. Then renamed to
+  `hbn-slab-30x17.5x5.ipt` with `pihti-dedup rename --repair` (sidecar
+  moved, ledger entry `e38e2f024789479c`, `hbn-mount.iam` repointed through
+  Inventor).
+- `hbn-mount-angle-block.ipt`: a cosmetic M3x0.5 thread, 6 long, from the
+  top face on both retainer holes; the hole feature keeps its 6 from the
+  bottom. No new holes.
+- `hbn-mount.iam`: bottom retainer and screws renamed (`06 Retainer -
+  bottom`, `Button screw M3x6 - bottom retainer 1/2`); `06 Retainer - top`
+  added, its bottom face on the block's top face and both holes on the block
+  holes; two screws inserted from above. 40 constraints, all healthy. After
+  the slab edit, `Update2` left the slab mate stale (reported up to date
+  with a 0.25 gap); `Rebuild2` re-solved it: slab z −9.0 to 8.5, play to the
+  top retainer 0.50, top retainer 0.50 from both straps.
+- Drawing: sheet 01 parts table Retainer 2, Button screw 8, slab
+  30 × 17.5 × 5; callout "Button screw M3 × 6 (8)"; Kuzmin step 2 now
+  bottom retainer, slab, top retainer, then the straps. Sheet 04 retainer
+  holes "有効ねじ深さ 6（両側から）". Sheet 06 製作数量 2個 and its note.
 
 ## Goal
 
@@ -95,15 +125,16 @@ real models and the STEP mirror.
 
 Results are in [`hbn-mount-checks.json`](../../hbn-target-mount/hbn-mount-checks.json).
 
-- Mount assembly: 35 constraints, all healthy; no missing references. The
-  only interferences are modelled thread overlaps: stud in block 37.31 and
-  in pipe 37.48 mm³, strap screws 10.60 (9.44 at t1.5), retainer screws
-  11.19 (10.03), thin nuts 8.58 mm³ each.
+- Mount assembly (two retainers): 40 constraints, all healthy; no missing
+  references. The only interferences are modelled thread overlaps: stud in
+  block 37.31 and in pipe 37.48 mm³, strap screws 10.60 (9.44 at t1.5), the
+  four retainer screws 11.19 each (10.03), thin nuts 8.58 mm³ each.
 - Station (t1.0): no interference between the mount and the cross,
   adapter, ring or PALP probe, or between the PALP probe and the station.
   Closest approaches to the cross body: angle block 3.0 (unchanged, the
   closest), west strap 4.63 (4.30 at t1.5), retainer screw 5.03 (4.59),
-  retainer 5.42 (5.09), west strap screws 5.60 (5.22), slab 7.02, east strap
+  retainer 5.42 (5.09), top retainer 5.42 and its screw 5.03 (second
+  retainer), west strap screws 5.60 (5.22), slab 7.02, east strap
   screws 8.15 (8.46: they drop 0.5 toward the south wall). PALP nipple 25.2
   from a west strap screw (24.7); assumed membrane clamp flange 12.7
   (12.2).
@@ -115,7 +146,12 @@ Results are in [`hbn-mount-checks.json`](../../hbn-target-mount/hbn-mount-checks
 - Beam: ray march from the east viewport onto the scan (u along the face,
   z −7…+7) with the CAD strap pose and two head shapes, plus pencil rays
   against the native solids of the STEP mirror copy; numbers above and in
-  the JSON, with the t1.5 results kept under `history_t1.5`.
+  the JSON, with earlier results under `history_t1.5` and
+  `history_one_retainer_t1.0_slab_18`. With two retainers and the 17.5
+  slab: unchanged (8.4 / 8.05 domed, 8.4 / 6.9 pihti-cad at z 0 / ±5.5;
+  pencil 9.0 / 7.66). Plume: 700 straight rays from 28 scan spots
+  (u −1…6.5, z −7…7) to the centre and rim of the Ø15 membrane aperture;
+  none touches a mount part.
 - IDW: six A4 sheets; title-block properties, views, labels and
   annotations checked on 110 dpi renders of the exported PDF after the last
   save. The drawing reopens clean: 6 references, none missing, no
@@ -130,7 +166,10 @@ Results are in [`hbn-mount-checks.json`](../../hbn-target-mount/hbn-mount-checks
   (1164 / 1166). The stale `BoronProbe_2026_non-bellows.iam` and missing
   `C25K22A4CU.iam` are pre-existing.
   After the t1.0 revision the strap, retainer, mount and station copies
-  were exported again; all current.
+  were exported again; after the two-retainer revision the block, slab,
+  mount and station. All current. The mirror still holds
+  `hbn-slab-30x18x5.ipt.step` from the first export; it has no source now
+  and the mirror ignores it, so I left it for the owner to delete.
 - Doctor: queue counts unchanged from the baseline (interrupted saves 1,
   missing files 2, ambiguous 14, generic 21; all pre-existing). Both new
   assembly pages list `Standard (mm).iam`, the template name Inventor embeds
@@ -178,6 +217,9 @@ uncommitted edits.
   arrow instead.
 - A failed run can leave the drawing loaded, dirty and with open
   transactions; abort them and `Close(True)` before the next run.
+- After editing a part while its assembly is closed, `Update2` on the
+  reopened assembly can leave a mate to the changed face unsolved while it
+  still reports up to date. `Rebuild2` re-solves it; measure a gap to check.
 - A drawing opened only to read curves goes dirty when its views re-solve
   against changed parts, and `Close(True)` then left it loaded. Saving it
   (nothing else had changed) and closing worked.
