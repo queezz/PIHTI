@@ -40,7 +40,13 @@ The parent session asked for queezz's rule of 10 December: one named assembly pe
 - STEP extents checked with OCP: PDP x up to 858.6, PLD up to 551.4.
 - Doctor: queues unchanged. The new page flags the template name `Standard (in).iam`, inherited: the installed assembly's page shows the same. Notes gate: the 2 pre-existing findings. ruff clean, `git diff --check` clean, pytest 545 passed.
 
+## Kawabata M2 (same day)
+
+`PIHTI-Kawabata-M2-2026.iam` is built by the same composition on a fresh copy of the installed assembly. Kawabata asked for the probe side without the tee. I kept the tee so the two bellows-free assemblies describe the same line, and told the Kawabata session; `compose(tee=False)` gives the variant without it. Mount (e) and the viewport are left out. The head `kawabata-screen-membrane.iam` sits on the PALP tip flange with its membrane against the flange face. It is located by the membrane face, its cylinder axis, and an angle constraint for roll; a flush constraint for roll over-constrained the head's 57.7206 axis height. The membrane plane is the foil's plasma-side face, 1.0 in front of the tip flange, at +23.31 in PDP.
+
+Checks: 51 constraints, the stale hinge suppressed, all others healthy. No new interference. The head clears the plasma box by 2.92 and the hidden anode by 3.91. Fully inserted, the membrane would reach −300.54. STEP copies: `PIHTI-Kawabata-M2-2026.iam.step` and `.step-positional/PDP.step`.
+
 ## Next steps
 
-- Kawabata's M2 and Mizuno's M2 assemblies on the same base. Both peers confirmed the names.
+- Mizuno's M2 assembly on the same base. The peer confirmed the name.
 - Owner: the probe-window plates, the tee position, the spacer, a real viewport, and gasket IDs against the Ø33 head.

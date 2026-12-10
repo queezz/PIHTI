@@ -5,10 +5,22 @@ One named Inventor assembly per student thesis: the PIHTI line as that thesis us
 | Assembly | Thesis | Status |
 |---|---|---|
 | `PIHTI-Suzuki-B4-2026.iam` | Suzuki, B4: PALP probe at the plasma box and at the ICF70 cross, h-BN target mount (e) | built 2026-12-10; positional representations PDP and PLD |
-| `PIHTI-Kawabata-M2-2026.iam` | Kawabata, M2: PALP with the Ni screen-membrane head | requested 2026-12-10 |
+| `PIHTI-Kawabata-M2-2026.iam` | Kawabata, M2: PALP with the Ni screen-membrane head | built 2026-12-10; positional representation PDP |
 | `PIHTI-Mizuno-M2-2026.iam` | Mizuno, M2: MonotaRO bellows stage with the 1300 mm pipe | requested 2026-12-10 |
 
 The STEP mirror (the `pihti-cad-step` folder beside the workspace) holds `thesis-configurations/<name>.iam.step` for the saved state and, for assemblies with positional representations, one file per representation in `thesis-configurations/<name>.iam.step-positional/<rep>.step`. The exports leave out components hidden in the active design view; for the assemblies composed from the installed line, that is the "No-Cage" view, without the cathode cage, the short cage or `anode-on-flange`.
+
+## PIHTI-Kawabata-M2-2026
+
+The same line as Suzuki's below, with the same probe side, bypass tee, CF150 GV, reducer, 12.7 spacer and ICF70 cross. All the Pending points there apply here too. The differences:
+
+- The PALP tip carries `Kawabata Probe Mods/screen-membrane/kawabata-screen-membrane.iam`. Its membrane, a Ni foil 21 mm across and 50 µm thick, modelled as Ø20 × 1.0, lies against the PALP tip-flange face. The screen carrier, ceramics and screws face the plasma.
+- Membrane position = the foil's plasma-side face, 1.0 in front of the PALP tip-flange face. The positional representation PDP (= [Primary]) puts it at +23.31, so the PALP origin is at 157.31. The head front reaches x −4.36.
+- No mount (e) and no viewport; all six cross ports except the vessel side are open.
+
+Checks, in `PIHTI-Kawabata-M2-2026-checks.json`: 51 constraints, the stale `Hinge Angle` suppressed, all others healthy; no missing references. In PDP the head clears the plasma box by 2.92 and the hidden `anode-on-flange` by 3.91. The probe touches only the O-ring (seal squeeze) and the probe-window plates (PALP nipple and LP screens, as in Suzuki's PDP). The added parts touch nothing else. Fully inserted, the membrane would reach −300.54, 9.9 short of the cross centre (−310.44). The O-ring sits 342.71 from the pipe front at PDP.
+
+Parts on the line: Suzuki's list below, without mount (e) and its west-port adapter, ring and clamp, without the viewport, and with `kawabata-screen-membrane` (1) instead of the assumed membrane clamp flange. CF70 gaskets: 7 (no cross–west adapter, no cross–viewport).
 
 ## PIHTI-Suzuki-B4-2026
 

@@ -5,8 +5,7 @@ session evidence in `log/`.
 
 ## Thesis configurations
 
-- Build `PIHTI-Kawabata-M2-2026.iam` (PALP with the Ni screen-membrane head,
-  PDP) and `PIHTI-Mizuno-M2-2026.iam` (bellows stage with the 1300 mm pipe;
+- Build `PIHTI-Mizuno-M2-2026.iam` (bellows stage with the 1300 mm pipe;
   Growth, Measurement and Retracted poses) on the same base as Suzuki's.
 - Open for the owner: the probe-window plates the PALP crosses, the bypass tee
   position on a bellows-free line, the 12.7 spacer before the ICF70 cross,

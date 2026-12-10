@@ -11,6 +11,8 @@ remains authoritative for exact file changes.
   stage, with the PALP probe in the O-ring seal behind the bypass tee, and the
   ICF70 cross with mount (e) behind the CF150 gate valve. Positional
   representations PDP and PLD; STEP copies per representation in the mirror.
+  `PIHTI-Kawabata-M2-2026.iam` is the same line with Kawabata's screen-membrane
+  head on the PALP, at PDP.
 
 - Modelled the removable h-BN target mount (e) for the ICF70 diagnostic cross
   in `hbn-target-mount/`: native parts, assembly, a fit check in the cross with
