@@ -1,0 +1,384 @@
+{
+ "about": "h-BN target mount (e): 3D checks of hbn-target-mount/hbn-mount.iam and hbn-mount-icf70-station.iam, run 2026-12-10 through Inventor COM (interference, minimum distance) and a ray march of the beam against the native solids. Lengths in mm, volumes in mm^3. Station frame: origin cross centre, +x east, +y north, +z up. Beam 'clean_to' is the largest u (along the slab face, mm from T) whose beam ray at height z misses every solid.",
+ "mount_and_station": {
+  "opened_dirty": false,
+  "constraints": 18,
+  "unhealthy": [],
+  "missing_refs": [],
+  "leaf_counts": {
+   "mount": 16,
+   "palp": 29,
+   "station": 10
+  },
+  "interference_mount_vs_station": [
+   [
+    "02 KF40 blank",
+    "Clamp NW40",
+    74.8398,
+    [
+     -112.63,
+     0.0,
+     0.0
+    ]
+   ]
+  ],
+  "interference_mount_vs_palp": [],
+  "interference_palp_vs_station": [],
+  "min_distance_mount_part_to_station": {
+   "03 Pipe": [
+    15.0,
+    "ICF70 cross (Hayashi mini-vessel) / mini-vessel_base:1"
+   ],
+   "04 Angle block": [
+    3.0,
+    "ICF70 cross (Hayashi mini-vessel) / mini-vessel_base:1"
+   ],
+   "Threaded stud M4x30": [
+    16.0,
+    "ICF70 cross (Hayashi mini-vessel) / mini-vessel_base:1"
+   ],
+   "Thin nut M4 - pipe end": [
+    13.959,
+    "ICF70 cross (Hayashi mini-vessel) / mini-vessel_base:1"
+   ],
+   "Thin nut M4 - block": [
+    13.959,
+    "ICF70 cross (Hayashi mini-vessel) / mini-vessel_base:1"
+   ],
+   "h-BN slab": [
+    7.024,
+    "ICF70 cross (Hayashi mini-vessel) / mini-vessel_base:1"
+   ],
+   "06 Retainer": [
+    5.089,
+    "ICF70 cross (Hayashi mini-vessel) / mini-vessel_base:1"
+   ],
+   "05 Strap - east": [
+    7.522,
+    "ICF70 cross (Hayashi mini-vessel) / mini-vessel_base:1"
+   ],
+   "05 Strap - west": [
+    4.297,
+    "ICF70 cross (Hayashi mini-vessel) / mini-vessel_base:1"
+   ],
+   "Button screw M3x6 - retainer 1": [
+    4.586,
+    "ICF70 cross (Hayashi mini-vessel) / mini-vessel_base:1"
+   ],
+   "Button screw M3x6 - retainer 2": [
+    9.281,
+    "ICF70 cross (Hayashi mini-vessel) / mini-vessel_base:1"
+   ],
+   "Button screw M3x6 - strap west lower": [
+    5.219,
+    "ICF70 cross (Hayashi mini-vessel) / mini-vessel_base:1"
+   ],
+   "Button screw M3x6 - strap west upper": [
+    5.219,
+    "ICF70 cross (Hayashi mini-vessel) / mini-vessel_base:1"
+   ],
+   "Button screw M3x6 - strap east lower": [
+    8.464,
+    "ICF70 cross (Hayashi mini-vessel) / mini-vessel_base:1"
+   ],
+   "Button screw M3x6 - strap east upper": [
+    8.464,
+    "ICF70 cross (Hayashi mini-vessel) / mini-vessel_base:1"
+   ]
+  },
+  "min_distance_station_part_to_mount": {
+   "ICF70 cross (Hayashi mini-vessel) / cf70_hole_nipple:1": [
+    12.889,
+    "04 Angle block"
+   ],
+   "ICF70 cross (Hayashi mini-vessel) / cf70_hole_nipple:2": [
+    36.866,
+    "Button screw M3x6 - strap west lower"
+   ],
+   "ICF70 cross (Hayashi mini-vessel) / cf70_hole_nipple:3": [
+    35.468,
+    "Button screw M3x6 - retainer 1"
+   ],
+   "ICF70 cross (Hayashi mini-vessel) / cf70_hole_nipple:4": [
+    32.852,
+    "04 Angle block"
+   ],
+   "ICF70 cross (Hayashi mini-vessel) / cf70_hole_nipple:5": [
+    37.6,
+    "05 Strap - west"
+   ],
+   "ICF70 cross (Hayashi mini-vessel) / cf70_hole_nipple:6": [
+    35.6,
+    "04 Angle block"
+   ],
+   "ICF70 cross (Hayashi mini-vessel) / mini-vessel_base:1": [
+    3.0,
+    "04 Angle block"
+   ],
+   "ICF70-KF40 adapter - west port / ICF70-KF40 adapter - west port": [
+    16.5,
+    "03 Pipe"
+   ],
+   "Centring ring NW40 / Centring ring NW40": [
+    17.0,
+    "03 Pipe"
+   ],
+   "Clamp NW40 / Clamp NW40": [
+    21.03,
+    "03 Pipe"
+   ],
+   "PALP probe / ICF34_70mmNipplePipe:1": [
+    24.735,
+    "05 Strap - west"
+   ],
+   "PALP probe / Prototype-PALP-CF34-flange:1": [
+    91.485,
+    "Button screw M3x6 - strap west lower"
+   ],
+   "PALP probe / Prototype-PALP-CF34-flange:2": [
+    84.031,
+    "Button screw M3x6 - strap west upper"
+   ],
+   "PALP probe / Prototype-PALP-ring-to-pipe-adapter_4mm:1": [
+    150.388,
+    "Button screw M3x6 - strap west upper"
+   ],
+   "PALP probe / feed_4:1": [
+    131.48,
+    "Button screw M3x6 - strap west lower"
+   ],
+   "PALP probe / feed_4:2": [
+    130.199,
+    "Button screw M3x6 - strap west lower"
+   ],
+   "PALP probe / Prototype-PALP-pipe-neck-straight:1": [
+    94.911,
+    "Button screw M3x6 - strap west lower"
+   ],
+   "PALP probe / Prototype-PALP-34mm-main-pipe:1": [
+    150.252,
+    "Button screw M3x6 - strap west upper"
+   ],
+   "PALP probe / Prototype-PALP-CF70-34-hole-flange:1": [
+    838.433,
+    "Button screw M3x6 - strap west upper"
+   ],
+   "PALP probe / wire_connector:1": [
+    129.961,
+    "Button screw M3x6 - strap west lower"
+   ],
+   "PALP probe / wire_connector:2": [
+    128.879,
+    "Button screw M3x6 - strap west lower"
+   ],
+   "PALP probe / WireHolderRing-ID16.4:2": [
+    66.43,
+    "Button screw M3x6 - strap west lower"
+   ],
+   "PALP probe / SS ISO 4762 M2 x 8:1": [
+    76.437,
+    "Button screw M3x6 - strap west lower"
+   ],
+   "PALP probe / LP-screen-sheet-metal:1": [
+    27.279,
+    "Button screw M3x6 - strap west lower"
+   ],
+   "PALP probe / WireHolderRing-ID16.4:3": [
+    37.051,
+    "Button screw M3x6 - strap west lower"
+   ],
+   "PALP probe / SS ISO 4762 M2 x 8:2": [
+    47.508,
+    "Button screw M3x6 - strap east lower"
+   ],
+   "PALP probe / Ceramic-tube-two-holes-phi3x0.5:1": [
+    50.764,
+    "Button screw M3x6 - strap west lower"
+   ],
+   "PALP probe / Ceramic-tube-two-holes-phi3x0.5:2": [
+    69.29,
+    "Button screw M3x6 - strap west lower"
+   ],
+   "PALP probe / Ceramic-tube-two-holes-phi3x0.5:3": [
+    32.025,
+    "05 Strap - west"
+   ],
+   "ASSUMED membrane clamp flange (CF34 tip flange copy) / ASSUMED membrane clamp flange (CF34 tip flange copy)": [
+    12.197,
+    "Button screw M3x6 - strap west upper"
+   ]
+  }
+ },
+ "envelope_and_beam_pencil": {
+  "envelope": {
+   "03 pipe": 3.0,
+   "04 block": 15.0,
+   "stud": 2.0,
+   "thin nut": 4.041,
+   "M3 screw strap west upper": 12.781,
+   "M3 screw strap west lower": 15.572,
+   "05 strap east": 10.657,
+   "05 strap west": 13.703,
+   "M3 screw strap east lower": 15.752,
+   "M3 screw strap east upper": 9.662
+  },
+  "rmax": 15.752,
+  "beam_pencil": {
+   "0.0": [
+    7.16,
+    "05 strap east"
+   ],
+   "3.0": [
+    7.16,
+    "05 strap east"
+   ],
+   "4.0": [
+    6.54,
+    "M3 screw strap east upper"
+   ],
+   "5.0": [
+    5.87,
+    "M3 screw strap east upper"
+   ],
+   "5.5": [
+    5.8,
+    "M3 screw strap east upper"
+   ],
+   "6.0": [
+    5.87,
+    "M3 screw strap east upper"
+   ],
+   "6.5": [
+    6.09,
+    "M3 screw strap east upper"
+   ],
+   "7.0": [
+    6.54,
+    "M3 screw strap east upper"
+   ],
+   "-5.5": [
+    5.8,
+    "M3 screw strap east lower"
+   ],
+   "-7.0": [
+    6.54,
+    "M3 screw strap east lower"
+   ]
+  }
+ },
+ "beam_clean_to_by_strap_pose": {
+  "brief: strap on its inner edge, cap head, base on axis": {
+   "tilt_deg": 1.829,
+   "inner_lift": 0.0,
+   "head_base_n": 1.3092,
+   "clean_to": {
+    "0.0": 6.85,
+    "3.0": 6.85,
+    "4.0": 6.85,
+    "5.0": 6.85,
+    "5.5": 6.75,
+    "6.0": 6.85,
+    "6.5": 6.85,
+    "7.0": 6.85
+   },
+   "min": 6.75
+  },
+  "CAD strap pose, cap head": {
+   "tilt_deg": 2.324,
+   "inner_lift": 0.0812,
+   "head_base_n": 1.4546,
+   "clean_to": {
+    "0.0": 6.55,
+    "3.0": 6.55,
+    "4.0": 6.55,
+    "5.0": 6.35,
+    "5.5": 6.2,
+    "6.0": 6.35,
+    "6.5": 6.55,
+    "7.0": 6.55
+   },
+   "min": 6.2
+  },
+  "CAD strap pose, pihti-cad M3x6-BHCS head": {
+   "tilt_deg": 2.324,
+   "inner_lift": 0.0812,
+   "head_base_n": 1.4546,
+   "clean_to": {
+    "0.0": 6.55,
+    "3.0": 6.55,
+    "4.0": 5.75,
+    "5.0": 5.1,
+    "5.5": 5.05,
+    "6.0": 5.1,
+    "6.5": 5.35,
+    "7.0": 5.75
+   },
+   "min": 5.05
+  }
+ },
+ "beam_options_head_rows_and_centre": {
+  "about": "[clean_to at the head rows z = +-5.5, clean_to at z = 0]; cap = domed ISO 7380 head, cc = pihti-cad ContentCenter M3x6-BHCS head",
+  "options": {
+   "as drawn (t1.5, screws u19, shoulder -0.3, M3)": {
+    "cap": [
+     6.2,
+     6.55
+    ],
+    "cc": [
+     5.05,
+     6.55
+    ]
+   },
+   "strap t1.0": {
+    "cap": [
+     8.05,
+     8.4
+    ],
+    "cc": [
+     6.9,
+     8.4
+    ]
+   },
+   "screws at u 20 (strap holes 7 from inner edge)": {
+    "cap": [
+     6.55,
+     6.55
+    ],
+    "cc": [
+     6.15,
+     6.55
+    ]
+   },
+   "shoulder step -0.8 instead of -0.3": {
+    "cap": [
+     6.0,
+     6.0
+    ],
+    "cc": [
+     5.3,
+     6.0
+    ]
+   },
+   "M2.5 button heads (dk 4.7, k 1.38)": {
+    "cap": [
+     6.55,
+     6.55
+    ],
+    "cc": [
+     5.1,
+     6.55
+    ]
+   },
+   "strap t1.0 and screws at u 20": {
+    "cap": [
+     8.4,
+     8.4
+    ],
+    "cc": [
+     8.05,
+     8.4
+    ]
+   }
+  }
+ }
+}

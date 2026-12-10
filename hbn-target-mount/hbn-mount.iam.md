@@ -1,0 +1,8 @@
+---
+part_number: hbn-mount
+material: ''
+status: 'draft'
+tags: [hbn-mount, pihti-diagnostic-station]
+supersedes: ''
+---
+Sheet 01. h-BN target mount (e) for the ICF70 cross west port. Numbered parts 02–06 are made or machined by 工作室; the number is the drawing sheet. Bought parts are named: stud M4 × 30 (DIN 976-1, A2-70), two thin nuts M4 (ISO 4035, A2), six button screws M3 × 6 (ISO 7380-1, A2-70) and the h-BN slab. Depth is set to 73.8 ±0.4 from the sealing face to the block's back face; everything is hand-tight.

@@ -4,6 +4,16 @@ Shipped archive milestones only. PIHTI does not yet have a formal release/versio
 contract, so entries are dated rather than assigned software versions. Git history
 remains authoritative for exact file changes.
 
+## 2026-12-10
+
+- Modelled the removable h-BN target mount (e) for the ICF70 diagnostic cross
+  in `hbn-target-mount/`: native parts, assembly, a fit check in the cross with
+  the PALP probe, a six-sheet JIS A4 shop drawing
+  (`Drawings-PDFs/HBN-mount-A4-JIS.pdf`) and wire-cut DXFs written from the
+  part faces. Added a shared NW40 blank, an M4 × 30 stud and an M4 thin nut
+  to `ContentCenter/`. The beam check found the strap-screw heads clipping the
+  end of the scan; the strap thickness is left to the owner.
+
 ## 2026-12-03
 
 - Copied the Hall rear's omitted 0.6/0.3 mm bridge stages from the tested
