@@ -149,6 +149,40 @@ it are in.
   had collected about ten copies of old construction lines, all printing.
   Delete them before redrawing.
 
+## Retainer vent window removed (same day, after f4e1c33)
+
+queezz asked why retainer 06 had a slot: "We don't need that slit… no slit is
+more than fine." The 26 × 2 R1 window was a vent: it opened the corner
+between the slab, the block floor and the retainer to vacuum.
+
+His rule, now in `hbn-target-mount/README.md`: a gap between flat parts in
+vacuum needs no vent. A dead thread does need one: it leaves a gas pocket
+at the end of a long, thin helical gap, which pumps slowly.
+
+Every tapped hole in the mount meets the rule:
+
+- **Block M4:** vented at its bottom by the Ø2 hole.
+- **M3 holes:** all drilled through.
+- **Pipe M4:** opens into a bore vented by the two Ø1.5 cross holes.
+
+By the same rule the pipe's end-face slits and the block's 1 × 0.5
+back-face groove are flat-gap vents. They stay until he decides.
+
+- **Change:** deleted the `Vent window 26 x 2` cut and its sketch from
+  `hbn-mount-retainer.ipt`; 9 faces, +51.14 mm³. Sheet 06 lost the window's
+  26, 2 and 6 dimensions, its leader and the note sentence; the 11 moved
+  next to the part. `HBN-mount-06-retainer.dxf` is the outline and two holes.
+- **Checks, unchanged from f4e1c33:**
+  - Mount: 40 constraints healthy, nothing moved, the 12 thread overlaps
+    only.
+  - Station: all 107 values the same.
+  - Envelope Ø30.5; pencil 7.79; plume 0 of 700 rays blocked.
+  - Suzuki reach: 12.72 at PLD and contact 15.11 past it.
+  - The block and strap DXFs are byte-identical.
+- **Recipe:** after a part change, an annotation run read the drawing
+  before its views had updated, and placed no centre marks. Update and save
+  the drawing first, release it, then annotate.
+
 ## Next steps
 
 - queezz: measure the narrowest bore. The table is in
