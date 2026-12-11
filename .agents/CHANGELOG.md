@@ -10,8 +10,9 @@ remains authoritative for exact file changes.
   - Every dimension on the shop drawing is a whole millimetre unless a fit
     needs a half.
   - Only ⊥0.2 B keeps a tolerance; values set at assembly are references.
-  - The floor grooves and the retainer's vent window are gone: flat gaps
-    in vacuum need no vent, only dead threads do. The drill positions are
+  - The floor grooves, the block's back-face groove, the pipe's end slits
+    and the retainer's vent window are gone: flat gaps in vacuum need no
+    vent, only dead threads do. The drill positions are
     now dimensioned.
   - Block 51 × 20 with a 31 × 4.5 channel; strap 20 × 9; retainer cut
     5 × 1.5; pipe 64; depth (73) set at assembly.

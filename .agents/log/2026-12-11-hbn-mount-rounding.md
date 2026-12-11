@@ -166,7 +166,8 @@ Every tapped hole in the mount meets the rule:
 - **Pipe M4:** opens into a bore vented by the two Ø1.5 cross holes.
 
 By the same rule the pipe's end-face slits and the block's 1 × 0.5
-back-face groove are flat-gap vents. They stay until he decides.
+back-face groove were flat-gap vents; he had them removed too (next
+section).
 
 - **Change:** deleted the `Vent window 26 x 2` cut and its sketch from
   `hbn-mount-retainer.ipt`; 9 faces, +51.14 mm³. Sheet 06 lost the window's
@@ -183,12 +184,45 @@ back-face groove are flat-gap vents. They stay until he decides.
   before its views had updated, and placed no centre marks. Update and save
   the drawing first, release it, then annotate.
 
+## Pipe end slits and block back-face groove removed (after c89b982)
+
+queezz: "Yes, remove both."
+
+- **Pipe:** deleted `Slit blank end` and `Slit block end` and their
+  sketches; 11 faces, +2.66 mm³. The chamfer feature was misnamed
+  `C0.3 blank end`; its geometry was C0.5, as sheet 03 says, and it is now
+  named `C0.5 blank end`.
+- **Block:** in `Wire profile`, deleted the three groove lines and the
+  upper back line, extended the lower back line to (0, 20) and merged it
+  with the top line. 9 lines, 20 faces, +7.41 mm³ (the 9 mm³ groove less
+  the part the M4 drill already removed).
+- **Assembly:** no mate lost its face. 40 constraints healthy and nothing
+  moved, so no mate was re-pointed and no strap re-solved.
+- **Sheet 03:** the slit dimensions, the `すり割り（両端）` leader and the
+  word すり割り in the note are gone. The end view stays; it shows the
+  thread end.
+- **Sheet 04:** the groove line is gone from the M4 leader. The back-face
+  M4 is now whole circles; the 12 picks a circle.
+- **DXF 04:** 9 lines and 2 holes; the back edge runs (0, 0) to (0, 20).
+  The strap and retainer DXFs are byte-identical.
+- **Checks:**
+  - Mount: the same 12 thread overlaps. Pipe × stud 40.02 mm³ (was 39.64)
+    and block × stud 37.87 mm³ (was 37.48), because the threads are now
+    whole.
+  - Station: all 107 values the same.
+  - Envelope Ø30.5; pencil 7.79; plume 0 of 700.
+  - Suzuki reach: 12.72 at PLD and contact 15.11 past it.
+
+Every tapped hole still has a vent path: the block M4 through the Ø2, the
+M3 holes drilled through, the pipe M4 into the bore and out through the
+cross holes.
+
 ## Next steps
 
 - queezz: measure the narrowest bore. The table is in
   `hbn-target-mount/README.md`.
-- Dochi-Suzuki copies the PDF and DXFs to Suzuki's `RELEASE/machine-shop` and
-  QCs them there.
+- Dochi-Suzuki takes this revision (PDF, DXF 04) into Suzuki's
+  `RELEASE/machine-shop`; c89b982 is already there.
 - The interference lists in `PIHTI-Suzuki-B4-2026-checks.json` still carry
   the mount's internal thread overlaps at their 10 December positions.
   Refresh them at the next full thesis check.
