@@ -18,6 +18,9 @@ remains authoritative for exact file changes.
     5 × 1.5; pipe 64; depth (73) set at assembly.
   - T moved 0.02 along the beam line. The mount sweeps Ø30.5, and the beam
     still clears the scan.
+  - 03 may be a solid rod of any stock diameter from Ø6; the 02 pocket
+    follows it. The M4 drill now runs 16 deep, through the thread's vent
+    hole. 工作室 hands 02 and 03 over unwelded; Kuzmin tacks them himself.
 
 ## 2026-12-10
 

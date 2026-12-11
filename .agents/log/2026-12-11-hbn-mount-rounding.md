@@ -217,12 +217,54 @@ Every tapped hole still has a vent path: the block M4 through the Ø2, the
 M3 holes drilled through, the pipe M4 into the bore and out through the
 cross holes.
 
+## Pipe or rod; Kuzmin welds (after c769e98)
+
+queezz, on sheet 03, relayed by Dochi-Suzuki: "The pipe, the shop might
+have ready stock for the rod, but maybe no pipe. We should mark in notes
+that rod is fine, and diameter is anything, what we care about is the
+matching hole in the flange, and the M4 thread, and the vacuum thread
+relive, that hole there. That's it." And: "flange and pipe/rod are needed
+soon, so I can weld before I move."
+
+Decisions:
+
+- **Model:** stays a pipe, as one valid way to make 03. The name stays
+  "Pipe" on every sheet. The parts list says `Pipe Ø6 (rod OK)`, and the
+  sheet 03 subtitle says パイプまたは丸棒, 外径は在庫品で可（Ø6 以上）.
+- **Ø6:** a reference `(Ø6)` on sheets 02 and 03. The sheet 02 note has 工作室
+  machine the pocket to the actual outside diameter of 03, as a clearance
+  fit. Ø6 is the floor, set by the M4 wall.
+- **No upper limit:** the closest plume ray passes 37.96 from the 03 axis.
+  The beam reaches the target from past it, and the block (r 15.25) sets
+  the sweep.
+- **Dead thread in a rod:** the old Ø3.3 drill 12 deep relied on the pipe
+  bore and stopped short of the cross hole 14 from the end, so a rod's
+  thread would have been dead. The drill is now 16 deep, which takes the
+  full diameter past the hole's far edge (14.75). Thread depth stays 10.
+- **Pipe bore:** must be Ø3 or less, or the M4 is not full.
+- **Second cross hole:** for a rod, the hole 8 from the blank end is not
+  needed. It stays drawn, because it vents a pipe's bore.
+- **Sheet 01:** 工作室 makes 02–06 and hands them over unwelded. The TIG tack
+  (three tacks, ⊥0.2 B) is now 研究室 step 1, done by Kuzmin. The steps are
+  renumbered 1–4, and the note spacing is 0.40 to keep clear of the title
+  block.
+- **Urgency:** "02 and 03 first" stays in the order and Suzuki's plan, not
+  on the sheets.
+
+Checks: pipe drill 16 deep, thread 10, part healthy. The volume
+change (−4.31 mm³) matches the extra minor-diameter cut less the
+cross-hole overlap. Mount: 40 constraints healthy, nothing moved; the same
+12 overlaps with the same volumes. Station: all 107 values the same.
+Envelope, pencil 7.79 and plume 0 of 700 unchanged. Suzuki reach 12.72. All
+three DXFs are byte-identical to c769e98.
+
 ## Next steps
 
 - queezz: measure the narrowest bore. The table is in
   `hbn-target-mount/README.md`.
-- Dochi-Suzuki takes this revision (PDF, DXF 04) into Suzuki's
-  `RELEASE/machine-shop`; c89b982 is already there.
+- Dochi-Suzuki takes this revision (PDF only; the DXFs are unchanged) into
+  Suzuki's `RELEASE/machine-shop`. c769e98 is already there.
+- The order asks for 02 and 03 first, so Kuzmin can weld before he moves.
 - The interference lists in `PIHTI-Suzuki-B4-2026-checks.json` still carry
   the mount's internal thread overlaps at their 10 December positions.
   Refresh them at the next full thesis check.
