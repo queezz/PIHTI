@@ -1,5 +1,7 @@
 # Model the h-BN target mount (e) in Inventor
 
+**Superseded geometry (11 December).** The owner's rounding review changed the block, strap, retainer and pipe dimensions, the depth (now (73) set at assembly) and the clearances below. The current values are in [2026-12-11-hbn-mount-rounding.md](2026-12-11-hbn-mount-rounding.md) and `hbn-target-mount/README.md`.
+
 **Resolved — strap screw heads no longer clip the scan.** The first
 build (t1.5) left the beam clean only to u 6.2 (domed ISO 7380 head) or
 u 5.05 (pihti-cad `M3x6-BHCS` head) at the strap-screw rows z = ±5.5, and to

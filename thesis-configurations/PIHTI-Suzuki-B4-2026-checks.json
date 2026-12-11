@@ -1,5 +1,5 @@
 {
- "about": "PIHTI-Suzuki-B4-2026.iam checks, 2026-12-10, through Inventor COM in both positional representations. Lengths in mm. 'interference_*' lists Inventor interference volumes (mm^3) with centroids; 'min_distance_to_probe' is the Inventor minimum distance from each top-level component to the PALP probe and its assumed clamp flange.",
+ "about": "PIHTI-Suzuki-B4-2026.iam checks, 2026-12-10, through Inventor COM in both positional representations. Lengths in mm. 'interference_*' lists Inventor interference volumes (mm^3) with centroids; 'min_distance_to_probe' is the Inventor minimum distance from each top-level component to the PALP probe and its assumed clamp flange. The h-BN target mount (e) distance was re-measured on 2026-12-11 after the mount's rounding review; the mount-internal entries in the interference lists are from 2026-12-10.",
  "layout": {
   "frame": "vessel frame of the installed line: origin plasma-vessel centre, +x East (probe side), +y up, +z South, -z North",
   "east": "CF_152-70 135.00-154.84 | CF70 nipple 114 154.84-268.84 | GV70 to 320.84 | CF-70-Tee 320.84-445.81 (side port axis x 383.33, direction (0, 0.866, 0.5), KF face of the bypass adapter 107.70 from the axis) | ICF70_to_KF40 KF face 491.02 | NW40 ring + clamp | O-ring seal KF face 494.83, O-ring 549.02, rear end 570.92",
@@ -814,7 +814,7 @@
     "anode-on-flange:1": 3.91,
     "entrance-mesh-assembly:1": 5.076,
     "NW40_clamp:1": 7.03,
-    "h-BN target mount (e)": 12.674,
+    "h-BN target mount (e)": 12.715,
     "probe-gate-with-spindel:1": 15.253,
     "probe-port-mesh-welded:1": 15.319,
     "SS ISO 4762 M3 x 8:6": 23.11,

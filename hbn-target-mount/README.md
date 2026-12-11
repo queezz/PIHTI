@@ -4,11 +4,13 @@ Removable holder for a 30 × 17.5 × 5 h-BN slab in the ICF70 diagnostic cross. 
 
 ## Read first
 
-**Resolved — the beam now clears the scan end.** Strap 05 and retainer 06 are t1.0 (were t1.5; decided 10 December from the beam table). With the strap resting on the slab corner and the block shoulder, the beam is clean to u 8.05 (domed ISO 7380 head) or u 6.9 (the pihti-cad `M3x6-BHCS` head) at the head rows z ±5.5, and to u 8.4 at z = 0. The scan needs u 6.5. At t1.5 these were 6.2 / 5.05 and 6.55.
+**Rounded (owner review, 11 December).** Every dimension is a whole millimetre unless a fit needs a half (the 4.5 channel depth, which leaves the 5 slab 0.5 proud for the straps; the hole positions from the channel). A ± or geometric tolerance stays only where one sentence says what it protects: ⊥0.2 B on the pipe, because a tilted pipe tilts the target. Values set at assembly are reference values in parentheses. The floor grooves are gone. T moved 0.02 along the beam line; the strap pressing edges stay at u ±13 from T.
 
-**Two retainers (owner, 10 December).** Retainer 06 is now two off, the same part on the block's bottom and top faces, caging the slab in z. The slab is cut to 30 × 17.5 ±0.1 × 5 and stands on the bottom retainer with 0.5 nominal play under the top one (0.2–0.8 with the block at 18 ±0.2). The straps hold the face, so the play does not move T. The block's retainer holes are threaded M3 × 6 from both faces of the Ø2.5 through drill.
+**Resolved — the beam now clears the scan end.** Strap 05 and retainer 06 are t1.0 (were t1.5; decided 10 December from the beam table). With the strap resting on the slab corner and the block shoulder (tilt 4.1°), the beam is clean to u 8.15 (domed ISO 7380 head) or u 7.05 (the pihti-cad `M3x6-BHCS` head) at the head rows z ±5.5, and to u 8.15 at z = 0. The scan needs u 6.5. Before the rounding these were 8.05 / 6.9 and 8.4; at t1.5, 6.2 / 5.05 and 6.55.
 
-**Pending — bore.** The narrowest real opening (reducer, gasket, cross arm) is not measured. The mount needs r 15.38 about the port axis, set by the beam-side retainer-screw heads (top and bottom alike). That leaves 2.62 per side in the Ø36 CAD cross bore and 4.12 in the Ø39 adapter bore.
+**Two retainers (owner, 10 December).** Retainer 06 is now two off, the same part on the block's bottom and top faces, caging the slab in z. The slab is cut to 30 × 17.5 × 5 and stands on the bottom retainer with 0.5 nominal play under the top one (0.1–0.9 with the block 18 and the slab 17.5 each at the general ±0.2). The straps hold the face, so the play does not move T. The block's retainer holes are threaded M3 × 6 from both faces of the Ø2.5 through drill.
+
+**Pending — bore.** The narrowest real opening (reducer, gasket, cross arm) is not measured. The mount needs r 15.25 about the port axis (swept Ø30.5), set by the beam-side retainer-screw heads (top and bottom alike). That leaves 2.75 per side in the Ø36 CAD cross bore and 4.25 in the Ø39 adapter bore.
 
 | Check | View | Datum | Result |
 | --- | --- | --- | --- |
@@ -23,7 +25,7 @@ Still open, kept as drawn: pocket depth 2.5; stud M4 × 30 (or × 35).
 | --- | --- |
 | `hbn-mount.iam` | 01 target mount assembly: blank, pipe, stud and two thin nuts, angle block, two retainers, two straps, slab and eight button screws |
 | `hbn-mount-kf40-blank.ipt` | 02 bought ISO-KF NW40 blank with the Ø6 locating pocket, derived from `ContentCenter/NW/NW40-blank.ipt` |
-| `hbn-mount-pipe.ipt` | 03 SUS pipe Ø6 × 1.5, 64.3 long, three TIG tacks in the pocket |
+| `hbn-mount-pipe.ipt` | 03 SUS pipe Ø6 × 1.5, 64 long, three TIG tacks in the pocket |
 | `hbn-mount-angle-block.ipt` | 04 SUS angle block, 18 thick, outline from DXF 04 |
 | `hbn-mount-strap.ipt` | 05 strap, SUS t1.0, two off |
 | `hbn-mount-retainer.ipt` | 06 retainer, SUS t1.0, two off: one on each block face, above and below the slab |
@@ -39,8 +41,8 @@ Bought hardware comes from `ContentCenter/Fastners/` (`M4x30-threaded-stud.ipt`,
 
 - Station frame: origin at the cross centre, +x toward the beam window, +y toward the PALP probe (East in the room), +z up. These axes replace the earlier compass names ("east" beam, "north" probe, "west" mount), which were turned 90° from the room.
 - The mount frame starts at the blank's sealing face and is parallel to the station frame. The sealing face is 109.32 from the cross centre on the mount side: cross 60.3, adapter 45.21, ring 3.81.
-- T, the slab face centre, is 102.85 from the sealing face, at station (−6.47, 2.4, 0). The beam line runs at y 2.4, z 0. T is 25 from the membrane along the face normal; the membrane plane is y 26.55.
-- Depth is set to 73.8 ±0.4 from the sealing face to the block's back face. Roll is set by eye through the window at installation.
+- T, the slab face centre, is 102.83 from the sealing face (sheet 01 shows (103)), at station (−6.49, 2.4, 0). The beam line runs at y 2.4, z 0. T is 25 from the membrane along the face normal; the membrane plane is y 26.55.
+- Depth (73) is set at assembly to 73 ±1 with the thin nut, from the sealing face to the block's back face; ±1 moves T along the beam line. Roll is set by eye through the window at installation.
 
 ## Status
 

@@ -4,6 +4,18 @@ Shipped archive milestones only. PIHTI does not yet have a formal release/versio
 contract, so entries are dated rather than assigned software versions. Git history
 remains authoritative for exact file changes.
 
+## 2026-12-11
+
+- h-BN mount (e) rounded after the owner's review:
+  - Every dimension on the shop drawing is a whole millimetre unless a fit
+    needs a half.
+  - Only ⊥0.2 B keeps a tolerance; values set at assembly are references.
+  - The floor grooves are gone, and the drill positions are now dimensioned.
+  - Block 51 × 20 with a 31 × 4.5 channel; strap 20 × 9; retainer cut
+    5 × 1.5; pipe 64; depth (73) set at assembly.
+  - T moved 0.02 along the beam line. The mount sweeps Ø30.5, and the beam
+    still clears the scan.
+
 ## 2026-12-10
 
 - Started `thesis-configurations/`: one named assembly per student thesis.
